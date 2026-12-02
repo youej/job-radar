@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2026-12-01T00:02:54Z",
+"generated_at": "2026-12-02T08:40:43Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,67 +8,67 @@
 },
 "new_days": 3,
 "counts": {
-"total": 245,
-"nyc": 166,
-"bay": 118,
-"remote": 65,
-"new": 12,
-"with_salary": 222
+"total": 240,
+"nyc": 159,
+"bay": 117,
+"remote": 66,
+"new": 25,
+"with_salary": 217
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 768,
+"raw": 764,
 "error": null,
-"secs": 1.9
+"secs": 2.0
 },
 {
 "company": "Airbnb",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 193,
+"raw": 188,
 "error": null,
-"secs": 0.9
+"secs": 1.1
 },
 {
 "company": "Figma",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 134,
+"raw": 137,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 881,
+"raw": 883,
 "error": null,
-"secs": 3.0
+"secs": 3.7
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 253,
+"raw": 260,
 "error": null,
-"secs": 0.7
+"secs": 0.9
 },
 {
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 163,
+"raw": 178,
 "error": null,
-"secs": 0.4
+"secs": 0.8
 },
 {
 "company": "Dropbox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 50,
+"raw": 55,
 "error": null,
 "secs": 0.2
 },
@@ -76,33 +76,33 @@
 "company": "Lyft",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 142,
+"raw": 147,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 159,
+"raw": 155,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 392,
+"raw": 391,
 "error": null,
-"secs": 1.6
+"secs": 2.5
 },
 {
 "company": "Instacart",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 94,
+"raw": 92,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Discord",
@@ -116,15 +116,15 @@
 "company": "Reddit",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 150,
+"raw": 149,
 "error": null,
-"secs": 0.4
+"secs": 0.9
 },
 {
 "company": "Duolingo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 54,
+"raw": 55,
 "error": null,
 "secs": 0.3
 },
@@ -134,7 +134,7 @@
 "status": "ok",
 "raw": 271,
 "error": null,
-"secs": 0.8
+"secs": 1.0
 },
 {
 "company": "Plaid",
@@ -142,101 +142,101 @@
 "status": "ok",
 "raw": 142,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 218,
+"raw": 217,
 "error": null,
-"secs": 0.7
+"secs": 1.0
 },
 {
 "company": "Chime",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 78,
+"raw": 79,
 "error": null,
-"secs": 0.3
+"secs": 0.7
 },
 {
 "company": "Carta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 82,
+"raw": 80,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Gusto",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 83,
+"raw": 81,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Scale AI",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 157,
+"raw": 160,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 628,
+"raw": 636,
 "error": null,
-"secs": 3.4
+"secs": 4.4
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 867,
+"raw": 862,
 "error": null,
-"secs": 4.7
+"secs": 5.7
 },
 {
 "company": "xAI",
 "ats": "greenhouse",
-"status": "ok",
-"raw": 298,
-"error": null,
-"secs": 0.5
+"status": "fail",
+"raw": 0,
+"error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true after retries: https://boar",
+"secs": 9.3
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 391,
+"raw": 387,
 "error": null,
-"secs": 1.3
+"secs": 1.7
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 417,
+"raw": 423,
 "error": null,
-"secs": 1.4
+"secs": 1.8
 },
 {
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 538,
+"raw": 544,
 "error": null,
-"secs": 3.9
+"secs": 5.2
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 114,
+"raw": 116,
 "error": null,
 "secs": 0.3
 },
@@ -244,49 +244,49 @@
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 360,
+"raw": 366,
 "error": null,
-"secs": 1.8
+"secs": 2.6
 },
 {
 "company": "Squarespace",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 21,
+"raw": 20,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 42,
+"raw": 40,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "Oscar Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 181,
+"raw": 185,
 "error": null,
-"secs": 1.1
+"secs": 0.9
 },
 {
 "company": "Flatiron Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Betterment",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Zocdoc",
@@ -294,13 +294,13 @@
 "status": "ok",
 "raw": 58,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 99,
+"raw": 97,
 "error": null,
 "secs": 0.8
 },
@@ -318,7 +318,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Gemini",
@@ -332,65 +332,65 @@
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 125,
+"raw": 126,
 "error": null,
-"secs": 1.5
+"secs": 1.8
 },
 {
 "company": "HubSpot",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 133,
+"raw": 87,
 "error": null,
-"secs": 1.2
+"secs": 0.9
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 289,
+"raw": 282,
 "error": null,
-"secs": 2.1
+"secs": 2.0
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 308,
+"raw": 297,
 "error": null,
-"secs": 2.9
+"secs": 3.3
 },
 {
 "company": "Nextdoor",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 24,
+"raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Thumbtack",
 "ats": "ashby",
 "status": "ok",
-"raw": 43,
+"raw": 45,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Faire",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 73,
+"raw": 74,
 "error": null,
-"secs": 0.8
+"secs": 1.2
 },
 {
 "company": "Checkr",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 38,
+"raw": 37,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Amplitude",
@@ -398,13 +398,13 @@
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Mixpanel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 39,
+"raw": 38,
 "error": null,
 "secs": 0.6
 },
@@ -412,15 +412,15 @@
 "company": "Asana",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 104,
+"raw": 102,
 "error": null,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 131,
+"raw": 129,
 "error": null,
 "secs": 0.8
 },
@@ -430,15 +430,15 @@
 "status": "ok",
 "raw": 353,
 "error": null,
-"secs": 1.6
+"secs": 1.5
 },
 {
 "company": "Notion",
 "ats": "ashby",
 "status": "ok",
-"raw": 177,
+"raw": 180,
 "error": null,
-"secs": 1.0
+"secs": 1.1
 },
 {
 "company": "Airtable",
@@ -452,15 +452,15 @@
 "company": "Webflow",
 "ats": "ashby",
 "status": "ok",
-"raw": 30,
+"raw": 29,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Calendly",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 4,
+"raw": 5,
 "error": null,
 "secs": 0.1
 },
@@ -468,7 +468,7 @@
 "company": "Mercury",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 68,
+"raw": 66,
 "error": null,
 "secs": 0.6
 },
@@ -476,7 +476,7 @@
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 86,
+"raw": 84,
 "error": null,
 "secs": 0.6
 },
@@ -484,9 +484,9 @@
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 243,
+"raw": 242,
 "error": null,
-"secs": 2.5
+"secs": 2.6
 },
 {
 "company": "Lattice",
@@ -502,13 +502,13 @@
 "status": "ok",
 "raw": 60,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Verkada",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 343,
+"raw": 339,
 "error": null,
 "secs": 2.4
 },
@@ -516,55 +516,55 @@
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 210,
+"raw": 213,
 "error": null,
-"secs": 1.6
+"secs": 1.8
 },
 {
 "company": "Sweetgreen",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 69,
+"raw": 70,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Glossier",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 16,
+"raw": 15,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rent the Runway",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 25,
+"raw": 24,
 "error": null,
-"secs": 0.2
+"secs": 0.6
 },
 {
 "company": "Stitch Fix",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 12,
+"raw": 14,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "StockX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Cockroach Labs",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 9,
+"raw": 8,
 "error": null,
 "secs": 0.2
 },
@@ -572,9 +572,9 @@
 "company": "Fivetran",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 191,
+"raw": 186,
 "error": null,
-"secs": 2.2
+"secs": 2.0
 },
 {
 "company": "Forter",
@@ -582,15 +582,15 @@
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Clear Street",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 29,
+"raw": 30,
 "error": null,
-"secs": 0.1
+"secs": 0.4
 },
 {
 "company": "Hudson River Trading",
@@ -598,7 +598,7 @@
 "status": "ok",
 "raw": 86,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Jane Street",
@@ -606,61 +606,61 @@
 "status": "ok",
 "raw": 219,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Point72",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 202,
+"raw": 203,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3127,
+"raw": 3282,
 "error": null,
-"secs": 9.6
+"secs": 6.5
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2604,
+"raw": 2621,
 "error": null,
-"secs": 13.4
+"secs": 8.6
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 121,
+"raw": 120,
 "error": null,
-"secs": 1.2
+"secs": 0.7
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 260,
+"raw": 261,
 "error": null,
-"secs": 1.6
+"secs": 1.2
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 367,
+"raw": 364,
 "error": null,
-"secs": 2.4
+"secs": 2.1
 },
 {
 "company": "Snyk",
 "ats": "ashby",
 "status": "ok",
-"raw": 35,
+"raw": 29,
 "error": null,
 "secs": 0.2
 },
@@ -668,7 +668,7 @@
 "company": "1Password",
 "ats": "ashby",
 "status": "ok",
-"raw": 83,
+"raw": 84,
 "error": null,
 "secs": 0.9
 },
@@ -684,9 +684,9 @@
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 103,
+"raw": 105,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Oura",
@@ -694,13 +694,13 @@
 "status": "ok",
 "raw": 97,
 "error": null,
-"secs": 0.9
+"secs": 0.7
 },
 {
 "company": "Compass",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 169,
+"raw": 162,
 "error": null,
 "secs": 0.9
 },
@@ -708,9 +708,9 @@
 "company": "BetterUp",
 "ats": "ashby",
 "status": "ok",
-"raw": 9,
+"raw": 8,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Calm",
@@ -732,9 +732,9 @@
 "company": "Intercom",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 132,
+"raw": 130,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Sentry",
@@ -742,7 +742,7 @@
 "status": "ok",
 "raw": 40,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "PagerDuty",
@@ -750,23 +750,23 @@
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 386,
+"raw": 382,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Palantir",
 "ats": "lever",
 "status": "ok",
-"raw": 299,
+"raw": 303,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Flock Safety",
@@ -780,7 +780,7 @@
 "company": "Ramp",
 "ats": "ashby",
 "status": "ok",
-"raw": 182,
+"raw": 181,
 "error": null,
 "secs": 0.4
 },
@@ -788,17 +788,17 @@
 "company": "Linear",
 "ats": "ashby",
 "status": "ok",
-"raw": 30,
+"raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Vanta",
 "ats": "ashby",
 "status": "ok",
-"raw": 60,
+"raw": 58,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Cursor (Anysphere)",
@@ -806,13 +806,13 @@
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.1
+"secs": 9.3
 },
 {
 "company": "Perplexity",
 "ats": "ashby",
 "status": "ok",
-"raw": 148,
+"raw": 146,
 "error": null,
 "secs": 0.2
 },
@@ -820,9 +820,9 @@
 "company": "ElevenLabs",
 "ats": "ashby",
 "status": "ok",
-"raw": 106,
+"raw": 107,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Replit",
@@ -830,15 +830,15 @@
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Supabase",
 "ats": "ashby",
 "status": "ok",
-"raw": 82,
+"raw": 83,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "PostHog",
@@ -860,9 +860,9 @@
 "company": "Hex",
 "ats": "ashby",
 "status": "ok",
-"raw": 43,
+"raw": 45,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Sierra",
@@ -870,23 +870,23 @@
 "status": "ok",
 "raw": 201,
 "error": null,
-"secs": 0.6
+"secs": 1.0
 },
 {
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 378,
+"raw": 379,
 "error": null,
-"secs": 0.9
+"secs": 1.2
 },
 {
 "company": "Cohere",
 "ats": "ashby",
 "status": "ok",
-"raw": 117,
+"raw": 118,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Writer",
@@ -894,7 +894,7 @@
 "status": "ok",
 "raw": 45,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "Hebbia",
@@ -902,7 +902,7 @@
 "status": "ok",
 "raw": 23,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Runway",
@@ -910,15 +910,15 @@
 "status": "ok",
 "raw": 3,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Glean",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 120,
+"raw": 114,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Quora",
@@ -926,15 +926,15 @@
 "status": "ok",
 "raw": 8,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Attentive",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 29,
+"raw": 26,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Zoox",
@@ -942,13 +942,13 @@
 "status": "ok",
 "raw": 245,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Nuro",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 106,
+"raw": 105,
 "error": null,
 "secs": 0.3
 },
@@ -956,23 +956,23 @@
 "company": "Wealthfront",
 "ats": "lever",
 "status": "ok",
-"raw": 19,
+"raw": 18,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Gong",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 77,
+"raw": 79,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Strava",
 "ats": "ashby",
 "status": "ok",
-"raw": 23,
+"raw": 24,
 "error": null,
 "secs": 0.1
 },
@@ -980,15 +980,15 @@
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 183,
+"raw": 180,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Spotify",
 "ats": "lever",
 "status": "ok",
-"raw": 102,
+"raw": 104,
 "error": null,
 "secs": 0.5
 },
@@ -1012,7 +1012,7 @@
 "company": "Angi",
 "ats": "ashby",
 "status": "ok",
-"raw": 28,
+"raw": 27,
 "error": null,
 "secs": 0.1
 },
@@ -1020,15 +1020,15 @@
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 240,
+"raw": 232,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Wiz",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 98,
+"raw": 96,
 "error": null,
 "secs": 0.3
 },
@@ -1036,7 +1036,7 @@
 "company": "Alloy",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 34,
+"raw": 33,
 "error": null,
 "secs": 0.2
 },
@@ -1044,28 +1044,12 @@
 "company": "Olo",
 "ats": "lever",
 "status": "ok",
-"raw": 18,
-"error": null,
-"secs": 0.4
-},
-{
-"company": "Yext",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 37,
+"raw": 16,
 "error": null,
 "secs": 0.2
 },
 {
-"company": "Taboola",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 33,
-"error": null,
-"secs": 0.1
-},
-{
-"company": "Maven Clinic",
+"company": "Yext",
 "ats": "greenhouse",
 "status": "ok",
 "raw": 34,
@@ -1073,20 +1057,36 @@
 "secs": 0.1
 },
 {
+"company": "Taboola",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 30,
+"error": null,
+"secs": 0.3
+},
+{
+"company": "Maven Clinic",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 35,
+"error": null,
+"secs": 0.3
+},
+{
 "company": "Headway",
 "ats": "ashby",
 "status": "ok",
-"raw": 85,
+"raw": 84,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Alma",
 "ats": "ashby",
 "status": "ok",
-"raw": 28,
+"raw": 30,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Capsule",
@@ -1100,7 +1100,7 @@
 "company": "Lemonade",
 "ats": "ashby",
 "status": "ok",
-"raw": 41,
+"raw": 40,
 "error": null,
 "secs": 0.1
 },
@@ -1116,7 +1116,7 @@
 "company": "Dataiku",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 15,
+"raw": 16,
 "error": null,
 "secs": 0.1
 },
@@ -1124,15 +1124,15 @@
 "company": "Kalshi",
 "ats": "ashby",
 "status": "ok",
-"raw": 43,
+"raw": 42,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Polymarket",
 "ats": "ashby",
 "status": "ok",
-"raw": 32,
+"raw": 33,
 "error": null,
 "secs": 0.1
 },
@@ -1140,7 +1140,7 @@
 "company": "Zip",
 "ats": "ashby",
 "status": "ok",
-"raw": 110,
+"raw": 111,
 "error": null,
 "secs": 0.2
 },
@@ -1150,15 +1150,15 @@
 "status": "ok",
 "raw": 228,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Komodo Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 20,
+"raw": 19,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rho",
@@ -1180,7 +1180,7 @@
 "company": "Ridgeline",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 26,
+"raw": 25,
 "error": null,
 "secs": 0.2
 },
@@ -1188,15 +1188,15 @@
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 32,
+"raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Public",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 5,
+"raw": 7,
 "error": null,
 "secs": 0.1
 },
@@ -1204,17 +1204,17 @@
 "company": "Salesforce",
 "ats": "workday",
 "status": "ok",
-"raw": 7,
+"raw": 3,
 "error": null,
-"secs": 10.8
+"secs": 8.4
 },
 {
 "company": "Adobe",
 "ats": "workday",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 25.6
+"secs": 24.4
 },
 {
 "company": "NVIDIA",
@@ -1222,31 +1222,31 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 51.9
+"secs": 55.9
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 40,
+"raw": 39,
 "error": null,
-"secs": 97.6
+"secs": 81.4
 },
 {
 "company": "Capital One",
 "ats": "workday",
 "status": "ok",
-"raw": 224,
+"raw": 221,
 "error": null,
-"secs": 295.1
+"secs": 295.7
 },
 {
 "company": "Mastercard",
 "ats": "workday",
 "status": "ok",
-"raw": 2,
+"raw": 1,
 "error": null,
-"secs": 26.9
+"secs": 39.1
 },
 {
 "company": "Disney",
@@ -1254,15 +1254,15 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 82.6
+"secs": 30.1
 },
 {
 "company": "Warner Bros. Discovery",
 "ats": "workday",
 "status": "ok",
-"raw": 4,
+"raw": 2,
 "error": null,
-"secs": 29.5
+"secs": 17.3
 },
 {
 "company": "Autodesk",
@@ -1270,15 +1270,15 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 80.1
+"secs": 27.6
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 19,
+"raw": 20,
 "error": null,
-"secs": 51.9
+"secs": 67.4
 },
 {
 "company": "Zillow",
@@ -1286,15 +1286,15 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 69.6
+"secs": 38.3
 },
 {
 "company": "BlackRock",
 "ats": "workday",
 "status": "ok",
-"raw": 8,
+"raw": 9,
 "error": null,
-"secs": 34.2
+"secs": 65.5
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 4.0
+"secs": 2.7
 },
 {
 "company": "Amazon",
@@ -1310,15 +1310,15 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 23.8
+"secs": 21.4
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 138,
+"raw": 144,
 "error": null,
-"secs": 108.1
+"secs": 119.5
 }
 ],
 "companies_tracked": 163
@@ -1444,6 +1444,50 @@
 "is_new": false
 },
 {
+"id": "fe4afd7bc4bd",
+"title": "Customer Support Strategy & Operations Analyst",
+"company": "Okta",
+"url": "https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562",
+"source": "greenhouse",
+"locations": [
+"Bellevue",
+"Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"Chicago",
+"San Francisco"
+],
+"primary_location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"buckets": [
+"bay"
+],
+"role": "strategy",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 148000,
+"max": 204000,
+"source": "parsed",
+"all": [
+[
+148000,
+204000
+],
+[
+132000,
+182000
+]
+]
+},
+"years_min": 2,
+"posted": "2026-12-01",
+"snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
+"tags": [
+"saas"
+],
+"score": 87,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
 "id": "7cc58bab0d02",
 "title": "RFP Strategy & Operations Analyst",
 "company": "Sierra",
@@ -1476,55 +1520,7 @@
 "tags": [
 "ai"
 ],
-"score": 87,
-"first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "c251cad4e964",
-"title": "Product Marketing Manager - Banking & Payments",
-"company": "Mercury",
-"url": "https://job-boards.greenhouse.io/mercury/jobs/6270505004",
-"source": "greenhouse",
-"locations": [
-"Any Office or Remote",
-"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
-],
-"primary_location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "pmm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 142900,
-"max": 160700,
-"source": "parsed",
-"all": [
-[
-142900,
-160700
-],
-[
-128600,
-144600
-],
-[
-135000,
-151900
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-24",
-"snippet": "In 1933, Harry Beck introduced a radically different map of the London Underground. Rather than faithfully depicting the geography of London, he simplified the sprawling transit network into clean lines, clear connections, and a system that anyone could navigate. Distances were distorted, angles were standardized, and unnecessary details disappeared. The result was something far more useful than a geographically accu",
-"tags": [
-"fintech"
-],
-"score": 84,
+"score": 82,
 "first_seen": "2026-11-24",
 "is_new": false
 },
@@ -1904,16 +1900,120 @@
 "is_new": true
 },
 {
-"id": "a5522b099c52",
-"title": "Associate Manager, New Verticals - In-Store AI Platform Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8350225",
-"source": "greenhouse",
+"id": "943d175b9532",
+"title": "Senior Associate, Product Manager",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Product-Manager_R1003908-1",
+"source": "workday",
 "locations": [
-"New York",
-"New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Seattle, WA; Washington, DC; Chicago, IL; Tempe, AZ"
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
 ],
-"primary_location": "New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Seattle, WA; Washington, DC; Chicago, IL; Tempe, AZ",
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 121300,
+"max": 138400,
+"source": "parsed",
+"all": [
+[
+111200,
+126900
+],
+[
+121300,
+138400
+],
+[
+101100,
+115400
+]
+]
+},
+"years_min": 2,
+"posted": "2026-12-01",
+"snippet": "Senior Associate, Product Manager Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and values",
+"tags": [
+"fintech"
+],
+"score": 80,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "0dac71c31d87",
+"title": "Senior Associate, Product Manager, Customer Restrictions",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Product-Manager--Customer-Restrictions_R1006686-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Philadelphia, PA",
+"Richmond, VA",
+"Wilmington, DE"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 121300,
+"max": 138400,
+"source": "parsed",
+"all": [
+[
+111200,
+126900
+],
+[
+121300,
+138400
+],
+[
+101100,
+115400
+],
+[
+101100,
+115400
+],
+[
+101100,
+115400
+]
+]
+},
+"years_min": 2,
+"posted": "2026-12-01",
+"snippet": "Senior Associate, Product Manager, Customer Restrictions Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilit",
+"tags": [
+"fintech"
+],
+"score": 80,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "4b0b162a0fab",
+"title": "Associate, Brand Deals Growth Strategy (3P Enablement), YouTube",
+"company": "YouTube",
+"url": "https://www.google.com/about/careers/applications/jobs/results/75384460995896006-associate-brand-deals-growth-strategy-3p-enablement-youtube",
+"source": "google",
+"locations": [
+"New York, NY, USA",
+"San Bruno, CA, USA"
+],
+"primary_location": "New York, NY, USA",
 "buckets": [
 "bay",
 "nyc"
@@ -1922,22 +2022,21 @@
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 124000,
+"max": 177000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+124000,
+177000
 ]
 ]
 },
 "years_min": 4,
-"posted": "2026-11-03",
-"snippet": "About the Team New Verticals is an exciting team at DoorDash that is building and scaling new ways to delight our customers beyond restaurant delivery. Our broader Central Operations team is responsible for delivery quality and efficiency across all sides of our marketplace. We do this by identifying efficiencies, building product tooling, and launching operational processes at scale. You will own metrics, pull opera",
+"posted": null,
+"snippet": "ation from the following: New York, NY, USA; San Bruno, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in product marketing, go-to-market strategy, business operations, sales enablement, or digital agency strategy within the technology or digital media sectors. Experience analyzing data (using spreadsheets or SQL) to extract business insights and translat",
 "tags": [
-"consumer",
-"s&o"
+"bigtech"
 ],
 "score": 79,
 "first_seen": "2026-11-14",
@@ -1983,37 +2082,48 @@
 "is_new": false
 },
 {
-"id": "d10884d972f6",
-"title": "RFP Strategy & Operations, Public Sector",
-"company": "Sierra",
-"url": "https://jobs.ashbyhq.com/Sierra/ff028e8c-4406-4888-bfef-69646be37cb8",
-"source": "ashby",
+"id": "c251cad4e964",
+"title": "Product Marketing Manager - Banking & Payments",
+"company": "Mercury",
+"url": "https://job-boards.greenhouse.io/mercury/jobs/6270505004",
+"source": "greenhouse",
 "locations": [
-"San Francisco, CA"
+"Any Office or Remote",
+"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
 ],
-"primary_location": "San Francisco, CA",
+"primary_location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
 "buckets": [
-"bay"
+"bay",
+"nyc",
+"remote"
 ],
-"role": "strategy",
+"role": "pmm",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 180000,
-"max": 220000,
-"source": "structured",
+"min": 142900,
+"max": 160700,
+"source": "parsed",
 "all": [
 [
-180000,
-220000
+142900,
+160700
+],
+[
+128600,
+144600
+],
+[
+135000,
+151900
 ]
 ]
 },
 "years_min": 2,
 "posted": "2026-11-24",
-"snippet": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia. We are guided by a set of values that a",
+"snippet": "In 1933, Harry Beck introduced a radically different map of the London Underground. Rather than faithfully depicting the geography of London, he simplified the sprawling transit network into clean lines, clear connections, and a system that anyone could navigate. Distances were distorted, angles were standardized, and unnecessary details disappeared. The result was something far more useful than a geographically accu",
 "tags": [
-"ai"
+"fintech"
 ],
 "score": 79,
 "first_seen": "2026-11-24",
@@ -2055,107 +2165,6 @@
 ],
 "score": 79,
 "first_seen": "2026-11-28",
-"is_new": true
-},
-{
-"id": "5a98b94e5beb",
-"title": "Product Management, GenAI Platforms",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Management--GenAI-Platforms_R1004353-1",
-"source": "workday",
-"locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 219000,
-"max": 249900,
-"source": "parsed",
-"all": [
-[
-182500,
-208300
-],
-[
-149800,
-171000
-],
-[
-200700,
-229100
-],
-[
-164800,
-188100
-],
-[
-219000,
-249900
-],
-[
-179700,
-205100
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-23",
-"snippet": "Product Management, GenAI Platforms Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and valu",
-"tags": [
-"fintech"
-],
-"score": 78,
-"first_seen": "2026-11-23",
-"is_new": false
-},
-{
-"id": "966ceb4c19e7",
-"title": "Manager, Product Manager - Identity Theft Protection",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager---Identity-Theft-Protection_R1006343-2",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-23",
-"snippet": "Manager, Product Manager - Identity Theft Protection Manager, Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the",
-"tags": [
-"fintech"
-],
-"score": 78,
-"first_seen": "2026-11-23",
 "is_new": false
 },
 {
@@ -2268,86 +2277,6 @@
 "is_new": false
 },
 {
-"id": "2d69df9c1ae7",
-"title": "Business Manager, Commercial Treasury Management Product Strategy & Analytics",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager--Commercial-Treasury-Management-Product-Strategy---Analytics_R1005983-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-30",
-"snippet": "Business Manager, Commercial Treasury Management Product Strategy & Analytics Summary: The Business Manager role sits within the Commercial Treasury Management (TM) Product Strategy & Analytics team, whose mission is to optimize the product business and inform strategic decisions to shape a payments destination that wins in the middle market. As the lead for our TM Strategy pillar, you will inform and shape the futur",
-"tags": [
-"fintech"
-],
-"score": 78,
-"first_seen": "2026-11-30",
-"is_new": true
-},
-{
-"id": "3406de786412",
-"title": "Product Manager II - RUM",
-"company": "Datadog",
-"url": "https://careers.datadoghq.com/detail/8430647/?gh_jid=8430647",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, New York, USA"
-],
-"primary_location": "New York, New York, USA",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 155000,
-"max": 190000,
-"source": "parsed",
-"all": [
-[
-155000,
-190000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-30",
-"snippet": "Datadog Real User Monitoring (RUM) provides deep insight into frontend applications’ availability and performance. With Datadog RUM, customers monitor the health of their user experiences in real time and across all types of devices and frameworks: web, mobile, smartTVs, etc. Their frontend issues are correlated with backend telemetry (traces, logs, infrastructure metrics, database queries, etc.), their synthetic tes",
-"tags": [
-"saas"
-],
-"score": 78,
-"first_seen": "2026-11-30",
-"is_new": true
-},
-{
 "id": "50661865a848",
 "title": "Product Manager, Agent Product",
 "company": "Hex",
@@ -2383,6 +2312,53 @@
 "snippet": "About Hex Hex is growing our team of builders on a mission to make everyone a data person. Our platform solves key pain points with today’s data and analytics tooling, and empowers anyone to explore data using natural language, with or without code, on trusted context. Thousands of customers like Ramp , Figma , Stubhub , Anthropic, and Gamma love Hex for our beautiful UI, agentic superpowers, and boundless flexibilit",
 "tags": [
 "data"
+],
+"score": 78,
+"first_seen": "2026-11-30",
+"is_new": true
+},
+{
+"id": "2d69df9c1ae7",
+"title": "Business Manager, Commercial Treasury Management Product Strategy & Analytics",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager--Commercial-Treasury-Management-Product-Strategy---Analytics_R1005983-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-01",
+"snippet": "Business Manager, Commercial Treasury Management Product Strategy & Analytics Summary: The Business Manager role sits within the Commercial Treasury Management (TM) Product Strategy & Analytics team, whose mission is to optimize the product business and inform strategic decisions to shape a payments destination that wins in the middle market. As the lead for our TM Strategy pillar, you will inform and shape the futur",
+"tags": [
+"fintech"
 ],
 "score": 78,
 "first_seen": "2026-11-30",
@@ -2468,68 +2444,16 @@
 "is_new": false
 },
 {
-"id": "f6006eec3abc",
-"title": "Sales Strategy and Analytics Manager",
-"company": "Box",
-"url": "https://job-boards.greenhouse.io/boxinc/jobs/8397132",
-"source": "greenhouse",
+"id": "824a02a0ee1b",
+"title": "Product Manager, Healthcare",
+"company": "OpenAI",
+"url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
+"source": "ashby",
 "locations": [
-"Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States, San Francisco, CA, United States, United States",
-"New York City Office"
+"San Francisco",
+"San Francisco, California"
 ],
-"primary_location": "Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States, San Francisco, CA, United States, United States",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 109500,
-"max": 152000,
-"source": "parsed",
-"all": [
-[
-109500,
-152000
-],
-[
-109500,
-152000
-],
-[
-109500,
-152000
-],
-[
-109500,
-152000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-24",
-"snippet": "WHAT IS BOX? Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI. We help companies thrive in the new AI-first era of business. Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Na",
-"tags": [
-"saas"
-],
-"score": 76,
-"first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "53f289be491c",
-"title": "Product Manager, Self-serve Growth",
-"company": "Cloudflare",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8406966?gh_jid=8406966",
-"source": "greenhouse",
-"locations": [
-"Austin, TX",
-"Hybrid",
-"San Francisco, CA"
-],
-"primary_location": "San Francisco, CA",
+"primary_location": "San Francisco",
 "buckets": [
 "bay"
 ],
@@ -2537,25 +2461,25 @@
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 179000,
-"max": 230000,
-"source": "parsed",
+"min": 401000,
+"max": 510000,
+"source": "structured",
 "all": [
 [
-179000,
-230000
+401000,
+510000
 ]
 ]
 },
 "years_min": null,
-"posted": "2026-11-24",
-"snippet": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code",
+"posted": "2026-12-01",
+"snippet": "About the team The OpenAI Healthcare team builds AI products that equip players across the healthcare ecosystem to transform their clinical and operational workflows. We are a mission-driven organization focused on ensuring AI delivers better health outcomes at population-level scale. We work closely with OpenAI’s health research team to turn the latest model developments into useful products that embed in the health",
 "tags": [
-"saas"
+"ai"
 ],
 "score": 76,
-"first_seen": "2026-11-24",
-"is_new": false
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "33642e01fdf0",
@@ -2597,100 +2521,6 @@
 "years_min": 1,
 "posted": "2026-11-09",
 "snippet": "Senior Associate, Product Manager - Trade Credit Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand",
-"tags": [
-"fintech"
-],
-"score": 75,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "ddf0a5910706",
-"title": "Senior Associate, Product Management - Secured Card",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Product-Management---Secured-Card_R1005145-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 121300,
-"max": 138400,
-"source": "parsed",
-"all": [
-[
-111200,
-126900
-],
-[
-121300,
-138400
-],
-[
-101100,
-115400
-]
-]
-},
-"years_min": 1,
-"posted": "2026-11-09",
-"snippet": "Senior Associate, Product Management - Secured Card Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, br",
-"tags": [
-"fintech"
-],
-"score": 75,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "943d175b9532",
-"title": "Senior Associate, Product Manager",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Product-Manager_R1003908-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 121300,
-"max": 138400,
-"source": "parsed",
-"all": [
-[
-111200,
-126900
-],
-[
-121300,
-138400
-],
-[
-101100,
-115400
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-12",
-"snippet": "Senior Associate, Product Manager Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and values",
 "tags": [
 "fintech"
 ],
@@ -3319,98 +3149,85 @@
 "is_new": false
 },
 {
-"id": "72a5bdc2db94",
-"title": "Manager, Product Management - Data Infrastructure for Collections Platform",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---Data-Infrastructure-for-Collections-Platform_R1003760-1",
-"source": "workday",
+"id": "d10884d972f6",
+"title": "RFP Strategy & Operations, Public Sector",
+"company": "Sierra",
+"url": "https://jobs.ashbyhq.com/Sierra/ff028e8c-4406-4888-bfef-69646be37cb8",
+"source": "ashby",
 "locations": [
-"McLean, VA",
-"New York, NY"
+"San Francisco, CA"
 ],
-"primary_location": "New York, NY",
+"primary_location": "San Francisco, CA",
 "buckets": [
-"nyc"
+"bay"
 ],
-"role": "pm",
+"role": "strategy",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
+"min": 180000,
+"max": 220000,
+"source": "structured",
 "all": [
 [
-164800,
-188100
-],
-[
-179700,
-205100
+180000,
+220000
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-10-16",
-"snippet": "Manager, Product Management - Data Infrastructure for Collections Platform Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale",
+"years_min": 2,
+"posted": "2026-11-24",
+"snippet": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia. We are guided by a set of values that a",
 "tags": [
-"fintech"
+"ai"
 ],
-"score": 73,
-"first_seen": "2026-11-14",
+"score": 74,
+"first_seen": "2026-11-24",
 "is_new": false
 },
 {
-"id": "b193dc145345",
-"title": "Manager, Product Management – Customer Resiliency Data Platform (US Card)",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---Customer-Resiliency-Data-Platform--US-Card-_R1003393-1",
-"source": "workday",
+"id": "b927decf1e54",
+"title": "Renewals Strategy and Operations Manager",
+"company": "Okta",
+"url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566",
+"source": "greenhouse",
 "locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
+"Bellevue",
+"Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"Chicago",
+"San Francisco"
 ],
-"primary_location": "New York, NY",
+"primary_location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
 "buckets": [
-"nyc"
+"bay"
 ],
-"role": "pm",
+"role": "strategy",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 179700,
-"max": 205100,
+"min": 173000,
+"max": 238000,
 "source": "parsed",
 "all": [
 [
-149800,
-171000
+173000,
+238000
 ],
 [
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
+154000,
+212000
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-10-16",
-"snippet": "Manager, Product Management – Customer Resiliency Data Platform (US Card) Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale,",
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
 "tags": [
-"fintech"
+"saas"
 ],
-"score": 73,
-"first_seen": "2026-11-14",
-"is_new": false
+"score": 74,
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "648d1f163e09",
@@ -5204,58 +5021,6 @@
 "is_new": false
 },
 {
-"id": "ca48a7b9128e",
-"title": "Manager, Product Manager, Customer Restrictions",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager--Customer-Restrictions_R1001995-2",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Philadelphia, PA",
-"Wilmington, DE"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-20",
-"snippet": "Manager, Product Manager, Customer Restrictions Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, tale",
-"tags": [
-"fintech"
-],
-"score": 73,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "d37097ca511a",
 "title": "Business Manager, Marketing, Analytics & Product Strategy",
 "company": "Capital One",
@@ -5340,40 +5105,45 @@
 "is_new": false
 },
 {
-"id": "cf27e28b4147",
-"title": "Associate, Ads Finance & Strategy",
-"company": "Netflix",
-"url": "https://explore.jobs.netflix.net/careers/job/790319702952",
-"source": "eightfold",
+"id": "966ceb4c19e7",
+"title": "Manager, Product Manager - Identity Theft Protection",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager---Identity-Theft-Protection_R1006343-2",
+"source": "workday",
 "locations": [
-"New York, New York, United States of America"
+"McLean, VA",
+"New York, NY"
 ],
-"primary_location": "New York, New York, United States of America",
+"primary_location": "New York, NY",
 "buckets": [
 "nyc"
 ],
-"role": "adjacent",
-"seniority": "entry",
+"role": "pm",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 180000,
-"max": 275000,
+"min": 179700,
+"max": 205100,
 "source": "parsed",
 "all": [
 [
-180000,
-275000
+164800,
+188100
+],
+[
+179700,
+205100
 ]
 ]
 },
 "years_min": 3,
 "posted": "2026-11-23",
-"snippet": "At Netflix, our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition and cutting-edge technology. Come be a part of what’s next. The Advertising team is charged with buildin",
+"snippet": "Manager, Product Manager - Identity Theft Protection Manager, Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the",
 "tags": [
-"media"
+"fintech"
 ],
-"score": 72,
-"first_seen": "2026-11-24",
+"score": 73,
+"first_seen": "2026-11-23",
 "is_new": false
 },
 {
@@ -5461,84 +5231,6 @@
 "is_new": false
 },
 {
-"id": "78f27168930d",
-"title": "Technical Product Manager, CX Tooling",
-"company": "Polymarket",
-"url": "https://jobs.ashbyhq.com/polymarket/b4e518a5-9946-445e-be88-05eb0a464ea3",
-"source": "ashby",
-"locations": [
-"New York",
-"New York, NY"
-],
-"primary_location": "New York",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 200000,
-"max": 250000,
-"source": "structured",
-"all": [
-[
-200000,
-250000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-01",
-"snippet": "About Polymarket Polymarket is the world's largest prediction market platform. We enable individuals to express views on real-world events by trading on outcomes across politics, economics, sports, culture, and current affairs. Built as a peer-to-peer marketplace with no centralized \"house,\" Polymarket aggregates diverse opinions into transparent, market-based probabilities that reflect collective expectations about ",
-"tags": [
-"fintech"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "e1355e063234",
-"title": "Product Manager, Platform",
-"company": "Perplexity",
-"url": "https://jobs.ashbyhq.com/Perplexity/a8c79425-eb48-40e0-8557-93460fa67097",
-"source": "ashby",
-"locations": [
-"New York City",
-"New York City, New York",
-"San Francisco"
-],
-"primary_location": "New York City",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 250000,
-"max": 340000,
-"source": "structured",
-"all": [
-[
-250000,
-340000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-02",
-"snippet": "What you’ll do Understand the needs of the teams that use our platforms and the customers who depend on them. Use product data, operational feedback, and recurring quality issues to identify the highest-impact problems, and then solve them. Turn recurring needs into shared services, tools, and workflows that reduce duplicated work. Exercise judgment about when to build a reusable capability, use an existing solution,",
-"tags": [
-"ai"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "d94657dfc196",
 "title": "Product Manager | Procurement",
 "company": "Ramp",
@@ -5614,46 +5306,6 @@
 "snippet": "About the Team OpenAI is building AI products for serious professional work. We’re going deep on finance with a committed team focused on unlocking the potential of AI in this vertical: working closely with industry experts and users to build bespoke solutions that help finance professionals do real work. OpenAI’s Financial Services team works closely with customers to understand where AI can improve the economics an",
 "tags": [
 "ai"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "12f6c8c7fbea",
-"title": "Senior Associate - Strategy & Operations - Insurance",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8286890",
-"source": "greenhouse",
-"locations": [
-"New York",
-"San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Boston, MA; New York, NY"
-],
-"primary_location": "San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Boston, MA; New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 105400,
-"max": 155000,
-"source": "parsed",
-"all": [
-[
-105400,
-155000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-16",
-"snippet": "About the Team The Risk & Insurance team at DoorDash is building the next generation of insurance capabilities for the company from the ground up. Insurance is one of DoorDash’s largest cost of revenue items, making this a highly impactful area with meaningful influence on the company’s bottom line. We partner across insurance, operations, and product development to create solutions that improve safety, reduce costs,",
-"tags": [
-"consumer",
-"s&o"
 ],
 "score": 71,
 "first_seen": "2026-11-14",
@@ -5769,53 +5421,6 @@
 "snippet": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling",
 "tags": [
 "ai"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "828f48222adf",
-"title": "Business Manager - AI Coding Tools Strategy & Analytics",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Manager---AI-Coding-Tools-Strategy---Analytics_R1004451-2",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-09",
-"snippet": "Business Manager - AI Coding Tools Strategy & Analytics Capital One is embarking on a bold new enterprise imperative to Transform Analysis with AI across the company. This imperative will transform how enterprise data, AI, and analytical capabilities are delivered and consumed across the company to drive business outcomes, accelerate analytical workflows, and create more seamless experiences for our analysts and mode",
-"tags": [
-"fintech"
 ],
 "score": 71,
 "first_seen": "2026-11-14",
@@ -6053,42 +5658,93 @@
 "is_new": false
 },
 {
-"id": "a56b2ca3affa",
-"title": "Strategy Manager",
-"company": "Stitch Fix",
-"url": "https://www.stitchfix.com/careers/jobs?gh_jid=8412334&gh_jid=8412334",
+"id": "f6006eec3abc",
+"title": "Sales Strategy and Analytics Manager",
+"company": "Box",
+"url": "https://job-boards.greenhouse.io/boxinc/jobs/8397132",
 "source": "greenhouse",
 "locations": [
-"Remote, USA",
-"San Francisco, CA"
+"Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States, San Francisco, CA, United States, United States",
+"New York City Office"
 ],
-"primary_location": "San Francisco, CA",
+"primary_location": "Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States, San Francisco, CA, United States, United States",
 "buckets": [
 "bay",
-"remote"
+"nyc"
 ],
 "role": "strategy",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 145000,
-"max": 180000,
+"min": 109500,
+"max": 152000,
 "source": "parsed",
 "all": [
 [
-145000,
-180000
+109500,
+152000
+],
+[
+109500,
+152000
+],
+[
+109500,
+152000
+],
+[
+109500,
+152000
 ]
 ]
 },
 "years_min": 4,
-"posted": "2026-11-23",
-"snippet": "About Stitch Fix, Inc. Stitch Fix (NASDAQ: SFIX) Stitch Fix is redefining retail by combining human creativity with advanced data science and Generative AI. As we build the future of personalized shopping, we’re equally committed to building yours. We believe in investing in our team as much as our technology. Join us to be a trendsetter in the industry and help us redefine what’s possible for our clients, while we h",
+"posted": "2026-11-24",
+"snippet": "WHAT IS BOX? Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI. We help companies thrive in the new AI-first era of business. Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Na",
 "tags": [
-"consumer"
+"saas"
 ],
 "score": 71,
-"first_seen": "2026-11-23",
+"first_seen": "2026-11-24",
+"is_new": false
+},
+{
+"id": "53f289be491c",
+"title": "Product Manager, Self-serve Growth",
+"company": "Cloudflare",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8406966?gh_jid=8406966",
+"source": "greenhouse",
+"locations": [
+"Austin, TX",
+"Hybrid",
+"San Francisco, CA"
+],
+"primary_location": "San Francisco, CA",
+"buckets": [
+"bay"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179000,
+"max": 230000,
+"source": "parsed",
+"all": [
+[
+179000,
+230000
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-24",
+"snippet": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code",
+"tags": [
+"saas"
+],
+"score": 71,
+"first_seen": "2026-11-24",
 "is_new": false
 },
 {
@@ -6129,119 +5785,92 @@
 "is_new": true
 },
 {
-"id": "d9ab39c1e2d3",
-"title": "Manager, Program Accreditation Strategy",
-"company": "Oscar Health",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8415837",
+"id": "013a2cfe7754",
+"title": "Product Manager, Tax and Treasury Systems",
+"company": "MongoDB",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8395643",
 "source": "greenhouse",
 "locations": [
-"New York, NY",
-"Tempe, Arizona, United States"
+"Remote Florida",
+"United States"
 ],
-"primary_location": "New York, NY",
+"primary_location": "United States",
 "buckets": [
-"nyc"
+"remote"
 ],
-"role": "strategy",
+"role": "pm",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 100602,
-"max": 132040,
+"min": 106000,
+"max": 209000,
 "source": "parsed",
 "all": [
 [
-100602,
-132040
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-24",
-"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
-"tags": [
-"health"
-],
-"score": 70,
-"first_seen": "2026-11-25",
-"is_new": false
-},
-{
-"id": "63d258d8449e",
-"title": "Manager, Program Accreditation Strategy",
-"company": "Oscar Health",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8414715",
-"source": "greenhouse",
-"locations": [
-"New York, NY",
-"New York, New York, United States"
-],
-"primary_location": "New York, New York, United States",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 111780,
-"max": 146711,
-"source": "parsed",
-"all": [
-[
-111780,
-146711
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-24",
-"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
-"tags": [
-"health"
-],
-"score": 70,
-"first_seen": "2026-11-25",
-"is_new": false
-},
-{
-"id": "eb01d92f5a95",
-"title": "Strategist, Agent Development - Travel, Transportation and Hospitality",
-"company": "Sierra",
-"url": "https://jobs.ashbyhq.com/Sierra/1e40515a-c2d9-4657-8a44-a99d6d49b15b",
-"source": "ashby",
-"locations": [
-"New York, NY",
-"San Francisco, CA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 200000,
-"max": 290000,
-"source": "structured",
-"all": [
-[
-200000,
-290000
+106000,
+209000
 ]
 ]
 },
 "years_min": null,
-"posted": "2026-10-01",
-"snippet": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia. We are guided by a set of values that a",
+"posted": "2026-12-02",
+"snippet": "Product Manager, Tax and Treasury Systems Finance Systems Product Management, MongoDB About the Role MongoDB is looking for a Product Manager to drive the product development and delivery of Tax & Treasury capabilities, leveraging enterprise tax, treasury, and banking platforms integrated with NetSuite, Salesforce, and other finance systems. If you enjoy the kind of work where a well-made system quietly keeps a globa",
 "tags": [
-"ai"
+"saas"
+],
+"score": 70,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "f7df50f87d97",
+"title": "Manager, Global Pipeline Strategy & Sales Development Planning",
+"company": "Databricks",
+"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8855539002",
+"source": "greenhouse",
+"locations": [
+"San Francisco, California",
+"San Francisco, California; United States"
+],
+"primary_location": "San Francisco, California; United States",
+"buckets": [
+"bay"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 191000,
+"max": 262550,
+"source": "parsed",
+"all": [
+[
+191000,
+262550
+],
+[
+171800,
+236300
+],
+[
+162300,
+223200
+],
+[
+152800,
+210100
+]
+]
+},
+"years_min": null,
+"posted": "2026-10-21",
+"snippet": "SLSQ427R609 The Global Pipeline Strategy & Execution team sits at the heart of Databricks’ GTM engine. We set the pipeline targets the company runs on, monitor global pipeline health, evaluate performance, and architect the future top-of-funnel operating model. We are seeking a strategic, high-leverage Manager / Senior Strategy Lead to serve as the central strategic spine for global pipeline strategy, executive pipel",
+"tags": [
+"data"
 ],
 "score": 69,
-"first_seen": "2026-11-14",
-"is_new": false
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "0f1d5d909233",
@@ -6398,45 +6027,6 @@
 "is_new": false
 },
 {
-"id": "cb5caba9125f",
-"title": "Strategic Finance Analyst II - AI & Data Systems",
-"company": "Snowflake",
-"url": "https://jobs.ashbyhq.com/snowflake/e8b43774-6ade-4c0a-ab68-9d92fc4ace7b",
-"source": "ashby",
-"locations": [
-"Menlo Park, California",
-"US-CA-Menlo Park"
-],
-"primary_location": "US-CA-Menlo Park",
-"buckets": [
-"bay",
-"remote"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 110000,
-"max": 143800,
-"source": "structured",
-"all": [
-[
-110000,
-143800
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-24",
-"snippet": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dyn",
-"tags": [
-"data"
-],
-"score": 69,
-"first_seen": "2026-11-24",
-"is_new": false
-},
-{
 "id": "85318a6a988a",
 "title": "Product Manager",
 "company": "Google",
@@ -6468,47 +6058,6 @@
 "snippet": "VfPpkd-kBDsod\" aria-hidden='true'>email Email a friend Minimum qualifications: Bachelor’s degree in Computer Science, Engineering, Business Administration, Management Information Systems (MIS) or a related field and 3 years of experience in the job offered or in a Product Management-related occupation. Alternatively, will accept a Master’s degree in Computer Science, Engineering, Business Administration, Management I",
 "tags": [
 "bigtech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "14acf978c97d",
-"title": "Product Manager, Care Delivery",
-"company": "Maven Clinic",
-"url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8860743002",
-"source": "greenhouse",
-"locations": [
-"New York, NY",
-"San Francisco, CA; Remote, US",
-"Seattle, WA; Remote"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 155000,
-"max": 185000,
-"source": "parsed",
-"all": [
-[
-155000,
-185000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-01",
-"snippet": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical o",
-"tags": [
-"health"
 ],
 "score": 68,
 "first_seen": "2026-11-14",
@@ -6607,58 +6156,6 @@
 "years_min": 3,
 "posted": "2026-10-06",
 "snippet": "Manager, Product Manager - Enterprise Payments - Core Platform Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, cap",
-"tags": [
-"fintech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "a94218e1fb85",
-"title": "Manager, Product Manager - EP Payments",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Manager---EP-Payments_R249666-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA",
-"Wilmington, DE"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-06",
-"snippet": "Manager, Product Manager - EP Payments Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and v",
 "tags": [
 "fintech"
 ],
@@ -6809,6 +6306,100 @@
 "is_new": false
 },
 {
+"id": "72a5bdc2db94",
+"title": "Manager, Product Management - Data Infrastructure for Collections Platform",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---Data-Infrastructure-for-Collections-Platform_R1003760-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-16",
+"snippet": "Manager, Product Management - Data Infrastructure for Collections Platform Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale",
+"tags": [
+"fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "b193dc145345",
+"title": "Manager, Product Management – Customer Resiliency Data Platform (US Card)",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---Customer-Resiliency-Data-Platform--US-Card-_R1003393-1",
+"source": "workday",
+"locations": [
+"Chicago, IL",
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+149800,
+171000
+],
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-16",
+"snippet": "Manager, Product Management – Customer Resiliency Data Platform (US Card) Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale,",
+"tags": [
+"fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "dddcf1fcafaf",
 "title": "Sr Associate, Corporate Strategy",
 "company": "Adobe",
@@ -6849,6 +6440,164 @@
 "score": 68,
 "first_seen": "2026-11-14",
 "is_new": false
+},
+{
+"id": "c0ec71b0f97d",
+"title": "Product Marketing Manager, DBX Platforms",
+"company": "Dropbox",
+"url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"Remote - Canada: Select locations",
+"US"
+],
+"primary_location": "US",
+"buckets": [
+"remote"
+],
+"role": "pmm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 173400,
+"max": 234600,
+"source": "parsed",
+"all": [
+[
+173400,
+234600
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As Product Marketing Manager, DBX Platforms, you will help define our p",
+"tags": [
+"saas"
+],
+"score": 68,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "9806e64ff15b",
+"title": "Product Marketing Manager, Dropbox Platform",
+"company": "Dropbox",
+"url": "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"Remote - US: Select locations",
+"US"
+],
+"primary_location": "Remote - US: Select locations",
+"buckets": [
+"remote"
+],
+"role": "pmm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 185100,
+"max": 250500,
+"source": "parsed",
+"all": [
+[
+185100,
+250500
+],
+[
+164600,
+222600
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As Product Marketing Manager, DBX Platforms, you will help define our p",
+"tags": [
+"saas"
+],
+"score": 68,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "86f8f100e27a",
+"title": "Strategy & Operations Manager, Global Operations & Service",
+"company": "Navan",
+"url": "https://navan.com/careers/openings?gh_jid=8301939",
+"source": "greenhouse",
+"locations": [
+"Remote (USA)"
+],
+"primary_location": "Remote (USA)",
+"buckets": [
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 121500,
+"max": 270000,
+"source": "parsed",
+"all": [
+[
+121500,
+270000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "Navan is looking for a Strategy & Operations Manager to partner with leaders across our Customer Service and Operations organization. This role will help improve the customer experience while making our operations more efficient and effective at scale. The ideal candidate can connect customer and business needs, use data to identify opportunities, and turn strategic priorities into practical changes that deliver resu",
+"tags": [
+"saas"
+],
+"score": 68,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "7eb9bbab54a4",
+"title": "Product Finance and Strategy Analyst",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/140674903488504518-product-finance-and-strategy-analyst",
+"source": "google",
+"locations": [
+"Mountain View, CA, USA",
+"New York, NY, USA"
+],
+"primary_location": "New York, NY, USA",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 116000,
+"max": 166000,
+"source": "parsed",
+"all": [
+[
+116000,
+166000
+]
+]
+},
+"years_min": 4,
+"posted": null,
+"snippet": "n from the following: Mountain View, CA, USA; New York, NY, USA . Minimum qualifications: Bachelor's degree in Business, Finance, Economics, Statistics, or another quantitative field, or equivalent practical experience. 4 years of experience in financial planning and analysis (FP&A), consulting, or a related function. Experience executing full-cycle FP&A functions including budgeting, forecasting, variance analysis, ",
+"tags": [
+"bigtech"
+],
+"score": 67,
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "48a97dabd25d",
@@ -6932,6 +6681,43 @@
 "is_new": false
 },
 {
+"id": "cf27e28b4147",
+"title": "Associate, Ads Finance & Strategy",
+"company": "Netflix",
+"url": "https://explore.jobs.netflix.net/careers/job/790319702952",
+"source": "eightfold",
+"locations": [
+"New York, New York, United States of America"
+],
+"primary_location": "New York, New York, United States of America",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 180000,
+"max": 275000,
+"source": "parsed",
+"all": [
+[
+180000,
+275000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-11-23",
+"snippet": "At Netflix, our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition and cutting-edge technology. Come be a part of what’s next. The Advertising team is charged with buildin",
+"tags": [
+"media"
+],
+"score": 67,
+"first_seen": "2026-11-24",
+"is_new": false
+},
+{
 "id": "7ff9cd6e884f",
 "title": "Product Manager - Open Models",
 "company": "NVIDIA",
@@ -6962,6 +6748,46 @@
 "score": 67,
 "first_seen": "2026-11-14",
 "is_new": false
+},
+{
+"id": "d3a40fe1b00b",
+"title": "Partnership Strategy & Operations, Reseller Partnerships",
+"company": "Anthropic",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497274008",
+"source": "greenhouse",
+"locations": [
+"New York City, NY",
+"San Francisco, CA",
+"Washington, D.C."
+],
+"primary_location": "New York City, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 270000,
+"max": 310000,
+"source": "parsed",
+"all": [
+[
+270000,
+310000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Partnerships are one of the most important ways Anthropic brings Cl",
+"tags": [
+"ai"
+],
+"score": 67,
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "1c5479d87dae",
@@ -7085,79 +6911,82 @@
 "is_new": false
 },
 {
-"id": "b005fb9e7263",
-"title": "Startup Partnerships Associate",
-"company": "Brex",
-"url": "https://www.brex.com/careers/8864643002?gh_jid=8864643002",
+"id": "12f6c8c7fbea",
+"title": "Senior Associate - Strategy & Operations - Insurance",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8286890",
 "source": "greenhouse",
 "locations": [
-"San Francisco, CA",
-"San Francisco, California, United States"
+"New York",
+"San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Boston, MA; New York, NY"
 ],
-"primary_location": "San Francisco, California, United States",
+"primary_location": "San Francisco, CA; Seattle, WA; Los Angeles, CA; Chicago, IL; Boston, MA; New York, NY",
 "buckets": [
-"bay"
+"bay",
+"nyc"
 ],
-"role": "adjacent",
-"seniority": "entry",
+"role": "strategy",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 135600,
-"max": 169500,
+"min": 105400,
+"max": 155000,
 "source": "parsed",
 "all": [
 [
-135600,
-169500
+105400,
+155000
 ]
 ]
 },
-"years_min": 2,
-"posted": "2026-10-02",
-"snippet": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class serv",
+"years_min": 4,
+"posted": "2026-10-16",
+"snippet": "About the Team The Risk & Insurance team at DoorDash is building the next generation of insurance capabilities for the company from the ground up. Insurance is one of DoorDash’s largest cost of revenue items, making this a highly impactful area with meaningful influence on the company’s bottom line. We partner across insurance, operations, and product development to create solutions that improve safety, reduce costs,",
 "tags": [
-"fintech"
+"consumer",
+"s&o"
 ],
-"score": 65,
+"score": 66,
 "first_seen": "2026-11-14",
 "is_new": false
 },
 {
-"id": "28081d9de1a6",
-"title": "Venture Partnerships Associate",
-"company": "Brex",
-"url": "https://www.brex.com/careers/8864648002?gh_jid=8864648002",
+"id": "a56b2ca3affa",
+"title": "Strategy Manager",
+"company": "Stitch Fix",
+"url": "https://www.stitchfix.com/careers/jobs?gh_jid=8412334&gh_jid=8412334",
 "source": "greenhouse",
 "locations": [
-"San Francisco, CA",
-"San Francisco, California, United States"
+"Remote, USA",
+"San Francisco, CA"
 ],
-"primary_location": "San Francisco, California, United States",
+"primary_location": "San Francisco, CA",
 "buckets": [
-"bay"
+"bay",
+"remote"
 ],
-"role": "adjacent",
-"seniority": "entry",
+"role": "strategy",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 135600,
-"max": 169500,
+"min": 145000,
+"max": 180000,
 "source": "parsed",
 "all": [
 [
-135600,
-169500
+145000,
+180000
 ]
 ]
 },
-"years_min": 2,
-"posted": "2026-10-02",
-"snippet": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class serv",
+"years_min": 4,
+"posted": "2026-11-23",
+"snippet": "About Stitch Fix, Inc. Stitch Fix (NASDAQ: SFIX) Stitch Fix is redefining retail by combining human creativity with advanced data science and Generative AI. As we build the future of personalized shopping, we’re equally committed to building yours. We believe in investing in our team as much as our technology. Join us to be a trendsetter in the industry and help us redefine what’s possible for our clients, while we h",
 "tags": [
-"fintech"
+"consumer"
 ],
-"score": 65,
-"first_seen": "2026-11-14",
+"score": 66,
+"first_seen": "2026-11-23",
 "is_new": false
 },
 {
@@ -7235,6 +7064,82 @@
 ],
 "score": 65,
 "first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "d9ab39c1e2d3",
+"title": "Manager, Program Accreditation Strategy",
+"company": "Oscar Health",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8415837",
+"source": "greenhouse",
+"locations": [
+"New York, NY",
+"Tempe, Arizona, United States"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 100602,
+"max": 132040,
+"source": "parsed",
+"all": [
+[
+100602,
+132040
+]
+]
+},
+"years_min": 4,
+"posted": "2026-11-24",
+"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
+"tags": [
+"health"
+],
+"score": 65,
+"first_seen": "2026-11-25",
+"is_new": false
+},
+{
+"id": "63d258d8449e",
+"title": "Manager, Program Accreditation Strategy",
+"company": "Oscar Health",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8414715",
+"source": "greenhouse",
+"locations": [
+"New York, NY",
+"New York, New York, United States"
+],
+"primary_location": "New York, New York, United States",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 111780,
+"max": 146711,
+"source": "parsed",
+"all": [
+[
+111780,
+146711
+]
+]
+},
+"years_min": 4,
+"posted": "2026-11-24",
+"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
+"tags": [
+"health"
+],
+"score": 65,
+"first_seen": "2026-11-25",
 "is_new": false
 },
 {
@@ -7407,14 +7312,54 @@
 "is_new": false
 },
 {
+"id": "cb5caba9125f",
+"title": "Strategic Finance Analyst II - AI & Data Systems",
+"company": "Snowflake",
+"url": "https://jobs.ashbyhq.com/snowflake/e8b43774-6ade-4c0a-ab68-9d92fc4ace7b",
+"source": "ashby",
+"locations": [
+"Menlo Park, California",
+"US-CA-Menlo Park"
+],
+"primary_location": "US-CA-Menlo Park",
+"buckets": [
+"bay",
+"remote"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 110000,
+"max": 143800,
+"source": "structured",
+"all": [
+[
+110000,
+143800
+]
+]
+},
+"years_min": 2,
+"posted": "2026-11-24",
+"snippet": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dyn",
+"tags": [
+"data"
+],
+"score": 64,
+"first_seen": "2026-11-24",
+"is_new": false
+},
+{
 "id": "1eda940900f8",
 "title": "Brex Rotational Program",
 "company": "Brex",
-"url": "https://www.brex.com/careers/8864174002?gh_jid=8864174002",
+"url": "https://www.brex.com/careers/8864176002?gh_jid=8864176002",
 "source": "greenhouse",
 "locations": [
 "Brazil",
 "Canada",
+"Salt Lake City, Utah, United States",
 "São Paulo, São Paulo, Brazil",
 "United States"
 ],
@@ -7776,12 +7721,12 @@
 "program": false,
 "salary": {
 "min": 255000,
-"max": 320000,
+"max": 255000,
 "source": "parsed",
 "all": [
 [
 255000,
-320000
+255000
 ]
 ]
 },
@@ -7986,80 +7931,122 @@
 "is_new": false
 },
 {
-"id": "a827f4c4e63c",
-"title": "Senior Associate, International Sales Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8249964",
+"id": "9ad753d617b2",
+"title": "Program Manager, Prohibited & Regulated Content",
+"company": "SpaceX",
+"url": "https://boards.greenhouse.io/spacex/jobs/8955967002?gh_jid=8955967002",
 "source": "greenhouse",
 "locations": [
-"New York",
-"New York City, NY; San Francisco, CA; Atlanta, GA; Chicago, IL; Denver, CO;  Washington, DC; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA"
+"Austin, TX",
+"New York City, NY",
+"Palo Alto, CA"
 ],
-"primary_location": "New York City, NY; San Francisco, CA; Atlanta, GA; Chicago, IL; Denver, CO;  Washington, DC; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA",
+"primary_location": "New York City, NY",
 "buckets": [
 "bay",
 "nyc"
 ],
-"role": "strategy",
+"role": "adjacent",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 88400,
-"max": 130000,
+"min": 110000,
+"max": 145000,
 "source": "parsed",
 "all": [
 [
-88400,
-130000
+110000,
+145000
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-10-02",
-"snippet": "About the Team Our sales and partner management teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it. The Pre-Sales S&O te",
+"years_min": null,
+"posted": "2026-11-30",
+"snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack:",
+"tags": [
+"aerospace"
+],
+"score": 61,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "4476e802d49b",
+"title": "Marketing Insights Analyst, Growth Marketing",
+"company": "Coinbase",
+"url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
+"source": "greenhouse",
+"locations": [
+"Remote - USA",
+"US - Remote Zone 1 (Job Requisitions Only)"
+],
+"primary_location": "Remote - USA",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 139000,
+"max": 154000,
+"source": "parsed",
+"all": [
+[
+139000,
+154000
+]
+]
+},
+"years_min": 4,
+"posted": "2026-12-01",
+"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
+"tags": [
+"fintech"
+],
+"score": 61,
+"first_seen": "2026-12-02",
+"is_new": true
+},
+{
+"id": "45aca7483d8e",
+"title": "Senior Associate, Finance & Strategy - New Verticals, Retail",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434486",
+"source": "greenhouse",
+"locations": [
+"New York",
+"San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY"
+],
+"primary_location": "San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 104700,
+"max": 154000,
+"source": "parsed",
+"all": [
+[
+104700,
+154000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "About the Team The New Verticals Finance & Strategy team supports DoorDash’s expansion into categories beyond restaurants, which is a critical growth driver for the overall company. We enable our businesses to grow faster while becoming more profitable. We do this by creating quarterly and annual plans, holding our stakeholders accountable to goals, and providing strategic insights on our business to understand past ",
 "tags": [
 "consumer",
 "s&o"
 ],
-"score": 60,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "bd8460d68195",
-"title": "Enterprise Deployment - Chief of Staff",
-"company": "ElevenLabs",
-"url": "https://jobs.ashbyhq.com/ElevenLabs/a0389dc2-77d8-439b-960b-2acb8712991e",
-"source": "ashby",
-"locations": [
-"New York",
-"San Francisco",
-"United States"
-],
-"primary_location": "New York",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-10-19",
-"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
-"tags": [
-"ai"
-],
-"score": 60,
-"first_seen": "2026-11-14",
-"is_new": false
+"score": 61,
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "23e1f673fed4",
@@ -8138,47 +8125,6 @@
 "is_new": false
 },
 {
-"id": "104605b87d12",
-"title": "2027 University Graduate - Sales Strategy & Operations Manager",
-"company": "Adobe",
-"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Sales-Strategy---Operations-Manager_R173463",
-"source": "workday",
-"locations": [
-"San Jose"
-],
-"primary_location": "San Jose",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": true,
-"salary": {
-"min": 65600,
-"max": 144150,
-"source": "parsed",
-"all": [
-[
-65600,
-144150
-],
-[
-99600,
-144150
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-23",
-"snippet": "The Opportunity We are looking to hire an MBA Graduate for the Global Sales Operations team! You will help drive the strategy and execution that delivers growth and sales success across two of Adobe’s largest products: Creative Cloud and Document Cloud. Your expertise at breaking down problems, coupled with the ability to build structure and process will serve you well to improve our operations and execute growth str",
-"tags": [
-"saas"
-],
-"score": 60,
-"first_seen": "2026-11-23",
-"is_new": false
-},
-{
 "id": "27655f78e759",
 "title": "Integrated Marketing Manager, Frontier AI",
 "company": "Google",
@@ -8250,44 +8196,6 @@
 "snippet": "New York, NY, USA; Los Angeles, CA, USA; San Francisco, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in business development, partnerships, management consulting, or investment banking. Experience working with C-level executives and cross-functionally across all levels of management. Experience managing agreements or partnerships. Preferred qualificatio",
 "tags": [
 "bigtech"
-],
-"score": 59,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "78a51f5ef83b",
-"title": "Finance & Strategy Analyst, Product",
-"company": "Coinbase",
-"url": "https://www.coinbase.com/careers/positions/8250032?gh_jid=8250032",
-"source": "greenhouse",
-"locations": [
-"Remote - USA",
-"US - Remote Zone 1 (Job Requisitions Only)"
-],
-"primary_location": "Remote - USA",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 130900,
-"max": 154000,
-"source": "parsed",
-"all": [
-[
-130900,
-154000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-10-02",
-"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
-"tags": [
-"fintech"
 ],
 "score": 59,
 "first_seen": "2026-11-14",
@@ -8582,48 +8490,10 @@
 "is_new": false
 },
 {
-"id": "15de910278f7",
-"title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
-"company": "Verkada",
-"url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
-"source": "greenhouse",
-"locations": [
-"Bay-HQ office",
-"San Mateo, CA United States"
-],
-"primary_location": "San Mateo, CA United States",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 170000,
-"max": 200000,
-"source": "parsed",
-"all": [
-[
-170000,
-200000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-24",
-"snippet": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in ann",
-"tags": [
-"hardware"
-],
-"score": 59,
-"first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "f2aa014270a1",
+"id": "89677b56784c",
 "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
 "company": "Brex",
-"url": "https://www.brex.com/careers/8965545002?gh_jid=8965545002",
+"url": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
 "source": "greenhouse",
 "locations": [
 "New York, NY",
@@ -8633,7 +8503,7 @@
 "Seattle, WA",
 "Seattle, Washington, United States"
 ],
-"primary_location": "New York, New York, United States",
+"primary_location": "New York, NY",
 "buckets": [
 "bay",
 "nyc"
@@ -8659,47 +8529,8 @@
 "fintech"
 ],
 "score": 58,
-"first_seen": "2026-11-30",
+"first_seen": "2026-12-02",
 "is_new": true
-},
-{
-"id": "6dd4ad0a9579",
-"title": "Strategic Finance Associate/Sr. Associate - Product",
-"company": "Zip",
-"url": "https://jobs.ashbyhq.com/zip/c22cf65c-2bb1-4ffd-8547-0f90957056f1",
-"source": "ashby",
-"locations": [
-"San Francisco",
-"San Francisco, California"
-],
-"primary_location": "San Francisco",
-"buckets": [
-"bay",
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 128000,
-"max": 184000,
-"source": "parsed",
-"all": [
-[
-128000,
-184000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-10-01",
-"snippet": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved o",
-"tags": [
-"saas"
-],
-"score": 57,
-"first_seen": "2026-11-14",
-"is_new": false
 },
 {
 "id": "ee10c72f43d3",
@@ -9175,56 +9006,6 @@
 "is_new": false
 },
 {
-"id": "8028f5466b8b",
-"title": "Financial Analyst, GTM",
-"company": "Webflow",
-"url": "https://jobs.ashbyhq.com/webflow/3548f980-3426-4a0a-9016-d0934b9985c2",
-"source": "ashby",
-"locations": [
-"Canada (BC & ON only)",
-"United States"
-],
-"primary_location": "United States",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 123000,
-"max": 147000,
-"source": "parsed",
-"all": [
-[
-112000,
-135000
-],
-[
-105000,
-126000
-],
-[
-98300,
-118000
-],
-[
-123000,
-147000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-22",
-"snippet": "Webflow is the agentic web marketing platform for modern marketing teams, helping organizations build, manage, and optimize high-performing web experiences that drive predictable growth and strengthen brand trust. Building at Webflow will need grit, because we move fast, without ever sacrificing craft or quality. We’re looking for a Financial Analyst, GTM to serve as the primary finance partner to our Sales, Marketin",
-"tags": [
-"saas"
-],
-"score": 56,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "ae4a42ef6c73",
 "title": "Rotational Development Program",
 "company": "Flexport",
@@ -9342,36 +9123,39 @@
 "is_new": false
 },
 {
-"id": "76cfc0139640",
-"title": "GTM Operations Analyst",
-"company": "Olo",
-"url": "https://jobs.lever.co/olo/3cbaa278-ca89-4a8b-a300-4e82c1834e81",
-"source": "lever",
+"id": "104605b87d12",
+"title": "2027 University Graduate - Sales Strategy & Operations Manager",
+"company": "Adobe",
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Sales-Strategy---Operations-Manager_R173463",
+"source": "workday",
 "locations": [
-"NYC or Remote"
+"San Jose"
 ],
-"primary_location": "NYC or Remote",
+"primary_location": "San Jose",
 "buckets": [
-"nyc",
-"remote"
+"bay"
 ],
 "role": "strategy",
 "seniority": "entry",
-"program": false,
+"program": true,
 "salary": {
-"min": 70000,
-"max": 90000,
+"min": 65600,
+"max": 144150,
 "source": "parsed",
 "all": [
 [
-70000,
-90000
+65600,
+144150
+],
+[
+99600,
+144150
 ]
 ]
 },
 "years_min": null,
 "posted": "2026-11-23",
-"snippet": "Olo is a leading SaaS platform accelerating digital transformation in the restaurant industry, by helping customers deliver more personalized and profitable guest experiences. As a result, our digital ordering, payment, and guest engagement solutions enable brands to do more with less and make every guest feel like a regular. We're hiring a GTM Operations Analyst to build the pipeline generation engine our sales team",
+"snippet": "The Opportunity We are looking to hire an MBA Graduate for the Global Sales Operations team! You will help drive the strategy and execution that delivers growth and sales success across two of Adobe’s largest products: Creative Cloud and Document Cloud. Your expertise at breaking down problems, coupled with the ability to build structure and process will serve you well to improve our operations and execute growth str",
 "tags": [
 "saas"
 ],
@@ -9413,44 +9197,6 @@
 "snippet": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortun",
 "tags": [
 "fintech"
-],
-"score": 54,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "2a317be609bb",
-"title": "Product Operations Manager",
-"company": "Datadog",
-"url": "https://careers.datadoghq.com/detail/8282552/?gh_jid=8282552",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, New York, USA"
-],
-"primary_location": "New York, New York, USA",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 131200,
-"max": 164000,
-"source": "parsed",
-"all": [
-[
-131200,
-164000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-15",
-"snippet": "The product operations team enables product excellence at scale at Datadog. With over thirty standalone products on a single platform, product operations drives consistency, efficiency, and quality across the organization. As a Product Operations Manager, you will help the product organization do its best work. You'll build and scale the processes, frameworks, and cross-functional workflows that enable PMs and their ",
-"tags": [
-"saas"
 ],
 "score": 54,
 "first_seen": "2026-11-14",
@@ -9572,6 +9318,44 @@
 "is_new": false
 },
 {
+"id": "15de910278f7",
+"title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
+"company": "Verkada",
+"url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
+"source": "greenhouse",
+"locations": [
+"Bay-HQ office",
+"San Mateo, CA United States"
+],
+"primary_location": "San Mateo, CA United States",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 170000,
+"max": 200000,
+"source": "parsed",
+"all": [
+[
+170000,
+200000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-11-24",
+"snippet": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in ann",
+"tags": [
+"hardware"
+],
+"score": 54,
+"first_seen": "2026-11-24",
+"is_new": false
+},
+{
 "id": "cfc5bdf6f549",
 "title": "Product Marketing - Agents",
 "company": "ElevenLabs",
@@ -9606,10 +9390,10 @@
 "is_new": false
 },
 {
-"id": "6958e7697389",
+"id": "81f060467d94",
 "title": "Program Manager, AV Safety Policy & Programs",
 "company": "Lyft",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8900191002?gh_jid=8900191002",
 "source": "greenhouse",
 "locations": [
 "New York Office",
@@ -9617,7 +9401,7 @@
 "San Francisco Office",
 "San Francisco, CA"
 ],
-"primary_location": "New York, NY",
+"primary_location": "New York Office",
 "buckets": [
 "bay",
 "nyc"
@@ -9709,81 +9493,6 @@
 "fintech"
 ],
 "score": 53,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "26aee5192d83",
-"title": "Associate Product Marketing Manager (APMM), 2027 Start",
-"company": "Google",
-"url": "https://www.google.com/about/careers/applications/jobs/results/111418132802740934-associate-product-marketing-manager-apmm-2027-start",
-"source": "google",
-"locations": [
-"Kirkland, WA, USA",
-"San Francisco, CA, USA"
-],
-"primary_location": "San Francisco, CA, USA",
-"buckets": [
-"bay"
-],
-"role": "pmm",
-"seniority": "entry",
-"program": true,
-"salary": {
-"min": 95000,
-"max": 135000,
-"source": "parsed",
-"all": [
-[
-95000,
-135000
-]
-]
-},
-"years_min": 3,
-"posted": null,
-"snippet": "CA, USA; San Bruno, CA, USA; Seattle, WA, USA; Sunnyvale, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. Experience in marketing, brand management, strategy consulting, agency, technology, or related fields through full time roles, internships, projects, or academic classes. Preferred qualifications: 3 years of full-time work experience. Experience utilizing AI productivity to",
-"tags": [
-"bigtech"
-],
-"score": 52,
-"first_seen": "2026-11-23",
-"is_new": false
-},
-{
-"id": "fab4e3d76c1c",
-"title": "Revenue Operations Manager",
-"company": "Scale AI",
-"url": "https://job-boards.greenhouse.io/scaleai/jobs/4740043005",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA"
-],
-"primary_location": "San Francisco, CA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 207200,
-"max": 259000,
-"source": "parsed",
-"all": [
-[
-207200,
-259000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-02",
-"snippet": "About the role As Revenue Operations Manager for Enterprise GTM, you will own the measurement layer of our go-to-market engine. You will be the key to what is in the pipeline, what is converting, what is slipping, and, most importantly, why, and the . Your primary customers are our enterprise new logo and expansion teams across healthcare and life sciences, financial and professional services, TMT and energy, and pub",
-"tags": [
-"ai"
-],
-"score": 52,
 "first_seen": "2026-11-14",
 "is_new": false
 },
@@ -9941,6 +9650,79 @@
 "score": 50,
 "first_seen": "2026-11-17",
 "is_new": false
+},
+{
+"id": "76cfc0139640",
+"title": "GTM Operations Analyst",
+"company": "Olo",
+"url": "https://jobs.lever.co/olo/3cbaa278-ca89-4a8b-a300-4e82c1834e81",
+"source": "lever",
+"locations": [
+"NYC or Remote"
+],
+"primary_location": "NYC or Remote",
+"buckets": [
+"nyc",
+"remote"
+],
+"role": "strategy",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 70000,
+"max": 90000,
+"source": "parsed",
+"all": [
+[
+70000,
+90000
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-23",
+"snippet": "Olo is a leading SaaS platform accelerating digital transformation in the restaurant industry, by helping customers deliver more personalized and profitable guest experiences. As a result, our digital ordering, payment, and guest engagement solutions enable brands to do more with less and make every guest feel like a regular. We're hiring a GTM Operations Analyst to build the pipeline generation engine our sales team",
+"tags": [
+"saas"
+],
+"score": 50,
+"first_seen": "2026-11-23",
+"is_new": false
+},
+{
+"id": "935b2c20eee6",
+"title": "Product Operations Manager",
+"company": "Stripe",
+"url": "https://stripe.com/jobs/search?gh_jid=8435342",
+"source": "greenhouse",
+"locations": [
+"NYC, SF, Seattle, US",
+"US"
+],
+"primary_location": "NYC, SF, Seattle, US",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": 3,
+"posted": "2026-12-01",
+"snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunit",
+"tags": [
+"fintech"
+],
+"score": 50,
+"first_seen": "2026-12-02",
+"is_new": true
 },
 {
 "id": "60bdaa3764ea",
@@ -10129,6 +9911,44 @@
 "years_min": 4,
 "posted": null,
 "snippet": "USA; Washington D.C., DC, USA; Austin, TX, USA; New York, NY, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in business development, partnerships, management consulting, or investment banking, or 2 years with advanced degree. Experience in the Consumer Electronics, Auto, OEMs, Telecom, E-Commerce/Retail, Apps, Ads, Gaming, or Technology industries. Experienc",
+"tags": [
+"bigtech"
+],
+"score": 48,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "009996348f85",
+"title": "Marketing Manager, Global Scaled Agency, Third-Party Marketing",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/133273884563514054-marketing-manager-global-scaled-agency-thirdparty-marketing",
+"source": "google",
+"locations": [
+"Mountain View, CA, USA",
+"San Francisco, CA, USA"
+],
+"primary_location": "San Francisco, CA, USA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 116000,
+"max": 166000,
+"source": "parsed",
+"all": [
+[
+116000,
+166000
+]
+]
+},
+"years_min": 4,
+"posted": null,
+"snippet": "m the following: San Francisco, CA, USA; Mountain View, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in partner marketing, B2B marketing, digital media, or advertising technology. Experience executing marketing programs, multi-channel campaigns, or go-to-market initiatives. Experience managing cross-functional projects and work streams with internal and",
 "tags": [
 "bigtech"
 ],
@@ -10652,40 +10472,6 @@
 "is_new": false
 },
 {
-"id": "76987c3d9c15",
-"title": "Business Development Rep, Enterprise, DACH",
-"company": "Fivetran",
-"url": "https://www.fivetran.com/careers/job?gh_jid=8213939003",
-"source": "greenhouse",
-"locations": [
-"DEU - Remote",
-"London, England, United Kingdom",
-"Remote, Germany, EMEA"
-],
-"primary_location": "DEU - Remote",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-11-23",
-"snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
-"tags": [
-"data"
-],
-"score": 42,
-"first_seen": "2026-11-20",
-"is_new": false
-},
-{
 "id": "9d0ea4b71e9f",
 "title": "Business Development Rep, Enterprise, German Speaking",
 "company": "Fivetran",
@@ -11063,79 +10849,37 @@
 "is_new": true
 },
 {
-"id": "474b2638d5c5",
-"title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
-"company": "Coinbase",
-"url": "https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576",
+"id": "76987c3d9c15",
+"title": "Business Development Rep, Enterprise, DACH",
+"company": "Fivetran",
+"url": "https://www.fivetran.com/careers/job?gh_jid=8213939003",
 "source": "greenhouse",
 "locations": [
-"Remote - USA",
-"US - Remote Zone 1 (Job Requisitions Only)"
+"DEU - Remote",
+"London, England, United Kingdom",
+"Remote, Germany, EMEA"
 ],
-"primary_location": "Remote - USA",
+"primary_location": "DEU - Remote",
 "buckets": [
 "remote"
 ],
 "role": "adjacent",
-"seniority": "entry",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 100725,
-"max": 118500,
-"source": "parsed",
-"all": [
-[
-100725,
-118500
-]
-]
+"min": null,
+"max": null,
+"source": "none",
+"all": []
 },
-"years_min": 2,
-"posted": "2026-11-24",
-"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
+"years_min": null,
+"posted": "2026-11-23",
+"snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
 "tags": [
-"fintech"
+"data"
 ],
 "score": 37,
-"first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "0bbd6cbe24a1",
-"title": "Brand Partnership Associate, Sports",
-"company": "Coinbase",
-"url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
-"source": "greenhouse",
-"locations": [
-"Remote - USA",
-"US - Remote Zone 1 (Job Requisitions Only)"
-],
-"primary_location": "Remote - USA",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 100725,
-"max": 118500,
-"source": "parsed",
-"all": [
-[
-100725,
-118500
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-24",
-"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
-"tags": [
-"fintech"
-],
-"score": 37,
-"first_seen": "2026-11-24",
+"first_seen": "2026-11-20",
 "is_new": false
 },
 {
@@ -11250,43 +10994,79 @@
 "is_new": false
 },
 {
-"id": "8b55343d839d",
-"title": "Performance Marketing Analyst  Creatives (Mobile)",
-"company": "Warner Bros. Discovery",
-"url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/CA-Burbank-Bldg-750-Second-Century-Tower-2/Marketing-Analyst_R000107465-1",
-"source": "workday",
+"id": "474b2638d5c5",
+"title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
+"company": "Coinbase",
+"url": "https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576",
+"source": "greenhouse",
 "locations": [
-"CA Burbank Bldg. 750, Second Century, Tower 2",
-"CA San Francisco 153 Kearny Street",
-"Hybrid",
-"MA Needham 117 Kendrick St"
+"Remote - USA",
+"US - Remote Zone 1 (Job Requisitions Only)"
 ],
-"primary_location": "CA San Francisco 153 Kearny Street",
+"primary_location": "Remote - USA",
 "buckets": [
-"bay"
+"remote"
 ],
 "role": "adjacent",
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 63000,
-"max": 117000,
+"min": 100725,
+"max": 118500,
 "source": "parsed",
 "all": [
 [
-63000,
-117000
+100725,
+118500
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-10-21",
-"snippet": "Storytelling is, and will always be, the heart of what we do at Skydance. Our vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled. Here, yo",
+"years_min": 2,
+"posted": "2026-11-24",
+"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
 "tags": [
-"media"
+"fintech"
 ],
-"score": 30,
-"first_seen": "2026-11-14",
+"score": 32,
+"first_seen": "2026-11-24",
+"is_new": false
+},
+{
+"id": "0bbd6cbe24a1",
+"title": "Brand Partnership Associate, Sports",
+"company": "Coinbase",
+"url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
+"source": "greenhouse",
+"locations": [
+"Remote - USA",
+"US - Remote Zone 1 (Job Requisitions Only)"
+],
+"primary_location": "Remote - USA",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 100725,
+"max": 118500,
+"source": "parsed",
+"all": [
+[
+100725,
+118500
+]
+]
+},
+"years_min": 2,
+"posted": "2026-11-24",
+"snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your percei",
+"tags": [
+"fintech"
+],
+"score": 32,
+"first_seen": "2026-11-24",
 "is_new": false
 },
 {
