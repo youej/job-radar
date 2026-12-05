@@ -1,6 +1,6 @@
 window.JOB_RADAR_DATA = {
 "meta": {
-"generated_at": "2026-12-04T19:44:54Z",
+"generated_at": "2026-12-05T19:13:16Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,21 +8,21 @@ window.JOB_RADAR_DATA = {
 },
 "new_days": 3,
 "counts": {
-"total": 258,
-"nyc": 171,
-"bay": 124,
+"total": 259,
+"nyc": 170,
+"bay": 125,
 "remote": 67,
-"new": 45,
-"with_salary": 231
+"new": 32,
+"with_salary": 232
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 751,
+"raw": 750,
 "error": null,
-"secs": 2.4
+"secs": 1.4
 },
 {
 "company": "Airbnb",
@@ -30,15 +30,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 191,
 "error": null,
-"secs": 1.6
+"secs": 0.8
 },
 {
 "company": "Figma",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 136,
+"raw": 132,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Databricks",
@@ -46,31 +46,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 847,
 "error": null,
-"secs": 4.7
+"secs": 2.6
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 261,
+"raw": 259,
 "error": null,
-"secs": 1.0
+"secs": 0.7
 },
 {
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 180,
+"raw": 181,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Dropbox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 76,
+"raw": 78,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Lyft",
@@ -78,29 +78,29 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 147,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 147,
+"raw": 145,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 402,
+"raw": 401,
 "error": null,
-"secs": 3.0
+"secs": 1.9
 },
 {
 "company": "Instacart",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 99,
+"raw": 104,
 "error": null,
 "secs": 0.2
 },
@@ -108,41 +108,41 @@ window.JOB_RADAR_DATA = {
 "company": "Discord",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 32,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Reddit",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 168,
+"raw": 171,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Duolingo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 57,
+"raw": 58,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Brex",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 255,
+"raw": 260,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Plaid",
 "ats": "ashby",
 "status": "ok",
-"raw": 141,
+"raw": 140,
 "error": null,
-"secs": 1.1
+"secs": 0.6
 },
 {
 "company": "Affirm",
@@ -150,7 +150,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 225,
 "error": null,
-"secs": 1.3
+"secs": 0.7
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 77,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "Carta",
@@ -166,39 +166,39 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 81,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Gusto",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 83,
+"raw": 84,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Scale AI",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 162,
+"raw": 160,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 656,
+"raw": 667,
 "error": null,
-"secs": 5.8
+"secs": 3.2
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 879,
+"raw": 884,
 "error": null,
-"secs": 7.2
+"secs": 4.3
 },
 {
 "company": "xAI",
@@ -206,23 +206,23 @@ window.JOB_RADAR_DATA = {
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true after retries: https://boar",
-"secs": 9.2
+"secs": 9.5
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 391,
+"raw": 392,
 "error": null,
-"secs": 2.5
+"secs": 1.4
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 431,
+"raw": 432,
 "error": null,
-"secs": 2.0
+"secs": 1.6
 },
 {
 "company": "Cloudflare",
@@ -230,23 +230,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 539,
 "error": null,
-"secs": 6.0
+"secs": 3.4
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 101,
+"raw": 102,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 361,
+"raw": 360,
 "error": null,
-"secs": 2.7
+"secs": 2.1
 },
 {
 "company": "Squarespace",
@@ -254,7 +254,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Peloton",
@@ -262,23 +262,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Oscar Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 174,
+"raw": 181,
 "error": null,
-"secs": 1.2
+"secs": 0.6
 },
 {
 "company": "Flatiron Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 23,
+"raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Betterment",
@@ -286,7 +286,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Zocdoc",
@@ -294,7 +294,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Justworks",
@@ -308,9 +308,9 @@ window.JOB_RADAR_DATA = {
 "company": "Ro",
 "ats": "lever",
 "status": "ok",
-"raw": 55,
+"raw": 56,
 "error": null,
-"secs": 1.6
+"secs": 1.1
 },
 {
 "company": "NerdWallet",
@@ -318,7 +318,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.2
+"secs": 0.6
 },
 {
 "company": "Gemini",
@@ -326,7 +326,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Klaviyo",
@@ -334,7 +334,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 131,
 "error": null,
-"secs": 2.4
+"secs": 1.2
 },
 {
 "company": "HubSpot",
@@ -342,23 +342,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 1.3
+"secs": 1.0
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 295,
+"raw": 293,
 "error": null,
-"secs": 3.3
+"secs": 1.2
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 298,
+"raw": 291,
 "error": null,
-"secs": 4.2
+"secs": 2.1
 },
 {
 "company": "Nextdoor",
@@ -366,7 +366,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Thumbtack",
@@ -374,7 +374,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Faire",
@@ -382,63 +382,63 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 73,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Checkr",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 35,
+"raw": 36,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Amplitude",
 "ats": "ashby",
 "status": "ok",
-"raw": 51,
+"raw": 52,
 "error": null,
-"secs": 0.9
+"secs": 0.2
 },
 {
 "company": "Mixpanel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 38,
+"raw": 36,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Asana",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 106,
+"raw": 111,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 139,
+"raw": 144,
 "error": null,
-"secs": 1.5
+"secs": 0.9
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 338,
+"raw": 333,
 "error": null,
-"secs": 2.4
+"secs": 1.3
 },
 {
 "company": "Notion",
 "ats": "ashby",
 "status": "ok",
-"raw": 176,
+"raw": 177,
 "error": null,
-"secs": 1.8
+"secs": 1.1
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Webflow",
@@ -454,13 +454,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.8
 },
 {
 "company": "Calendly",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 5,
+"raw": 4,
 "error": null,
 "secs": 0.1
 },
@@ -468,7 +468,7 @@ window.JOB_RADAR_DATA = {
 "company": "Mercury",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 68,
+"raw": 67,
 "error": null,
 "secs": 0.7
 },
@@ -476,23 +476,23 @@ window.JOB_RADAR_DATA = {
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 82,
+"raw": 81,
 "error": null,
-"secs": 1.0
+"secs": 0.7
 },
 {
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 230,
+"raw": 231,
 "error": null,
-"secs": 3.1
+"secs": 1.6
 },
 {
 "company": "Lattice",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 5,
+"raw": 6,
 "error": null,
 "secs": 0.2
 },
@@ -502,7 +502,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 1.2
+"secs": 0.6
 },
 {
 "company": "Verkada",
@@ -510,31 +510,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 341,
 "error": null,
-"secs": 2.8
+"secs": 1.4
 },
 {
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 211,
+"raw": 214,
 "error": null,
-"secs": 2.0
+"secs": 0.7
 },
 {
 "company": "Sweetgreen",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 67,
+"raw": 65,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Glossier",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 15,
+"raw": 14,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Rent the Runway",
@@ -558,7 +558,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Cockroach Labs",
@@ -566,7 +566,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Fivetran",
@@ -574,7 +574,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 186,
 "error": null,
-"secs": 2.2
+"secs": 1.3
 },
 {
 "company": "Forter",
@@ -582,7 +582,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Clear Street",
@@ -590,7 +590,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Hudson River Trading",
@@ -598,7 +598,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 86,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Jane Street",
@@ -606,7 +606,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 223,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Point72",
@@ -614,47 +614,47 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 206,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3371,
+"raw": 3363,
 "error": null,
-"secs": 9.6
+"secs": 4.2
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2593,
+"raw": 2603,
 "error": null,
-"secs": 10.8
+"secs": 5.5
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 120,
+"raw": 118,
 "error": null,
-"secs": 1.1
+"secs": 0.6
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 256,
+"raw": 257,
 "error": null,
-"secs": 1.4
+"secs": 0.8
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 366,
+"raw": 364,
 "error": null,
-"secs": 3.7
+"secs": 1.6
 },
 {
 "company": "Snyk",
@@ -668,25 +668,25 @@ window.JOB_RADAR_DATA = {
 "company": "1Password",
 "ats": "ashby",
 "status": "ok",
-"raw": 71,
+"raw": 72,
 "error": null,
-"secs": 1.0
+"secs": 0.4
 },
 {
 "company": "Doximity",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 12,
+"raw": 13,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 105,
+"raw": 106,
 "error": null,
-"secs": 0.6
+"secs": 0.2
 },
 {
 "company": "Oura",
@@ -694,15 +694,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 98,
 "error": null,
-"secs": 0.6
+"secs": 0.2
 },
 {
 "company": "Compass",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 163,
+"raw": 162,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "BetterUp",
@@ -710,7 +710,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 8,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Calm",
@@ -718,7 +718,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 1,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Noom",
@@ -734,7 +734,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 127,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Sentry",
@@ -742,23 +742,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "PagerDuty",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 50,
+"raw": 51,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 400,
+"raw": 398,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Palantir",
@@ -766,7 +766,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 302,
 "error": null,
-"secs": 2.4
+"secs": 0.7
 },
 {
 "company": "Flock Safety",
@@ -780,17 +780,17 @@ window.JOB_RADAR_DATA = {
 "company": "Ramp",
 "ats": "ashby",
 "status": "ok",
-"raw": 177,
+"raw": 185,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Linear",
 "ats": "ashby",
 "status": "ok",
-"raw": 31,
+"raw": 30,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Vanta",
@@ -806,7 +806,7 @@ window.JOB_RADAR_DATA = {
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.4
+"secs": 9.3
 },
 {
 "company": "Perplexity",
@@ -814,7 +814,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 143,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "ElevenLabs",
@@ -822,7 +822,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 95,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Replit",
@@ -846,7 +846,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 10,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Modal",
@@ -862,7 +862,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 45,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Sierra",
@@ -870,15 +870,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 203,
 "error": null,
-"secs": 2.2
+"secs": 0.7
 },
 {
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 370,
+"raw": 366,
 "error": null,
-"secs": 2.4
+"secs": 0.8
 },
 {
 "company": "Cohere",
@@ -886,7 +886,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 113,
 "error": null,
-"secs": 1.6
+"secs": 0.5
 },
 {
 "company": "Writer",
@@ -894,7 +894,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Hebbia",
@@ -902,7 +902,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Runway",
@@ -916,9 +916,9 @@ window.JOB_RADAR_DATA = {
 "company": "Glean",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 118,
+"raw": 116,
 "error": null,
-"secs": 1.7
+"secs": 0.5
 },
 {
 "company": "Quora",
@@ -934,7 +934,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Zoox",
@@ -942,7 +942,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 247,
 "error": null,
-"secs": 4.6
+"secs": 2.4
 },
 {
 "company": "Nuro",
@@ -950,7 +950,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.9
+"secs": 0.2
 },
 {
 "company": "Wealthfront",
@@ -958,7 +958,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 6.1
+"secs": 0.4
 },
 {
 "company": "Gong",
@@ -966,7 +966,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Strava",
@@ -974,15 +974,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 181,
+"raw": 178,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Spotify",
@@ -990,7 +990,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 110,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "Twitch",
@@ -998,7 +998,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 53,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Via",
@@ -1006,7 +1006,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 179,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Angi",
@@ -1014,23 +1014,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 228,
+"raw": 230,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Wiz",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 95,
+"raw": 96,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Alloy",
@@ -1046,7 +1046,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Yext",
@@ -1054,21 +1054,21 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Taboola",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 30,
+"raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Maven Clinic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 33,
 "error": null,
 "secs": 0.1
 },
@@ -1078,7 +1078,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 80,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Alma",
@@ -1094,7 +1094,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Lemonade",
@@ -1110,7 +1110,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Dataiku",
@@ -1118,7 +1118,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Kalshi",
@@ -1142,21 +1142,21 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 234,
+"raw": 233,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Komodo Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 18,
+"raw": 19,
 "error": null,
 "secs": 0.1
 },
@@ -1174,7 +1174,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 102,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Ridgeline",
@@ -1182,15 +1182,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 30,
+"raw": 29,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Public",
@@ -1204,9 +1204,9 @@ window.JOB_RADAR_DATA = {
 "company": "Salesforce",
 "ats": "workday",
 "status": "ok",
-"raw": 6,
+"raw": 7,
 "error": null,
-"secs": 10.4
+"secs": 52.3
 },
 {
 "company": "Adobe",
@@ -1214,7 +1214,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 24.3
+"secs": 21.6
 },
 {
 "company": "NVIDIA",
@@ -1222,23 +1222,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 56,
 "error": null,
-"secs": 117.8
+"secs": 50.6
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 40,
+"raw": 41,
 "error": null,
-"secs": 102.8
+"secs": 42.4
 },
 {
 "company": "Capital One",
 "ats": "workday",
 "status": "ok",
-"raw": 218,
+"raw": 215,
 "error": null,
-"secs": 339.0
+"secs": 214.0
 },
 {
 "company": "Mastercard",
@@ -1246,7 +1246,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 90.7
+"secs": 60.6
 },
 {
 "company": "Disney",
@@ -1254,7 +1254,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 93.4
+"secs": 76.9
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1262,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 73.4
+"secs": 68.4
 },
 {
 "company": "Autodesk",
@@ -1270,15 +1270,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 23.7
+"secs": 94.2
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 20,
+"raw": 18,
 "error": null,
-"secs": 57.6
+"secs": 96.9
 },
 {
 "company": "Zillow",
@@ -1286,15 +1286,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 29.5
+"secs": 71.9
 },
 {
 "company": "BlackRock",
 "ats": "workday",
 "status": "ok",
-"raw": 10,
+"raw": 9,
 "error": null,
-"secs": 73.8
+"secs": 84.8
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 4.2
+"secs": 3.5
 },
 {
 "company": "Amazon",
@@ -1310,15 +1310,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 19.5
+"secs": 23.4
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 148,
+"raw": 146,
 "error": null,
-"secs": 123.4
+"secs": 113.6
 }
 ],
 "companies_tracked": 163
@@ -1485,7 +1485,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 87,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "82d99d195113",
@@ -1677,46 +1677,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "106043ce1c6c",
-"title": "Associate Manager, Product Strategy and Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8301438",
-"source": "greenhouse",
-"locations": [
-"Los Angeles, CA; San Francisco, CA; New York, NY",
-"New York"
-],
-"primary_location": "Los Angeles, CA; San Francisco, CA; New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "pm",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 105400,
-"max": 155000,
-"source": "parsed",
-"all": [
-[
-105400,
-155000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-20",
-"snippet": "About the Team DoorDash Digital Ordering is DoorDash’s first software-as-a-service business unit – offering a suite of services across online ordering, branded mobile apps, loyalty solutions, and more that enable merchants (restaurants, grocers, retailers, etc.) to reach customers through their own first-party channels. The business is one of the fastest-growing segments within DoorDash, and yet is only scratching th",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 81,
-"first_seen": "2026-11-18",
-"is_new": false
-},
-{
 "id": "bfbc7461a1f9",
 "title": "Product Manager, Legal",
 "company": "Perplexity",
@@ -1795,42 +1755,44 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "ff69eeab510f",
-"title": "Product Strategy & Operations, Crypto S&O",
-"company": "Stripe",
-"url": "https://stripe.com/jobs/search?gh_jid=8421263",
+"id": "718b4ba20534",
+"title": "Product Manager, Client Experience",
+"company": "Flexport",
+"url": "https://job-boards.greenhouse.io/flexport/jobs/8433185",
 "source": "greenhouse",
 "locations": [
-"New York, NY",
-"US-PERM"
+"Bellevue",
+"Bellevue, Washington, United States; San Francisco, California, United States",
+"San Francisco"
 ],
-"primary_location": "New York, NY",
+"primary_location": "Bellevue, Washington, United States; San Francisco, California, United States",
 "buckets": [
-"nyc"
+"bay"
 ],
 "role": "pm",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 161637,
-"max": 238700,
+"min": 153920,
+"max": 192400,
 "source": "parsed",
 "all": [
 [
-161637,
-238700
+153920,
+192400
 ]
 ]
 },
-"years_min": null,
-"posted": "2026-11-27",
-"snippet": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented oppo",
+"years_min": 2,
+"posted": "2026-12-04",
+"snippet": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise acr",
 "tags": [
-"fintech"
+"logistics",
+"s&o"
 ],
 "score": 81,
-"first_seen": "2026-11-27",
-"is_new": false
+"first_seen": "2026-12-05",
+"is_new": true
 },
 {
 "id": "69c91c6f5cd5",
@@ -2067,7 +2029,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 80,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "40db11955faf",
@@ -2366,44 +2328,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 79,
 "first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "c7566a610688",
-"title": "Business Operations",
-"company": "Stripe",
-"url": "https://stripe.com/jobs/search?gh_jid=8421413",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA ",
-"US-PERM"
-],
-"primary_location": "San Francisco, CA ",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 124000,
-"max": 186000,
-"source": "parsed",
-"all": [
-[
-124000,
-186000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-27",
-"snippet": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented oppo",
-"tags": [
-"fintech"
-],
-"score": 79,
-"first_seen": "2026-11-28",
 "is_new": false
 },
 {
@@ -2952,6 +2876,46 @@ window.JOB_RADAR_DATA = {
 "is_new": true
 },
 {
+"id": "106043ce1c6c",
+"title": "Associate Manager, Product Strategy and Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8301438",
+"source": "greenhouse",
+"locations": [
+"Los Angeles, CA; San Francisco, CA; New York, NY",
+"New York"
+],
+"primary_location": "Los Angeles, CA; San Francisco, CA; New York, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "pm",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 105400,
+"max": 155000,
+"source": "parsed",
+"all": [
+[
+105400,
+155000
+]
+]
+},
+"years_min": 4,
+"posted": "2026-10-20",
+"snippet": "About the Team DoorDash Digital Ordering is DoorDash’s first software-as-a-service business unit – offering a suite of services across online ordering, branded mobile apps, loyalty solutions, and more that enable merchants (restaurants, grocers, retailers, etc.) to reach customers through their own first-party channels. The business is one of the fastest-growing segments within DoorDash, and yet is only scratching th",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 76,
+"first_seen": "2026-11-18",
+"is_new": false
+},
+{
 "id": "01f4a77abd93",
 "title": "Product Manager",
 "company": "Hebbia",
@@ -2992,6 +2956,44 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "ff69eeab510f",
+"title": "Product Strategy & Operations, Crypto S&O",
+"company": "Stripe",
+"url": "https://stripe.com/jobs/search?gh_jid=8421263",
+"source": "greenhouse",
+"locations": [
+"New York, NY",
+"US-PERM"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 161637,
+"max": 238700,
+"source": "parsed",
+"all": [
+[
+161637,
+238700
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-27",
+"snippet": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented oppo",
+"tags": [
+"fintech"
+],
+"score": 76,
+"first_seen": "2026-11-27",
+"is_new": false
+},
+{
 "id": "824a02a0ee1b",
 "title": "Product Manager, Healthcare",
 "company": "OpenAI",
@@ -3027,7 +3029,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 76,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "de69d28daaea",
@@ -3456,6 +3458,43 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "8b3fb36c85dc",
+"title": "Product Manager",
+"company": "PayPal",
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Product-Manager_R0139163",
+"source": "workday",
+"locations": [
+"San Jose, California, United States of America"
+],
+"primary_location": "San Jose, California, United States of America",
+"buckets": [
+"bay"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 116500,
+"max": 173250,
+"source": "parsed",
+"all": [
+[
+116500,
+173250
+]
+]
+},
+"years_min": 1,
+"posted": "2026-12-04",
+"snippet": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers.",
+"tags": [
+"fintech"
+],
+"score": 75,
+"first_seen": "2026-12-05",
+"is_new": true
+},
+{
 "id": "58d5ba7f2923",
 "title": "Associate, Business Operations and Strategy",
 "company": "Google",
@@ -3689,15 +3728,51 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "c7566a610688",
+"title": "Business Operations",
+"company": "Stripe",
+"url": "https://stripe.com/jobs/search?gh_jid=8421413",
+"source": "greenhouse",
+"locations": [
+"San Francisco, CA ",
+"US-PERM"
+],
+"primary_location": "San Francisco, CA ",
+"buckets": [
+"bay"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 124000,
+"max": 186000,
+"source": "parsed",
+"all": [
+[
+124000,
+186000
+]
+]
+},
+"years_min": 2,
+"posted": "2026-11-27",
+"snippet": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented oppo",
+"tags": [
+"fintech"
+],
+"score": 74,
+"first_seen": "2026-11-28",
+"is_new": false
+},
+{
 "id": "b927decf1e54",
 "title": "Renewals Strategy and Operations Manager",
 "company": "Okta",
 "url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566",
 "source": "greenhouse",
 "locations": [
-"Bellevue",
 "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
-"Chicago",
 "San Francisco"
 ],
 "primary_location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
@@ -3730,66 +3805,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 74,
 "first_seen": "2026-12-02",
-"is_new": true
-},
-{
-"id": "54ce4406b7f7",
-"title": "Manager, Product Management- Customer Core and Identity",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management--Customer-Core-and-Identity_R246429",
-"source": "workday",
-"locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-149800,
-171000
-],
-[
-182500,
-208300
-],
-[
-164800,
-188100
-],
-[
-200700,
-229100
-],
-[
-179700,
-205100
-],
-[
-219000,
-249900
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-20",
-"snippet": "Manager, Product Management- Customer Core and Identity Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabiliti",
-"tags": [
-"fintech"
-],
-"score": 73,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -5583,44 +5598,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "026899efc311",
-"title": "Sales Strategy & Operations (Sr.) Associate, Enterprise",
-"company": "Verkada",
-"url": "https://job-boards.greenhouse.io/verkada/jobs/5267870007",
-"source": "greenhouse",
-"locations": [
-"New York City office",
-"New York City, NY United States"
-],
-"primary_location": "New York City, NY United States",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 125000,
-"max": 165000,
-"source": "parsed",
-"all": [
-[
-125000,
-165000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-20",
-"snippet": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in ann",
-"tags": [
-"hardware"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "3ccd17c007c0",
 "title": "GTM Strategy & Operations",
 "company": "Harvey",
@@ -6053,7 +6030,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 70,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "f7df50f87d97",
@@ -6103,7 +6080,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 69,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "0f1d5d909233",
@@ -6147,11 +6124,10 @@ window.JOB_RADAR_DATA = {
 "id": "1c25c03445bc",
 "title": "Pricing & Monetization Associate",
 "company": "MongoDB",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8372137",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8372135",
 "source": "greenhouse",
 "locations": [
-"New York City",
-"Toronto"
+"New York City"
 ],
 "primary_location": "New York City",
 "buckets": [
@@ -6161,13 +6137,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 101000,
-"max": 140000,
+"min": 84000,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-101000,
-140000
+84000,
+165000
 ]
 ]
 },
@@ -6709,6 +6685,66 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "54ce4406b7f7",
+"title": "Manager, Product Management- Customer Core and Identity",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management--Customer-Core-and-Identity_R246429",
+"source": "workday",
+"locations": [
+"Chicago, IL",
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+149800,
+171000
+],
+[
+182500,
+208300
+],
+[
+164800,
+188100
+],
+[
+200700,
+229100
+],
+[
+179700,
+205100
+],
+[
+219000,
+249900
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-20",
+"snippet": "Manager, Product Management- Customer Core and Identity Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabiliti",
+"tags": [
+"fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "dddcf1fcafaf",
 "title": "Sr Associate, Corporate Strategy",
 "company": "Adobe",
@@ -6787,7 +6823,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 68,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "9806e64ff15b",
@@ -6830,7 +6866,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 68,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "86f8f100e27a",
@@ -6867,7 +6903,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 68,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "7eb9bbab54a4",
@@ -6906,7 +6942,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 67,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "48a97dabd25d",
@@ -7064,7 +7100,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 67,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "3f1d4dc25476",
@@ -7310,6 +7346,44 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "026899efc311",
+"title": "Sales Strategy & Operations (Sr.) Associate, Enterprise",
+"company": "Verkada",
+"url": "https://job-boards.greenhouse.io/verkada/jobs/5267870007",
+"source": "greenhouse",
+"locations": [
+"New York City office",
+"New York City, NY United States"
+],
+"primary_location": "New York City, NY United States",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 125000,
+"max": 165000,
+"source": "parsed",
+"all": [
+[
+125000,
+165000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-20",
+"snippet": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in ann",
+"tags": [
+"hardware"
+],
+"score": 66,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "a56b2ca3affa",
 "title": "Strategy Manager",
 "company": "Stitch Fix",
@@ -7426,44 +7500,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "63d258d8449e",
-"title": "Manager, Program Accreditation Strategy",
-"company": "Oscar Health",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8414715",
-"source": "greenhouse",
-"locations": [
-"New York, NY",
-"New York, New York, United States"
-],
-"primary_location": "New York, New York, United States",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 111780,
-"max": 146711,
-"source": "parsed",
-"all": [
-[
-111780,
-146711
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-24",
-"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
-"tags": [
-"health"
-],
-"score": 65,
-"first_seen": "2026-11-25",
-"is_new": false
-},
-{
 "id": "d9ab39c1e2d3",
 "title": "Manager, Program Accreditation Strategy",
 "company": "Oscar Health",
@@ -7488,6 +7524,44 @@ window.JOB_RADAR_DATA = {
 [
 100602,
 132040
+]
+]
+},
+"years_min": 4,
+"posted": "2026-11-24",
+"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
+"tags": [
+"health"
+],
+"score": 65,
+"first_seen": "2026-11-25",
+"is_new": false
+},
+{
+"id": "63d258d8449e",
+"title": "Manager, Program Accreditation Strategy",
+"company": "Oscar Health",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8414715",
+"source": "greenhouse",
+"locations": [
+"New York, NY",
+"New York, New York, United States"
+],
+"primary_location": "New York, New York, United States",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 111780,
+"max": 146711,
+"source": "parsed",
+"all": [
+[
+111780,
+146711
 ]
 ]
 },
@@ -7547,16 +7621,16 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "e3fb8618a35d",
+"id": "facc16f4c003",
 "title": "Associate, Enterprise Partnerships",
 "company": "DoorDash",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263362",
 "source": "greenhouse",
 "locations": [
-"Chicago, IL; New York, NY; Seattle, WA; San Francisco, CA",
+"Chicago, IL; New York, NY; San Francisco, CA",
 "San Francisco, CA"
 ],
-"primary_location": "Chicago, IL; New York, NY; Seattle, WA; San Francisco, CA",
+"primary_location": "Chicago, IL; New York, NY; San Francisco, CA",
 "buckets": [
 "bay",
 "nyc"
@@ -7587,8 +7661,8 @@ window.JOB_RADAR_DATA = {
 "s&o"
 ],
 "score": 64,
-"first_seen": "2026-11-14",
-"is_new": false
+"first_seen": "2026-12-05",
+"is_new": true
 },
 {
 "id": "228ed11dba88",
@@ -8348,7 +8422,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 61,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "4476e802d49b",
@@ -8386,7 +8460,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 61,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "45aca7483d8e",
@@ -8426,7 +8500,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 61,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "23e1f673fed4",
@@ -8582,49 +8656,7 @@ window.JOB_RADAR_DATA = {
 "is_new": true
 },
 {
-"id": "6958e7697389",
-"title": "Program Manager, AV Safety Policy & Programs",
-"company": "Lyft",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002",
-"source": "greenhouse",
-"locations": [
-"New York Office",
-"New York, NY",
-"San Francisco Office",
-"San Francisco, CA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 118000,
-"max": 147500,
-"source": "parsed",
-"all": [
-[
-118000,
-147500
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-20",
-"snippet": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is building the safety capability for autonomous mobility. As Program Manager, AV Safety Policy & Programs, you'll own key parts of Lyft's AV Safety Management System (SMS) across all four pillars: Safety Policy, Safety Risk Management, Safety As",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 59,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "760f8c321bc1",
+"id": "03a3c37a2964",
 "title": "Senior Associate, Pricing & Commercial Operations",
 "company": "Verkada",
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5274927007",
@@ -8650,6 +8682,10 @@ window.JOB_RADAR_DATA = {
 [
 140000,
 170000
+],
+[
+140000,
+170000
 ]
 ]
 },
@@ -8660,7 +8696,7 @@ window.JOB_RADAR_DATA = {
 "hardware"
 ],
 "score": 59,
-"first_seen": "2026-11-26",
+"first_seen": "2026-11-15",
 "is_new": false
 },
 {
@@ -8981,7 +9017,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 58,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "ee10c72f43d3",
@@ -9025,46 +9061,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "cff946756f93",
-"title": "Product Manager, Ad Formats",
-"company": "Instacart",
-"url": "https://instacart.careers/job/?gh_jid=8281407",
-"source": "greenhouse",
-"locations": [
-"Canada - Remote (ON, AB, BC, or NS Only)",
-"Remote - Canada",
-"Remote - United States"
-],
-"primary_location": "Remote - United States",
-"buckets": [
-"remote"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 165000,
-"max": 174000,
-"source": "parsed",
-"all": [
-[
-165000,
-174000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-14",
-"snippet": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to ",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 57,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "0166d0591a85",
 "title": "Product Manager, Ad Formats",
 "company": "Instacart",
@@ -9102,6 +9098,46 @@ window.JOB_RADAR_DATA = {
 [
 158000,
 166500
+]
+]
+},
+"years_min": 4,
+"posted": "2026-10-14",
+"snippet": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to ",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 57,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "cff946756f93",
+"title": "Product Manager, Ad Formats",
+"company": "Instacart",
+"url": "https://instacart.careers/job/?gh_jid=8281407",
+"source": "greenhouse",
+"locations": [
+"Canada - Remote (ON, AB, BC, or NS Only)",
+"Remote - Canada",
+"Remote - United States"
+],
+"primary_location": "Remote - United States",
+"buckets": [
+"remote"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 165000,
+"max": 174000,
+"source": "parsed",
+"all": [
+[
+165000,
+174000
 ]
 ]
 },
@@ -9690,6 +9726,48 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "6958e7697389",
+"title": "Program Manager, AV Safety Policy & Programs",
+"company": "Lyft",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002",
+"source": "greenhouse",
+"locations": [
+"New York Office",
+"New York, NY",
+"San Francisco Office",
+"San Francisco, CA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 118000,
+"max": 147500,
+"source": "parsed",
+"all": [
+[
+118000,
+147500
+]
+]
+},
+"years_min": 4,
+"posted": "2026-10-20",
+"snippet": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is building the safety capability for autonomous mobility. As Program Manager, AV Safety Policy & Programs, you'll own key parts of Lyft's AV Safety Management System (SMS) across all four pillars: Safety Policy, Safety Risk Management, Safety As",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 54,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "411976671346",
 "title": "Strategic Finance Manager, BU Partnership",
 "company": "Scale AI",
@@ -10249,7 +10327,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 50,
 "first_seen": "2026-12-02",
-"is_new": true
+"is_new": false
 },
 {
 "id": "60bdaa3764ea",
@@ -10433,46 +10511,6 @@ window.JOB_RADAR_DATA = {
 "snippet": "m the following: San Francisco, CA, USA; Mountain View, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in partner marketing, B2B marketing, digital media, or advertising technology. Experience executing marketing programs, multi-channel campaigns, or go-to-market initiatives. Experience managing cross-functional projects and work streams with internal and",
 "tags": [
 "bigtech"
-],
-"score": 48,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "cd13c59e1357",
-"title": "Senior Associate, Finance & Strategy - G&A, Legal",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8256078",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA",
-"San Francisco, CA; Los Angeles, CA; Seattle, WA; Tempe, AZ; Chicago, IL; New York, NY"
-],
-"primary_location": "San Francisco, CA; Los Angeles, CA; Seattle, WA; Tempe, AZ; Chicago, IL; New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 104700,
-"max": 154000,
-"source": "parsed",
-"all": [
-[
-104700,
-154000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-05",
-"snippet": "About the Team Within Finance & Strategy, the General & Administrative (G&A) Finance & Strategy team partners with leaders across DoorDash’s corporate functions to plan resources, track performance, and support investment decisions as the company grows. This role will be the primary finance partner to our Legal organization, including Litigation, Legal Operations, Corporate Legal, and Product Legal, and will help bui",
-"tags": [
-"consumer",
-"s&o"
 ],
 "score": 48,
 "first_seen": "2026-11-14",
