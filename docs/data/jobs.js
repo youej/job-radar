@@ -1,6 +1,6 @@
 window.JOB_RADAR_DATA = {
 "meta": {
-"generated_at": "2026-12-05T19:13:16Z",
+"generated_at": "2026-12-06T19:11:36Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,21 +8,21 @@ window.JOB_RADAR_DATA = {
 },
 "new_days": 3,
 "counts": {
-"total": 259,
-"nyc": 170,
-"bay": 125,
+"total": 252,
+"nyc": 164,
+"bay": 120,
 "remote": 67,
-"new": 32,
-"with_salary": 232
+"new": 19,
+"with_salary": 225
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 750,
+"raw": 751,
 "error": null,
-"secs": 1.4
+"secs": 1.9
 },
 {
 "company": "Airbnb",
@@ -30,7 +30,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 191,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Figma",
@@ -38,15 +38,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 132,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 847,
+"raw": 845,
 "error": null,
-"secs": 2.6
+"secs": 3.4
 },
 {
 "company": "Coinbase",
@@ -54,15 +54,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 259,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 181,
+"raw": 179,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Dropbox",
@@ -70,7 +70,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 78,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Lyft",
@@ -78,7 +78,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 147,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Pinterest",
@@ -86,15 +86,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 145,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 401,
+"raw": 402,
 "error": null,
-"secs": 1.9
+"secs": 2.1
 },
 {
 "company": "Instacart",
@@ -102,7 +102,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 104,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Discord",
@@ -118,7 +118,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 171,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Duolingo",
@@ -126,7 +126,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 58,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Brex",
@@ -142,15 +142,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 140,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 225,
+"raw": 226,
 "error": null,
-"secs": 0.7
+"secs": 0.9
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 77,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Carta",
@@ -166,7 +166,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 81,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Gusto",
@@ -174,7 +174,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 84,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Scale AI",
@@ -182,7 +182,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 160,
 "error": null,
-"secs": 0.5
+"secs": 0.7
 },
 {
 "company": "Anthropic",
@@ -190,7 +190,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 667,
 "error": null,
-"secs": 3.2
+"secs": 4.0
 },
 {
 "company": "OpenAI",
@@ -198,7 +198,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 884,
 "error": null,
-"secs": 4.3
+"secs": 5.2
 },
 {
 "company": "xAI",
@@ -206,7 +206,7 @@ window.JOB_RADAR_DATA = {
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true after retries: https://boar",
-"secs": 9.5
+"secs": 9.3
 },
 {
 "company": "Datadog",
@@ -214,7 +214,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 392,
 "error": null,
-"secs": 1.4
+"secs": 1.5
 },
 {
 "company": "MongoDB",
@@ -222,31 +222,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 432,
 "error": null,
-"secs": 1.6
+"secs": 2.0
 },
 {
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 539,
+"raw": 540,
 "error": null,
-"secs": 3.4
+"secs": 4.5
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 102,
+"raw": 103,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 360,
+"raw": 358,
 "error": null,
-"secs": 2.1
+"secs": 1.6
 },
 {
 "company": "Squarespace",
@@ -254,15 +254,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 48,
+"raw": 46,
 "error": null,
-"secs": 0.3
+"secs": 0.7
 },
 {
 "company": "Oscar Health",
@@ -270,7 +270,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 181,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Flatiron Health",
@@ -278,7 +278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Betterment",
@@ -286,7 +286,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Zocdoc",
@@ -294,7 +294,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Justworks",
@@ -302,7 +302,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 95,
 "error": null,
-"secs": 0.9
+"secs": 0.6
 },
 {
 "company": "Ro",
@@ -310,7 +310,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 56,
 "error": null,
-"secs": 1.1
+"secs": 1.0
 },
 {
 "company": "NerdWallet",
@@ -318,7 +318,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.6
+"secs": 0.2
 },
 {
 "company": "Gemini",
@@ -326,7 +326,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Klaviyo",
@@ -334,31 +334,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 131,
 "error": null,
-"secs": 1.2
+"secs": 1.7
 },
 {
 "company": "HubSpot",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 65,
+"raw": 63,
 "error": null,
-"secs": 1.0
+"secs": 1.1
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 293,
+"raw": 294,
 "error": null,
-"secs": 1.2
+"secs": 2.2
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 291,
+"raw": 298,
 "error": null,
-"secs": 2.1
+"secs": 3.1
 },
 {
 "company": "Nextdoor",
@@ -382,7 +382,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 73,
 "error": null,
-"secs": 0.4
+"secs": 0.7
 },
 {
 "company": "Checkr",
@@ -390,7 +390,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 36,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Amplitude",
@@ -398,15 +398,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 52,
 "error": null,
-"secs": 0.2
+"secs": 0.7
 },
 {
 "company": "Mixpanel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 36,
+"raw": 35,
 "error": null,
-"secs": 0.1
+"secs": 0.5
 },
 {
 "company": "Asana",
@@ -414,7 +414,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Box",
@@ -438,7 +438,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 177,
 "error": null,
-"secs": 1.1
+"secs": 1.5
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Webflow",
@@ -454,7 +454,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.8
+"secs": 0.1
 },
 {
 "company": "Calendly",
@@ -478,7 +478,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 81,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "GitLab",
@@ -486,7 +486,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 231,
 "error": null,
-"secs": 1.6
+"secs": 2.4
 },
 {
 "company": "Lattice",
@@ -510,7 +510,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 341,
 "error": null,
-"secs": 1.4
+"secs": 2.1
 },
 {
 "company": "Flexport",
@@ -518,7 +518,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 214,
 "error": null,
-"secs": 0.7
+"secs": 1.6
 },
 {
 "company": "Sweetgreen",
@@ -526,7 +526,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Glossier",
@@ -542,7 +542,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Stitch Fix",
@@ -550,7 +550,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "StockX",
@@ -558,7 +558,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.4
 },
 {
 "company": "Cockroach Labs",
@@ -566,23 +566,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Fivetran",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 186,
+"raw": 183,
 "error": null,
-"secs": 1.3
+"secs": 1.6
 },
 {
 "company": "Forter",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Clear Street",
@@ -590,7 +590,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Hudson River Trading",
@@ -598,7 +598,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 86,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Jane Street",
@@ -606,7 +606,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 223,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Point72",
@@ -620,9 +620,9 @@ window.JOB_RADAR_DATA = {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3363,
+"raw": 3362,
 "error": null,
-"secs": 4.2
+"secs": 5.8
 },
 {
 "company": "Anduril",
@@ -630,7 +630,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 2603,
 "error": null,
-"secs": 5.5
+"secs": 7.9
 },
 {
 "company": "The New York Times",
@@ -638,23 +638,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 118,
 "error": null,
-"secs": 0.6
+"secs": 1.1
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 257,
+"raw": 259,
 "error": null,
-"secs": 0.8
+"secs": 1.3
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 364,
+"raw": 366,
 "error": null,
-"secs": 1.6
+"secs": 2.1
 },
 {
 "company": "Snyk",
@@ -670,7 +670,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 72,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Doximity",
@@ -686,15 +686,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 106,
 "error": null,
-"secs": 0.2
+"secs": 0.6
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 98,
+"raw": 97,
 "error": null,
-"secs": 0.2
+"secs": 0.6
 },
 {
 "company": "Compass",
@@ -702,7 +702,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 162,
 "error": null,
-"secs": 0.4
+"secs": 0.7
 },
 {
 "company": "BetterUp",
@@ -710,7 +710,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 8,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Calm",
@@ -732,9 +732,9 @@ window.JOB_RADAR_DATA = {
 "company": "Intercom",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 127,
+"raw": 130,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Sentry",
@@ -756,9 +756,9 @@ window.JOB_RADAR_DATA = {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 398,
+"raw": 399,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Palantir",
@@ -782,7 +782,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 185,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Linear",
@@ -806,7 +806,7 @@ window.JOB_RADAR_DATA = {
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.3
+"secs": 9.2
 },
 {
 "company": "Perplexity",
@@ -838,7 +838,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 83,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "PostHog",
@@ -846,7 +846,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 10,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Modal",
@@ -854,7 +854,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Hex",
@@ -862,7 +862,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 45,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "Sierra",
@@ -870,7 +870,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 203,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Harvey",
@@ -878,7 +878,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 366,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Cohere",
@@ -894,7 +894,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Hebbia",
@@ -902,7 +902,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Runway",
@@ -918,7 +918,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 116,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Quora",
@@ -934,7 +934,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Zoox",
@@ -942,7 +942,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 247,
 "error": null,
-"secs": 2.4
+"secs": 0.4
 },
 {
 "company": "Nuro",
@@ -950,7 +950,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Wealthfront",
@@ -958,13 +958,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Gong",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 76,
+"raw": 77,
 "error": null,
 "secs": 0.3
 },
@@ -974,7 +974,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.0
+"secs": 0.2
 },
 {
 "company": "Block",
@@ -982,7 +982,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 178,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Spotify",
@@ -990,7 +990,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 110,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Twitch",
@@ -1006,7 +1006,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 179,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Angi",
@@ -1014,7 +1014,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rubrik",
@@ -1022,7 +1022,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 230,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Wiz",
@@ -1038,7 +1038,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Olo",
@@ -1060,7 +1060,7 @@ window.JOB_RADAR_DATA = {
 "company": "Taboola",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 32,
 "error": null,
 "secs": 0.1
 },
@@ -1070,7 +1070,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 33,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Headway",
@@ -1078,7 +1078,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 80,
 "error": null,
-"secs": 0.1
+"secs": 0.4
 },
 {
 "company": "Alma",
@@ -1086,7 +1086,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 35,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Capsule",
@@ -1126,7 +1126,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 41,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Polymarket",
@@ -1134,7 +1134,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Zip",
@@ -1172,9 +1172,9 @@ window.JOB_RADAR_DATA = {
 "company": "Payoneer",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 102,
+"raw": 101,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Ridgeline",
@@ -1206,7 +1206,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 52.3
+"secs": 53.5
 },
 {
 "company": "Adobe",
@@ -1214,7 +1214,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 21.6
+"secs": 85.5
 },
 {
 "company": "NVIDIA",
@@ -1222,7 +1222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 56,
 "error": null,
-"secs": 50.6
+"secs": 63.6
 },
 {
 "company": "PayPal",
@@ -1230,7 +1230,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 41,
 "error": null,
-"secs": 42.4
+"secs": 43.4
 },
 {
 "company": "Capital One",
@@ -1238,7 +1238,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 215,
 "error": null,
-"secs": 214.0
+"secs": 266.2
 },
 {
 "company": "Mastercard",
@@ -1246,7 +1246,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 60.6
+"secs": 11.1
 },
 {
 "company": "Disney",
@@ -1254,7 +1254,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 76.9
+"secs": 69.8
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1262,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 68.4
+"secs": 62.4
 },
 {
 "company": "Autodesk",
@@ -1270,15 +1270,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 94.2
+"secs": 66.6
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 18,
+"raw": 17,
 "error": null,
-"secs": 96.9
+"secs": 39.4
 },
 {
 "company": "Zillow",
@@ -1286,15 +1286,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 71.9
+"secs": 60.3
 },
 {
 "company": "BlackRock",
 "ats": "workday",
 "status": "ok",
-"raw": 9,
+"raw": 8,
 "error": null,
-"secs": 84.8
+"secs": 77.5
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 3.5
+"secs": 7.3
 },
 {
 "company": "Amazon",
@@ -1310,15 +1310,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 23.4
+"secs": 23.3
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 146,
+"raw": 144,
 "error": null,
-"secs": 113.6
+"secs": 114.0
 }
 ],
 "companies_tracked": 163
@@ -1559,7 +1559,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 86,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "b998e661c7d4",
@@ -2076,7 +2076,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 80,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "4c5810e02a2f",
@@ -2606,7 +2606,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 78,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "72b4d22b5b49",
@@ -3076,7 +3076,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 76,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "1e0332dd1daf",
@@ -3116,7 +3116,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 76,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "e0ca4d349f72",
@@ -3572,46 +3572,6 @@ window.JOB_RADAR_DATA = {
 "is_new": true
 },
 {
-"id": "12810bf2e829",
-"title": "Associate Manager, Digital Ordering - Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259455",
-"source": "greenhouse",
-"locations": [
-"New York, NY; San Francisco, CA; Los Angeles, CA; Denver, CO; Seattle, WA; Miami, FL; Chicago, IL; Boston, MA; Portland, OR; Austin, TX    ",
-"San Francisco, CA"
-],
-"primary_location": "New York, NY; San Francisco, CA; Los Angeles, CA; Denver, CO; Seattle, WA; Miami, FL; Chicago, IL; Boston, MA; Portland, OR; Austin, TX    ",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 105400,
-"max": 155000,
-"source": "parsed",
-"all": [
-[
-105400,
-155000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-06",
-"snippet": "About the Team DoorDash Digital Ordering is DoorDash’s first software-as-a-service business unit – offering a suite of services across online ordering, branded mobile apps, loyalty solutions, and more that enable merchants (restaurants, grocers, retailers, etc.) to reach customers through their own first-party channels. The business is one of the fastest-growing segments within DoorDash, and yet is only scratching th",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 74,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "8c8d3d75ee37",
 "title": "Sales Strategy & Operations, Enterprise",
 "company": "Vercel",
@@ -3805,47 +3765,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 74,
 "first_seen": "2026-12-02",
-"is_new": false
-},
-{
-"id": "57d74875c7d2",
-"title": "Product Manager, Figma Pattern Library",
-"company": "Figma",
-"url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
-"source": "greenhouse",
-"locations": [
-"Canada",
-"San Francisco, CA • New York, NY • United States",
-"US"
-],
-"primary_location": "San Francisco, CA • New York, NY • United States",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 169000,
-"max": 303000,
-"source": "parsed",
-"all": [
-[
-169000,
-303000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-21",
-"snippet": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excite",
-"tags": [
-"saas"
-],
-"score": 73,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -5558,46 +5477,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "84c2dc52d5a4",
-"title": "Product Manager, Financial Services",
-"company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/a8210588-a178-4afe-91e7-1fa2d269d2e8",
-"source": "ashby",
-"locations": [
-"New York City",
-"San Francisco",
-"San Francisco, California"
-],
-"primary_location": "New York City",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 401000,
-"max": 530000,
-"source": "structured",
-"all": [
-[
-401000,
-530000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-06",
-"snippet": "About the Team OpenAI is building AI products for serious professional work. We’re going deep on finance with a committed team focused on unlocking the potential of AI in this vertical: working closely with industry experts and users to build bespoke solutions that help finance professionals do real work. OpenAI’s Financial Services team works closely with customers to understand where AI can improve the economics an",
-"tags": [
-"ai"
-],
-"score": 71,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "3ccd17c007c0",
 "title": "GTM Strategy & Operations",
 "company": "Harvey",
@@ -6033,56 +5912,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "f7df50f87d97",
-"title": "Manager, Global Pipeline Strategy & Sales Development Planning",
-"company": "Databricks",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8855539002",
-"source": "greenhouse",
-"locations": [
-"San Francisco, California",
-"San Francisco, California; United States"
-],
-"primary_location": "San Francisco, California; United States",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 191000,
-"max": 262550,
-"source": "parsed",
-"all": [
-[
-191000,
-262550
-],
-[
-171800,
-236300
-],
-[
-162300,
-223200
-],
-[
-152800,
-210100
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-21",
-"snippet": "SLSQ427R609 The Global Pipeline Strategy & Execution team sits at the heart of Databricks’ GTM engine. We set the pipeline targets the company runs on, monitor global pipeline health, evaluate performance, and architect the future top-of-funnel operating model. We are seeking a strategic, high-leverage Manager / Senior Strategy Lead to serve as the central strategic spine for global pipeline strategy, executive pipel",
-"tags": [
-"data"
-],
-"score": 69,
-"first_seen": "2026-12-02",
-"is_new": false
-},
-{
 "id": "0f1d5d909233",
 "title": "FP&A Analyst GTM",
 "company": "Datadog",
@@ -6343,106 +6172,6 @@ window.JOB_RADAR_DATA = {
 "snippet": "VfPpkd-kBDsod\" aria-hidden='true'>email Email a friend Minimum qualifications: Bachelor's degree in a business or quantitative discipline (e.g., Business Administration, Statistics, Economics, Mathematics, Physics) or equivalent practical experience. 3 years of experience in management consulting or other equivalent business strategy experience. Experience in analytics. Preferred qualifications: Experience communicat",
 "tags": [
 "bigtech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "aaa38bb56edd",
-"title": "Business Manager - AIML Product Strategy",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager---AIML-Product-Strategy_R1000634-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"San Francisco,  CA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-179700,
-205100
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-06",
-"snippet": "Business Manager - AIML Product Strategy About Capital One : At Capital One, we have been relentlessly innovating since Day 1. We are a nationally recognized brand and a leading tech company touching over 100 million households. Founder-led, Capital One has grown to annualized ~$75 billion in revenue in just over 20 years. We consider ourselves the bank a technology company would build. We are the only large bank who",
-"tags": [
-"fintech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "2fd8eb3f7d71",
-"title": "Manager, Product Manager - Enterprise Payments - Core Platform",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager---Enterprise-Payments---Core-Platform_R246402-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA",
-"Wilmington, DE"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-06",
-"snippet": "Manager, Product Manager - Enterprise Payments - Core Platform Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, cap",
-"tags": [
-"fintech"
 ],
 "score": 68,
 "first_seen": "2026-11-14",
@@ -6739,6 +6468,47 @@ window.JOB_RADAR_DATA = {
 "snippet": "Manager, Product Management- Customer Core and Identity Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabiliti",
 "tags": [
 "fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "57d74875c7d2",
+"title": "Product Manager, Figma Pattern Library",
+"company": "Figma",
+"url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"San Francisco, CA • New York, NY • United States",
+"US"
+],
+"primary_location": "San Francisco, CA • New York, NY • United States",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 169000,
+"max": 303000,
+"source": "parsed",
+"all": [
+[
+169000,
+303000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-21",
+"snippet": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excite",
+"tags": [
+"saas"
 ],
 "score": 68,
 "first_seen": "2026-11-14",
@@ -7182,7 +6952,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 67,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "1c5479d87dae",
@@ -7703,6 +7473,56 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "f7df50f87d97",
+"title": "Manager, Global Pipeline Strategy & Sales Development Planning",
+"company": "Databricks",
+"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8855539002",
+"source": "greenhouse",
+"locations": [
+"San Francisco, California",
+"San Francisco, California; United States"
+],
+"primary_location": "San Francisco, California; United States",
+"buckets": [
+"bay"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 191000,
+"max": 262550,
+"source": "parsed",
+"all": [
+[
+191000,
+262550
+],
+[
+171800,
+236300
+],
+[
+162300,
+223200
+],
+[
+152800,
+210100
+]
+]
+},
+"years_min": null,
+"posted": "2026-10-21",
+"snippet": "SLSQ427R609 The Global Pipeline Strategy & Execution team sits at the heart of Databricks’ GTM engine. We set the pipeline targets the company runs on, monitor global pipeline health, evaluate performance, and architect the future top-of-funnel operating model. We are seeking a strategic, high-leverage Manager / Senior Strategy Lead to serve as the central strategic spine for global pipeline strategy, executive pipel",
+"tags": [
+"data"
+],
+"score": 64,
+"first_seen": "2026-12-02",
+"is_new": false
+},
+{
 "id": "cb5caba9125f",
 "title": "Strategic Finance Analyst II - AI & Data Systems",
 "company": "Snowflake",
@@ -7771,7 +7591,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 64,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "1eda940900f8",
@@ -7806,46 +7626,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 62,
 "first_seen": "2026-11-15",
-"is_new": false
-},
-{
-"id": "ebb24f0e4a0a",
-"title": "AI Product Manager, Growth Marketing",
-"company": "Notion",
-"url": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea",
-"source": "ashby",
-"locations": [
-"New York, New York",
-"San Francisco, California"
-],
-"primary_location": "New York, New York",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 191000,
-"max": 225000,
-"source": "parsed",
-"all": [
-[
-191000,
-225000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-21",
-"snippet": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about",
-"tags": [
-"saas"
-],
-"score": 62,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -8653,7 +8433,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 59,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "03a3c37a2964",
@@ -8974,7 +8754,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 59,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "89677b56784c",
@@ -9184,6 +8964,46 @@ window.JOB_RADAR_DATA = {
 },
 "years_min": null,
 "posted": "2026-10-14",
+"snippet": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about",
+"tags": [
+"saas"
+],
+"score": 57,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "ebb24f0e4a0a",
+"title": "AI Product Manager, Growth Marketing",
+"company": "Notion",
+"url": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea",
+"source": "ashby",
+"locations": [
+"New York, New York",
+"San Francisco, California"
+],
+"primary_location": "New York, New York",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 191000,
+"max": 225000,
+"source": "parsed",
+"all": [
+[
+191000,
+225000
+]
+]
+},
+"years_min": null,
+"posted": "2026-10-21",
 "snippet": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about",
 "tags": [
 "saas"
@@ -9459,7 +9279,7 @@ window.JOB_RADAR_DATA = {
 "id": "65d6af889537",
 "title": "Financial Analyst",
 "company": "SpaceX",
-"url": "https://boards.greenhouse.io/spacex/jobs/8940627002?gh_jid=8940627002",
+"url": "https://boards.greenhouse.io/spacex/jobs/8918421002?gh_jid=8918421002",
 "source": "greenhouse",
 "locations": [
 "Austin, TX",
@@ -9481,14 +9301,14 @@ window.JOB_RADAR_DATA = {
 "all": []
 },
 "years_min": 1,
-"posted": "2026-11-12",
+"posted": "2026-10-26",
 "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. FINANCIAL ANALYST The Financial Analyst will be instrumental in the development, tracking, forecasting, reporting, and accounting for all S",
 "tags": [
 "aerospace"
 ],
 "score": 56,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "f489b74c25d1",
@@ -10139,7 +9959,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 52,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "871771a98422",
@@ -10215,7 +10035,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 50,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "6de0add98287",
@@ -10327,44 +10147,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 50,
 "first_seen": "2026-12-02",
-"is_new": false
-},
-{
-"id": "60bdaa3764ea",
-"title": "Growth Marketing Manager, Upper Funnel",
-"company": "Verkada",
-"url": "https://job-boards.greenhouse.io/verkada/jobs/5255724007",
-"source": "greenhouse",
-"locations": [
-"Bay-HQ office",
-"San Mateo, CA United States"
-],
-"primary_location": "San Mateo, CA United States",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 175000,
-"max": 195000,
-"source": "parsed",
-"all": [
-[
-175000,
-195000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-06",
-"snippet": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in ann",
-"tags": [
-"hardware"
-],
-"score": 49,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -11418,7 +11200,7 @@ window.JOB_RADAR_DATA = {
 "id": "76987c3d9c15",
 "title": "Business Development Rep, Enterprise, DACH",
 "company": "Fivetran",
-"url": "https://www.fivetran.com/careers/job?gh_jid=8209310003",
+"url": "https://www.fivetran.com/careers/job?gh_jid=8213939003",
 "source": "greenhouse",
 "locations": [
 "DEU - Remote",
@@ -11439,7 +11221,7 @@ window.JOB_RADAR_DATA = {
 "all": []
 },
 "years_min": null,
-"posted": "2026-11-20",
+"posted": "2026-11-23",
 "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
 "tags": [
 "data"
@@ -11512,83 +11294,6 @@ window.JOB_RADAR_DATA = {
 "fintech"
 ],
 "score": 35,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "c9083f29021d",
-"title": "Senior Associate, Merchant Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259297",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, NY; San Francisco, CA; Tempe, AZ; Chicago, IL; Austin, TX; Denver, CO; Los Angeles, CA; Miami, FL; Seattle, WA"
-],
-"primary_location": "New York, NY; San Francisco, CA; Tempe, AZ; Chicago, IL; Austin, TX; Denver, CO; Los Angeles, CA; Miami, FL; Seattle, WA",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 87000,
-"max": 128000,
-"source": "parsed",
-"all": [
-[
-87000,
-128000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-06",
-"snippet": "About the Team On the Merchant Strategy & Operations team, our mission is to have best-in-class restaurant selection for Consumers and build products and services for our Merchants to grow their businesses profitably on DoorDash. We work on problems ranging from acquiring and onboarding new merchants to building a positive experience and solving pain points for existing merchants, to growing their sales through new p",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 34,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "32e4e098f13b",
-"title": "Manager,  AI Strategy & Enablement",
-"company": "The New York Times",
-"url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4741033005",
-"source": "greenhouse",
-"locations": [
-"New York, NY"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 110000,
-"max": 120000,
-"source": "parsed",
-"all": [
-[
-110000,
-120000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-10-06",
-"snippet": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app dest",
-"tags": [
-"media"
-],
-"score": 34,
 "first_seen": "2026-11-14",
 "is_new": false
 },
@@ -11737,7 +11442,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 30,
 "first_seen": "2026-12-03",
-"is_new": true
+"is_new": false
 },
 {
 "id": "20eabb7da705",
