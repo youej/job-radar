@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2026-12-12T04:03:42Z",
+"generated_at": "2026-12-13T02:43:05Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,21 +8,21 @@
 },
 "new_days": 3,
 "counts": {
-"total": 258,
-"nyc": 170,
-"bay": 113,
-"remote": 73,
-"new": 32,
-"with_salary": 230
+"total": 254,
+"nyc": 168,
+"bay": 110,
+"remote": 72,
+"new": 18,
+"with_salary": 226
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 733,
+"raw": 732,
 "error": null,
-"secs": 2.3
+"secs": 1.5
 },
 {
 "company": "Airbnb",
@@ -38,7 +38,7 @@
 "status": "ok",
 "raw": 147,
 "error": null,
-"secs": 0.7
+"secs": 0.5
 },
 {
 "company": "Databricks",
@@ -46,15 +46,15 @@
 "status": "ok",
 "raw": 802,
 "error": null,
-"secs": 3.8
+"secs": 2.8
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 243,
+"raw": 245,
 "error": null,
-"secs": 1.2
+"secs": 0.9
 },
 {
 "company": "Robinhood",
@@ -62,7 +62,7 @@
 "status": "ok",
 "raw": 188,
 "error": null,
-"secs": 1.3
+"secs": 0.4
 },
 {
 "company": "Dropbox",
@@ -70,7 +70,7 @@
 "status": "ok",
 "raw": 91,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Lyft",
@@ -78,15 +78,15 @@
 "status": "ok",
 "raw": 147,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 131,
+"raw": 130,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "DoorDash",
@@ -94,7 +94,7 @@
 "status": "ok",
 "raw": 401,
 "error": null,
-"secs": 3.6
+"secs": 2.1
 },
 {
 "company": "Instacart",
@@ -102,7 +102,7 @@
 "status": "ok",
 "raw": 109,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Discord",
@@ -110,7 +110,7 @@
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Reddit",
@@ -118,7 +118,7 @@
 "status": "ok",
 "raw": 183,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Duolingo",
@@ -134,7 +134,7 @@
 "status": "ok",
 "raw": 285,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "Plaid",
@@ -142,7 +142,7 @@
 "status": "ok",
 "raw": 139,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Affirm",
@@ -150,7 +150,7 @@
 "status": "ok",
 "raw": 222,
 "error": null,
-"secs": 1.2
+"secs": 0.7
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@
 "status": "ok",
 "raw": 74,
 "error": null,
-"secs": 0.9
+"secs": 0.3
 },
 {
 "company": "Carta",
@@ -166,7 +166,7 @@
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Gusto",
@@ -174,7 +174,7 @@
 "status": "ok",
 "raw": 85,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Scale AI",
@@ -182,7 +182,7 @@
 "status": "ok",
 "raw": 162,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Anthropic",
@@ -190,15 +190,15 @@
 "status": "ok",
 "raw": 718,
 "error": null,
-"secs": 6.2
+"secs": 4.2
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 905,
+"raw": 904,
 "error": null,
-"secs": 7.1
+"secs": 15.4
 },
 {
 "company": "xAI",
@@ -214,7 +214,7 @@
 "status": "ok",
 "raw": 405,
 "error": null,
-"secs": 2.1
+"secs": 1.3
 },
 {
 "company": "MongoDB",
@@ -222,31 +222,31 @@
 "status": "ok",
 "raw": 450,
 "error": null,
-"secs": 2.9
+"secs": 1.4
 },
 {
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 553,
+"raw": 551,
 "error": null,
-"secs": 5.4
+"secs": 3.3
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 109,
+"raw": 111,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 345,
+"raw": 343,
 "error": null,
-"secs": 3.4
+"secs": 2.0
 },
 {
 "company": "Squarespace",
@@ -254,7 +254,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Peloton",
@@ -262,7 +262,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Oscar Health",
@@ -270,7 +270,7 @@
 "status": "ok",
 "raw": 164,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Flatiron Health",
@@ -278,7 +278,7 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Betterment",
@@ -286,7 +286,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Zocdoc",
@@ -294,7 +294,7 @@
 "status": "ok",
 "raw": 66,
 "error": null,
-"secs": 1.0
+"secs": 0.7
 },
 {
 "company": "Justworks",
@@ -302,7 +302,7 @@
 "status": "ok",
 "raw": 93,
 "error": null,
-"secs": 1.8
+"secs": 0.8
 },
 {
 "company": "Ro",
@@ -310,7 +310,7 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 4.9
+"secs": 0.4
 },
 {
 "company": "NerdWallet",
@@ -318,7 +318,7 @@
 "status": "ok",
 "raw": 24,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Gemini",
@@ -326,7 +326,7 @@
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Klaviyo",
@@ -334,7 +334,7 @@
 "status": "ok",
 "raw": 126,
 "error": null,
-"secs": 1.8
+"secs": 1.3
 },
 {
 "company": "HubSpot",
@@ -342,7 +342,7 @@
 "status": "ok",
 "raw": 51,
 "error": null,
-"secs": 1.0
+"secs": 0.4
 },
 {
 "company": "Toast",
@@ -350,15 +350,15 @@
 "status": "ok",
 "raw": 268,
 "error": null,
-"secs": 1.8
+"secs": 1.5
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 314,
+"raw": 315,
 "error": null,
-"secs": 3.7
+"secs": 2.8
 },
 {
 "company": "Nextdoor",
@@ -366,7 +366,7 @@
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Thumbtack",
@@ -374,7 +374,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Faire",
@@ -382,7 +382,7 @@
 "status": "ok",
 "raw": 71,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Checkr",
@@ -398,7 +398,7 @@
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 0.4
+"secs": 0.8
 },
 {
 "company": "Mixpanel",
@@ -406,7 +406,7 @@
 "status": "ok",
 "raw": 43,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Asana",
@@ -414,7 +414,7 @@
 "status": "ok",
 "raw": 116,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Box",
@@ -422,7 +422,7 @@
 "status": "ok",
 "raw": 142,
 "error": null,
-"secs": 1.3
+"secs": 0.4
 },
 {
 "company": "Waymo",
@@ -430,7 +430,7 @@
 "status": "ok",
 "raw": 332,
 "error": null,
-"secs": 1.6
+"secs": 1.0
 },
 {
 "company": "Notion",
@@ -438,7 +438,7 @@
 "status": "ok",
 "raw": 172,
 "error": null,
-"secs": 2.0
+"secs": 0.5
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Webflow",
@@ -454,7 +454,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Calendly",
@@ -462,7 +462,7 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Mercury",
@@ -470,7 +470,7 @@
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Vercel",
@@ -478,7 +478,7 @@
 "status": "ok",
 "raw": 77,
 "error": null,
-"secs": 1.3
+"secs": 0.2
 },
 {
 "company": "GitLab",
@@ -486,7 +486,7 @@
 "status": "ok",
 "raw": 229,
 "error": null,
-"secs": 2.7
+"secs": 1.6
 },
 {
 "company": "Lattice",
@@ -494,7 +494,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Benchling",
@@ -502,7 +502,7 @@
 "status": "ok",
 "raw": 55,
 "error": null,
-"secs": 1.1
+"secs": 0.5
 },
 {
 "company": "Verkada",
@@ -510,7 +510,7 @@
 "status": "ok",
 "raw": 350,
 "error": null,
-"secs": 2.6
+"secs": 2.0
 },
 {
 "company": "Flexport",
@@ -518,7 +518,7 @@
 "status": "ok",
 "raw": 227,
 "error": null,
-"secs": 1.9
+"secs": 1.6
 },
 {
 "company": "Sweetgreen",
@@ -526,7 +526,7 @@
 "status": "ok",
 "raw": 62,
 "error": null,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Glossier",
@@ -550,7 +550,7 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "StockX",
@@ -566,7 +566,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Fivetran",
@@ -574,7 +574,7 @@
 "status": "ok",
 "raw": 176,
 "error": null,
-"secs": 1.8
+"secs": 1.3
 },
 {
 "company": "Forter",
@@ -582,7 +582,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Clear Street",
@@ -590,7 +590,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Hudson River Trading",
@@ -598,7 +598,7 @@
 "status": "ok",
 "raw": 84,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Jane Street",
@@ -606,7 +606,7 @@
 "status": "ok",
 "raw": 220,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Point72",
@@ -614,15 +614,15 @@
 "status": "ok",
 "raw": 199,
 "error": null,
-"secs": 0.9
+"secs": 0.6
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3479,
+"raw": 3481,
 "error": null,
-"secs": 7.8
+"secs": 4.5
 },
 {
 "company": "Anduril",
@@ -630,7 +630,7 @@
 "status": "ok",
 "raw": 2635,
 "error": null,
-"secs": 10.5
+"secs": 6.1
 },
 {
 "company": "The New York Times",
@@ -638,7 +638,7 @@
 "status": "ok",
 "raw": 119,
 "error": null,
-"secs": 1.2
+"secs": 0.4
 },
 {
 "company": "Roblox",
@@ -646,7 +646,7 @@
 "status": "ok",
 "raw": 259,
 "error": null,
-"secs": 1.6
+"secs": 0.8
 },
 {
 "company": "Elastic",
@@ -654,7 +654,7 @@
 "status": "ok",
 "raw": 347,
 "error": null,
-"secs": 2.7
+"secs": 1.4
 },
 {
 "company": "Snyk",
@@ -662,7 +662,7 @@
 "status": "ok",
 "raw": 36,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "1Password",
@@ -670,7 +670,7 @@
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Doximity",
@@ -678,7 +678,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "WHOOP",
@@ -686,15 +686,15 @@
 "status": "ok",
 "raw": 101,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 107,
+"raw": 105,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "Compass",
@@ -702,7 +702,7 @@
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "BetterUp",
@@ -734,7 +734,7 @@
 "status": "ok",
 "raw": 142,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Sentry",
@@ -750,15 +750,15 @@
 "status": "ok",
 "raw": 52,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 410,
+"raw": 411,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Palantir",
@@ -766,7 +766,7 @@
 "status": "ok",
 "raw": 309,
 "error": null,
-"secs": 2.9
+"secs": 0.8
 },
 {
 "company": "Flock Safety",
@@ -782,7 +782,7 @@
 "status": "ok",
 "raw": 185,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Linear",
@@ -798,7 +798,7 @@
 "status": "ok",
 "raw": 49,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Cursor (Anysphere)",
@@ -806,7 +806,7 @@
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.3
+"secs": 9.2
 },
 {
 "company": "Perplexity",
@@ -814,7 +814,7 @@
 "status": "ok",
 "raw": 146,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "ElevenLabs",
@@ -822,7 +822,7 @@
 "status": "ok",
 "raw": 84,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Replit",
@@ -830,7 +830,7 @@
 "status": "ok",
 "raw": 36,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Supabase",
@@ -838,7 +838,7 @@
 "status": "ok",
 "raw": 80,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "PostHog",
@@ -854,7 +854,7 @@
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Hex",
@@ -870,7 +870,7 @@
 "status": "ok",
 "raw": 201,
 "error": null,
-"secs": 2.0
+"secs": 0.4
 },
 {
 "company": "Harvey",
@@ -878,15 +878,15 @@
 "status": "ok",
 "raw": 337,
 "error": null,
-"secs": 2.4
+"secs": 0.5
 },
 {
 "company": "Cohere",
 "ats": "ashby",
 "status": "ok",
-"raw": 114,
+"raw": 117,
 "error": null,
-"secs": 1.2
+"secs": 0.3
 },
 {
 "company": "Writer",
@@ -894,7 +894,7 @@
 "status": "ok",
 "raw": 49,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Hebbia",
@@ -902,7 +902,7 @@
 "status": "ok",
 "raw": 23,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Runway",
@@ -910,7 +910,7 @@
 "status": "ok",
 "raw": 3,
 "error": null,
-"secs": 0.0
+"secs": 0.2
 },
 {
 "company": "Glean",
@@ -918,7 +918,7 @@
 "status": "ok",
 "raw": 108,
 "error": null,
-"secs": 1.7
+"secs": 0.4
 },
 {
 "company": "Quora",
@@ -934,7 +934,7 @@
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Zoox",
@@ -942,7 +942,7 @@
 "status": "ok",
 "raw": 259,
 "error": null,
-"secs": 1.7
+"secs": 0.4
 },
 {
 "company": "Nuro",
@@ -950,7 +950,7 @@
 "status": "ok",
 "raw": 90,
 "error": null,
-"secs": 0.9
+"secs": 0.2
 },
 {
 "company": "Wealthfront",
@@ -958,7 +958,7 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.6
+"secs": 0.2
 },
 {
 "company": "Gong",
@@ -966,7 +966,7 @@
 "status": "ok",
 "raw": 69,
 "error": null,
-"secs": 0.8
+"secs": 0.2
 },
 {
 "company": "Strava",
@@ -974,7 +974,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Block",
@@ -982,7 +982,7 @@
 "status": "ok",
 "raw": 187,
 "error": null,
-"secs": 1.5
+"secs": 0.4
 },
 {
 "company": "Spotify",
@@ -990,7 +990,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.0
+"secs": 0.2
 },
 {
 "company": "Twitch",
@@ -998,7 +998,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.6
+"secs": 0.1
 },
 {
 "company": "Via",
@@ -1006,7 +1006,7 @@
 "status": "ok",
 "raw": 180,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Angi",
@@ -1014,7 +1014,7 @@
 "status": "ok",
 "raw": 24,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rubrik",
@@ -1022,7 +1022,7 @@
 "status": "ok",
 "raw": 230,
 "error": null,
-"secs": 1.3
+"secs": 0.5
 },
 {
 "company": "Wiz",
@@ -1030,7 +1030,7 @@
 "status": "ok",
 "raw": 86,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Alloy",
@@ -1038,7 +1038,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Olo",
@@ -1046,7 +1046,7 @@
 "status": "ok",
 "raw": 15,
 "error": null,
-"secs": 0.8
+"secs": 2.1
 },
 {
 "company": "Yext",
@@ -1054,7 +1054,7 @@
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Taboola",
@@ -1070,7 +1070,7 @@
 "status": "ok",
 "raw": 33,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Headway",
@@ -1078,7 +1078,7 @@
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Alma",
@@ -1086,7 +1086,7 @@
 "status": "ok",
 "raw": 37,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Capsule",
@@ -1102,7 +1102,7 @@
 "status": "ok",
 "raw": 45,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Current",
@@ -1110,7 +1110,7 @@
 "status": "ok",
 "raw": 3,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Dataiku",
@@ -1126,7 +1126,7 @@
 "status": "ok",
 "raw": 45,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Polymarket",
@@ -1142,7 +1142,7 @@
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Navan",
@@ -1150,7 +1150,7 @@
 "status": "ok",
 "raw": 222,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Komodo Health",
@@ -1158,7 +1158,7 @@
 "status": "ok",
 "raw": 16,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rho",
@@ -1166,15 +1166,15 @@
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 0.2
+"secs": 0.0
 },
 {
 "company": "Payoneer",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 94,
+"raw": 93,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Ridgeline",
@@ -1182,7 +1182,7 @@
 "status": "ok",
 "raw": 23,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Figure",
@@ -1190,7 +1190,7 @@
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Public",
@@ -1206,7 +1206,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 9.5
+"secs": 9.0
 },
 {
 "company": "Adobe",
@@ -1214,7 +1214,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 25.8
+"secs": 22.8
 },
 {
 "company": "NVIDIA",
@@ -1222,15 +1222,15 @@
 "status": "ok",
 "raw": 57,
 "error": null,
-"secs": 57.1
+"secs": 88.2
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 50,
+"raw": 49,
 "error": null,
-"secs": 125.8
+"secs": 55.8
 },
 {
 "company": "Capital One",
@@ -1238,7 +1238,7 @@
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 201.7
+"secs": 252.5
 },
 {
 "company": "Mastercard",
@@ -1246,7 +1246,7 @@
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 71.7
+"secs": 75.8
 },
 {
 "company": "Disney",
@@ -1254,7 +1254,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 27.8
+"secs": 23.4
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1262,7 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 18.4
+"secs": 62.9
 },
 {
 "company": "Autodesk",
@@ -1270,7 +1270,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 74.6
+"secs": 65.9
 },
 {
 "company": "Workday",
@@ -1278,7 +1278,7 @@
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 56.0
+"secs": 34.3
 },
 {
 "company": "Zillow",
@@ -1286,7 +1286,7 @@
 "status": "ok",
 "raw": 24,
 "error": null,
-"secs": 77.2
+"secs": 57.5
 },
 {
 "company": "BlackRock",
@@ -1294,7 +1294,7 @@
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 72.3
+"secs": 34.1
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 5.5
+"secs": 2.5
 },
 {
 "company": "Amazon",
@@ -1310,7 +1310,7 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 21.6
+"secs": 18.8
 },
 {
 "company": "Google",
@@ -1318,7 +1318,7 @@
 "status": "ok",
 "raw": 136,
 "error": null,
-"secs": 114.3
+"secs": 113.2
 }
 ],
 "companies_tracked": 163
@@ -1598,7 +1598,7 @@
 ],
 "score": 81,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "f0796b33c812",
@@ -2103,7 +2103,7 @@
 ],
 "score": 80,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "d5eec78ee92d",
@@ -2532,7 +2532,7 @@
 ],
 "score": 78,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "03afd0c08d90",
@@ -2584,7 +2584,7 @@
 ],
 "score": 78,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "0bf0dbe5e8e8",
@@ -2622,7 +2622,7 @@
 ],
 "score": 78,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "2d69df9c1ae7",
@@ -3007,7 +3007,7 @@
 ],
 "score": 76,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "467ca9896b0d",
@@ -3088,7 +3088,7 @@
 ],
 "score": 76,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "6f2296359bec",
@@ -3127,7 +3127,7 @@
 ],
 "score": 76,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "40f2478950f8",
@@ -3779,110 +3779,6 @@
 ],
 "score": 74,
 "first_seen": "2026-12-08",
-"is_new": false
-},
-{
-"id": "ad092f8c7f52",
-"title": "Manager, Product Management - US Card",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---US-Card_R1004714-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-28",
-"snippet": "Manager, Product Management - US Card Manager, Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, ",
-"tags": [
-"fintech"
-],
-"score": 73,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "4ac144b187fc",
-"title": "Manager, Product Manager- Global Payment Network",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager--Global-Payment-Network_R246357",
-"source": "workday",
-"locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY",
-"Richmond, VA",
-"Riverwoods, IL"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-149800,
-171000
-],
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-28",
-"snippet": "Manager, Product Manager- Global Payment Network Manager, Product Management (PXDP50) Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company wit",
-"tags": [
-"fintech"
-],
-"score": 73,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -6783,6 +6679,110 @@
 "is_new": false
 },
 {
+"id": "ad092f8c7f52",
+"title": "Manager, Product Management - US Card",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---US-Card_R1004714-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-28",
+"snippet": "Manager, Product Management - US Card Manager, Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, ",
+"tags": [
+"fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "4ac144b187fc",
+"title": "Manager, Product Manager- Global Payment Network",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager--Global-Payment-Network_R246357",
+"source": "workday",
+"locations": [
+"Chicago, IL",
+"McLean, VA",
+"New York, NY",
+"Richmond, VA",
+"Riverwoods, IL"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+149800,
+171000
+],
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-10-28",
+"snippet": "Manager, Product Manager- Global Payment Network Manager, Product Management (PXDP50) Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company wit",
+"tags": [
+"fintech"
+],
+"score": 68,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "03777c14a4f0",
 "title": "Chief of Staff, People",
 "company": "Snyk",
@@ -6818,7 +6818,7 @@
 ],
 "score": 68,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "7eb9bbab54a4",
@@ -7480,44 +7480,6 @@
 ],
 "score": 65,
 "first_seen": "2026-11-25",
-"is_new": false
-},
-{
-"id": "228ed11dba88",
-"title": "FP&A Analyst, Cloud Finance",
-"company": "Datadog",
-"url": "https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, New York, USA"
-],
-"primary_location": "New York, New York, USA",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 99000,
-"max": 132000,
-"source": "parsed",
-"all": [
-[
-99000,
-132000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-10-13",
-"snippet": "About Datadog: Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datad",
-"tags": [
-"saas"
-],
-"score": 64,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -8378,7 +8340,7 @@
 ],
 "score": 62,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "b649e8489c9b",
@@ -8451,7 +8413,7 @@
 ],
 "score": 61,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "23e1f673fed4",
@@ -9551,7 +9513,7 @@
 "id": "9ad753d617b2",
 "title": "Program Manager, Prohibited & Regulated Content",
 "company": "SpaceX",
-"url": "https://boards.greenhouse.io/spacex/jobs/8946377002?gh_jid=8946377002",
+"url": "https://boards.greenhouse.io/spacex/jobs/8955967002?gh_jid=8955967002",
 "source": "greenhouse",
 "locations": [
 "Austin, TX",
@@ -10130,45 +10092,6 @@
 "is_new": false
 },
 {
-"id": "c14454514191",
-"title": "Data Program Manager, Science",
-"company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f",
-"source": "ashby",
-"locations": [
-"San Francisco",
-"San Francisco, California"
-],
-"primary_location": "San Francisco",
-"buckets": [
-"bay",
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 162000,
-"max": 285000,
-"source": "structured",
-"all": [
-[
-162000,
-285000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-13",
-"snippet": "About the Team OpenAI’s Research Data team exists to accelerate the evaluation, safety and capabilities of our models and products. Made up of technical operators and software engineers, we design the methods through which we acquire and create data. About the Role As a Data Program Manager, Science, you will help researchers develop and execute scientific data programs, connecting OpenAI’s research priorities with r",
-"tags": [
-"ai"
-],
-"score": 52,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "b9032571ac9b",
 "title": "Strategic Finance, Product & Commercialization",
 "company": "OpenAI",
@@ -10441,39 +10364,6 @@
 "is_new": false
 },
 {
-"id": "e7d5dcb09c09",
-"title": "Business Development Manager",
-"company": "Carta",
-"url": "https://job-boards.greenhouse.io/carta/jobs/8032568003",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York City, NY"
-],
-"primary_location": "New York City, NY",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-10-28",
-"snippet": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity hol",
-"tags": [
-"fintech"
-],
-"score": 48,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "ac6ffe84aac1",
 "title": "Strategic Finance Manager",
 "company": "Maven Clinic",
@@ -10508,7 +10398,7 @@
 ],
 "score": 48,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "b48e531a96bc",
@@ -10763,43 +10653,6 @@
 "is_new": true
 },
 {
-"id": "b47f987fd744",
-"title": "Technical Business Development Manager, Startup & VC Ecosystem",
-"company": "Databricks",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885667002",
-"source": "greenhouse",
-"locations": [
-"San Francisco, California"
-],
-"primary_location": "San Francisco, California",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 118900,
-"max": 163450,
-"source": "parsed",
-"all": [
-[
-118900,
-163450
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-13",
-"snippet": "RDQ427R630 This role is in-person and Bay-Area-based by design, so you can be in the room with founders and investors. At Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges c",
-"tags": [
-"data"
-],
-"score": 46,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "9877f16a6f62",
 "title": "Program Manager, FedRamp",
 "company": "MongoDB",
@@ -10870,6 +10723,39 @@
 ],
 "score": 45,
 "first_seen": "2026-12-02",
+"is_new": false
+},
+{
+"id": "e7d5dcb09c09",
+"title": "Business Development Manager",
+"company": "Carta",
+"url": "https://job-boards.greenhouse.io/carta/jobs/8032568003",
+"source": "greenhouse",
+"locations": [
+"New York",
+"New York City, NY"
+],
+"primary_location": "New York City, NY",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": null,
+"posted": "2026-10-28",
+"snippet": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity hol",
+"tags": [
+"fintech"
+],
+"score": 43,
+"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -11024,7 +10910,7 @@
 ],
 "score": 43,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "c75fb5430510",
@@ -11252,46 +11138,6 @@
 "is_new": false
 },
 {
-"id": "40e54689b119",
-"title": "Associate, Finance & Strategy - DashPass",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8278668",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, NY; San Francisco, CA; Los Angeles, CA; Seattle, WA; Washington D.C.; Chicago, IL; Tempe, AZ"
-],
-"primary_location": "New York, NY; San Francisco, CA; Los Angeles, CA; Seattle, WA; Washington D.C.; Chicago, IL; Tempe, AZ",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 87000,
-"max": 128000,
-"source": "parsed",
-"all": [
-[
-87000,
-128000
-]
-]
-},
-"years_min": 1,
-"posted": "2026-10-13",
-"snippet": "About the Team DashPass is one of the fastest-growing subscription products in the US, with 20M+ paid members. The DashPass Finance & Strategy team sits at the center of how that growth gets funded, forecasted, and scaled — partnering across DashPass to assess the profitability and scalability of initiatives, influence business decisions, and keep the team focused on the highest-impact problems. We're looking for peo",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 38,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "7e00a8f883c6",
 "title": "Associate Insurance Product Manager, Car",
 "company": "Lemonade",
@@ -11396,7 +11242,7 @@
 ],
 "score": 37,
 "first_seen": "2026-12-10",
-"is_new": true
+"is_new": false
 },
 {
 "id": "76987c3d9c15",
