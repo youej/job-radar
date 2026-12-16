@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2026-12-16T05:02:04Z",
+"generated_at": "2026-12-16T20:17:00Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,29 +8,29 @@
 },
 "new_days": 3,
 "counts": {
-"total": 244,
-"nyc": 163,
-"bay": 105,
-"remote": 66,
-"new": 23,
-"with_salary": 217
+"total": 247,
+"nyc": 164,
+"bay": 108,
+"remote": 69,
+"new": 27,
+"with_salary": 220
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 736,
+"raw": 738,
 "error": null,
-"secs": 1.5
+"secs": 1.7
 },
 {
 "company": "Airbnb",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 172,
+"raw": 175,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Figma",
@@ -38,21 +38,21 @@
 "status": "ok",
 "raw": 153,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 782,
+"raw": 780,
 "error": null,
-"secs": 2.6
+"secs": 3.3
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 225,
+"raw": 223,
 "error": null,
 "secs": 0.7
 },
@@ -60,9 +60,9 @@
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 186,
+"raw": 192,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Dropbox",
@@ -76,33 +76,33 @@
 "company": "Lyft",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 147,
+"raw": 144,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 138,
+"raw": 135,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 394,
+"raw": 402,
 "error": null,
-"secs": 1.9
+"secs": 2.3
 },
 {
 "company": "Instacart",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 107,
+"raw": 102,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Discord",
@@ -118,7 +118,7 @@
 "status": "ok",
 "raw": 183,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Duolingo",
@@ -132,9 +132,9 @@
 "company": "Brex",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 273,
+"raw": 272,
 "error": null,
-"secs": 0.7
+"secs": 0.9
 },
 {
 "company": "Plaid",
@@ -148,17 +148,17 @@
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 220,
+"raw": 218,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Chime",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 76,
+"raw": 77,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Carta",
@@ -166,7 +166,7 @@
 "status": "ok",
 "raw": 62,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Gusto",
@@ -180,25 +180,25 @@
 "company": "Scale AI",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 165,
+"raw": 164,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 720,
+"raw": 719,
 "error": null,
-"secs": 4.0
+"secs": 4.7
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 902,
+"raw": 905,
 "error": null,
-"secs": 4.4
+"secs": 5.3
 },
 {
 "company": "xAI",
@@ -212,15 +212,15 @@
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 403,
+"raw": 402,
 "error": null,
-"secs": 1.3
+"secs": 1.5
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 452,
+"raw": 449,
 "error": null,
 "secs": 1.6
 },
@@ -228,25 +228,25 @@
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 554,
+"raw": 556,
 "error": null,
-"secs": 3.5
+"secs": 4.3
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 102,
+"raw": 103,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 341,
+"raw": 340,
 "error": null,
-"secs": 2.1
+"secs": 1.7
 },
 {
 "company": "Squarespace",
@@ -254,15 +254,15 @@
 "status": "ok",
 "raw": 24,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 50,
+"raw": 46,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Oscar Health",
@@ -270,13 +270,13 @@
 "status": "ok",
 "raw": 165,
 "error": null,
-"secs": 0.5
+"secs": 0.7
 },
 {
 "company": "Flatiron Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 14,
+"raw": 21,
 "error": null,
 "secs": 0.2
 },
@@ -286,7 +286,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Zocdoc",
@@ -294,13 +294,13 @@
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 92,
+"raw": 91,
 "error": null,
 "secs": 0.9
 },
@@ -310,15 +310,15 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.3
+"secs": 2.1
 },
 {
 "company": "NerdWallet",
 "ats": "ashby",
 "status": "ok",
-"raw": 21,
+"raw": 22,
 "error": null,
-"secs": 0.0
+"secs": 0.3
 },
 {
 "company": "Gemini",
@@ -332,33 +332,33 @@
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 128,
+"raw": 132,
 "error": null,
-"secs": 1.4
+"secs": 1.6
 },
 {
 "company": "HubSpot",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 36,
+"raw": 34,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 305,
+"raw": 310,
 "error": null,
-"secs": 1.6
+"secs": 1.9
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 304,
+"raw": 303,
 "error": null,
-"secs": 2.2
+"secs": 3.3
 },
 {
 "company": "Nextdoor",
@@ -366,7 +366,7 @@
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Thumbtack",
@@ -380,9 +380,9 @@
 "company": "Faire",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 70,
+"raw": 71,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Checkr",
@@ -398,7 +398,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Mixpanel",
@@ -406,7 +406,7 @@
 "status": "ok",
 "raw": 38,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Asana",
@@ -414,15 +414,15 @@
 "status": "ok",
 "raw": 120,
 "error": null,
-"secs": 0.4
+"secs": 0.8
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 130,
+"raw": 133,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "Waymo",
@@ -430,7 +430,7 @@
 "status": "ok",
 "raw": 321,
 "error": null,
-"secs": 0.6
+"secs": 1.3
 },
 {
 "company": "Notion",
@@ -438,7 +438,7 @@
 "status": "ok",
 "raw": 169,
 "error": null,
-"secs": 0.4
+"secs": 1.9
 },
 {
 "company": "Airtable",
@@ -446,15 +446,15 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Webflow",
 "ats": "ashby",
 "status": "ok",
-"raw": 21,
+"raw": 20,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Calendly",
@@ -462,31 +462,31 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Mercury",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 63,
+"raw": 64,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 77,
+"raw": 78,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 236,
+"raw": 239,
 "error": null,
-"secs": 2.1
+"secs": 2.5
 },
 {
 "company": "Lattice",
@@ -494,7 +494,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Benchling",
@@ -502,23 +502,23 @@
 "status": "ok",
 "raw": 57,
 "error": null,
-"secs": 0.2
+"secs": 0.8
 },
 {
 "company": "Verkada",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 350,
+"raw": 351,
 "error": null,
-"secs": 2.2
+"secs": 2.7
 },
 {
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 226,
+"raw": 229,
 "error": null,
-"secs": 1.7
+"secs": 2.2
 },
 {
 "company": "Sweetgreen",
@@ -526,21 +526,21 @@
 "status": "ok",
 "raw": 62,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Glossier",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 9,
+"raw": 10,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rent the Runway",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 23,
+"raw": 27,
 "error": null,
 "secs": 0.5
 },
@@ -548,17 +548,17 @@
 "company": "Stitch Fix",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 12,
+"raw": 10,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "StockX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 17,
+"raw": 18,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Cockroach Labs",
@@ -572,9 +572,9 @@
 "company": "Fivetran",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 168,
+"raw": 169,
 "error": null,
-"secs": 1.5
+"secs": 1.7
 },
 {
 "company": "Forter",
@@ -582,37 +582,37 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Clear Street",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 30,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Hudson River Trading",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 83,
+"raw": 81,
 "error": null,
-"secs": 0.5
+"secs": 0.7
 },
 {
 "company": "Jane Street",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 218,
+"raw": 215,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Point72",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 197,
+"raw": 194,
 "error": null,
 "secs": 0.5
 },
@@ -620,49 +620,49 @@
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3527,
+"raw": 3457,
 "error": null,
-"secs": 4.5
+"secs": 5.7
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2613,
+"raw": 2614,
 "error": null,
-"secs": 6.4
+"secs": 7.6
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 123,
+"raw": 121,
 "error": null,
-"secs": 0.7
+"secs": 0.4
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 260,
+"raw": 255,
 "error": null,
-"secs": 1.1
+"secs": 0.7
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 302,
+"raw": 312,
 "error": null,
-"secs": 1.6
+"secs": 1.7
 },
 {
 "company": "Snyk",
 "ats": "ashby",
 "status": "ok",
-"raw": 34,
+"raw": 36,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "1Password",
@@ -670,7 +670,7 @@
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Doximity",
@@ -684,15 +684,15 @@
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 99,
+"raw": 98,
 "error": null,
-"secs": 0.4
+"secs": 0.7
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 101,
+"raw": 99,
 "error": null,
 "secs": 0.6
 },
@@ -702,7 +702,7 @@
 "status": "ok",
 "raw": 130,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "BetterUp",
@@ -726,7 +726,7 @@
 "status": "ok",
 "raw": 3,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Intercom",
@@ -742,31 +742,31 @@
 "status": "ok",
 "raw": 38,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "PagerDuty",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 52,
+"raw": 54,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 405,
+"raw": 406,
 "error": null,
-"secs": 0.9
+"secs": 0.7
 },
 {
 "company": "Palantir",
 "ats": "lever",
 "status": "ok",
-"raw": 311,
+"raw": 309,
 "error": null,
-"secs": 0.8
+"secs": 1.2
 },
 {
 "company": "Flock Safety",
@@ -774,15 +774,15 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.2
+"secs": 0.0
 },
 {
 "company": "Ramp",
 "ats": "ashby",
 "status": "ok",
-"raw": 185,
+"raw": 184,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Linear",
@@ -796,7 +796,7 @@
 "company": "Vanta",
 "ats": "ashby",
 "status": "ok",
-"raw": 46,
+"raw": 41,
 "error": null,
 "secs": 0.2
 },
@@ -806,39 +806,39 @@
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.1
+"secs": 9.3
 },
 {
 "company": "Perplexity",
 "ats": "ashby",
 "status": "ok",
-"raw": 146,
+"raw": 145,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "ElevenLabs",
 "ats": "ashby",
 "status": "ok",
-"raw": 92,
+"raw": 91,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Replit",
 "ats": "ashby",
 "status": "ok",
-"raw": 33,
+"raw": 34,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Supabase",
 "ats": "ashby",
 "status": "ok",
-"raw": 82,
+"raw": 81,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "PostHog",
@@ -852,9 +852,9 @@
 "company": "Modal",
 "ats": "ashby",
 "status": "ok",
-"raw": 64,
+"raw": 65,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Hex",
@@ -862,7 +862,7 @@
 "status": "ok",
 "raw": 41,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Sierra",
@@ -876,17 +876,17 @@
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 341,
+"raw": 338,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Cohere",
 "ats": "ashby",
 "status": "ok",
-"raw": 125,
+"raw": 127,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Writer",
@@ -894,15 +894,15 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Hebbia",
 "ats": "ashby",
 "status": "ok",
-"raw": 24,
+"raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Runway",
@@ -916,9 +916,9 @@
 "company": "Glean",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 108,
+"raw": 109,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Quora",
@@ -932,17 +932,17 @@
 "company": "Attentive",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 34,
+"raw": 35,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Zoox",
 "ats": "lever",
 "status": "ok",
-"raw": 266,
+"raw": 264,
 "error": null,
-"secs": 16.1
+"secs": 1.0
 },
 {
 "company": "Nuro",
@@ -950,7 +950,7 @@
 "status": "ok",
 "raw": 91,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Wealthfront",
@@ -958,15 +958,15 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "Gong",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 67,
+"raw": 66,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Strava",
@@ -982,7 +982,7 @@
 "status": "ok",
 "raw": 174,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Spotify",
@@ -1004,9 +1004,9 @@
 "company": "Via",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 180,
+"raw": 184,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Angi",
@@ -1014,23 +1014,23 @@
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 230,
+"raw": 235,
 "error": null,
-"secs": 0.5
+"secs": 0.7
 },
 {
 "company": "Wiz",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 81,
+"raw": 84,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Alloy",
@@ -1052,7 +1052,7 @@
 "company": "Yext",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 33,
+"raw": 34,
 "error": null,
 "secs": 0.1
 },
@@ -1060,23 +1060,23 @@
 "company": "Taboola",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 24,
+"raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Maven Clinic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 32,
+"raw": 31,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Headway",
 "ats": "ashby",
 "status": "ok",
-"raw": 71,
+"raw": 70,
 "error": null,
 "secs": 0.2
 },
@@ -1102,7 +1102,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Current",
@@ -1124,9 +1124,9 @@
 "company": "Kalshi",
 "ats": "ashby",
 "status": "ok",
-"raw": 44,
+"raw": 43,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Polymarket",
@@ -1142,15 +1142,15 @@
 "status": "ok",
 "raw": 110,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 220,
+"raw": 224,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Komodo Health",
@@ -1158,13 +1158,13 @@
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.2
+"secs": 0.0
 },
 {
 "company": "Rho",
 "ats": "ashby",
 "status": "ok",
-"raw": 49,
+"raw": 50,
 "error": null,
 "secs": 0.2
 },
@@ -1172,25 +1172,25 @@
 "company": "Payoneer",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 95,
+"raw": 94,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Ridgeline",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 23,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 29,
+"raw": 28,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Public",
@@ -1204,25 +1204,25 @@
 "company": "Salesforce",
 "ats": "workday",
 "status": "ok",
-"raw": 5,
+"raw": 3,
 "error": null,
-"secs": 8.9
+"secs": 64.5
 },
 {
 "company": "Adobe",
 "ats": "workday",
 "status": "ok",
-"raw": 23,
+"raw": 22,
 "error": null,
-"secs": 25.4
+"secs": 27.9
 },
 {
 "company": "NVIDIA",
 "ats": "workday",
 "status": "ok",
-"raw": 57,
+"raw": 58,
 "error": null,
-"secs": 51.4
+"secs": 62.1
 },
 {
 "company": "PayPal",
@@ -1230,23 +1230,23 @@
 "status": "ok",
 "raw": 49,
 "error": null,
-"secs": 108.1
+"secs": 44.6
 },
 {
 "company": "Capital One",
 "ats": "workday",
 "status": "ok",
-"raw": 191,
+"raw": 194,
 "error": null,
-"secs": 219.9
+"secs": 278.3
 },
 {
 "company": "Mastercard",
 "ats": "workday",
 "status": "ok",
-"raw": 5,
+"raw": 3,
 "error": null,
-"secs": 21.7
+"secs": 87.4
 },
 {
 "company": "Disney",
@@ -1254,7 +1254,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 110.2
+"secs": 67.0
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1262,7 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 79.1
+"secs": 76.5
 },
 {
 "company": "Autodesk",
@@ -1270,23 +1270,23 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 26.0
+"secs": 89.4
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 21,
+"raw": 20,
 "error": null,
-"secs": 49.6
+"secs": 76.9
 },
 {
 "company": "Zillow",
 "ats": "workday",
 "status": "ok",
-"raw": 23,
+"raw": 22,
 "error": null,
-"secs": 107.8
+"secs": 51.5
 },
 {
 "company": "BlackRock",
@@ -1294,7 +1294,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 63.2
+"secs": 92.7
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 2.5
+"secs": 3.5
 },
 {
 "company": "Amazon",
@@ -1310,15 +1310,15 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 23.3
+"secs": 19.9
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 142,
+"raw": 146,
 "error": null,
-"secs": 116.5
+"secs": 118.5
 }
 ],
 "companies_tracked": 163
@@ -3130,6 +3130,47 @@
 "is_new": true
 },
 {
+"id": "7cbd55b87c8c",
+"title": "Senior Associate, Sales Strategy & Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494",
+"source": "greenhouse",
+"locations": [
+"San Francisco, CA",
+"San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA - Remote"
+],
+"primary_location": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA - Remote",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 88400,
+"max": 130000,
+"source": "parsed",
+"all": [
+[
+88400,
+130000
+]
+]
+},
+"years_min": 2,
+"posted": "2026-12-16",
+"snippet": "About the Team Our sales and partner management teams are the heart and soul of DoorDash, helping us partner with top merchants (think restaurants, grocers, convenience stores, retailers) across the country to grow their revenue and help them operate even better. As DoorDash grows both in scale and scope of offering, the strength of our sales engine and organizational structure must grow with it. About the role We’re",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 78,
+"first_seen": "2026-12-16",
+"is_new": true
+},
+{
 "id": "e983babd18a5",
 "title": "Product Manager I, YouTube Premium Member Experience",
 "company": "YouTube",
@@ -3345,13 +3386,12 @@
 "is_new": false
 },
 {
-"id": "a03a9ca22357",
-"title": "Senior Associate, Product Manager - Upmarket Aquisitions",
+"id": "3a314f3b8cc9",
+"title": "Manager, Business Analyst – Capital One Travel",
 "company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Product-Management---Upmarket-Aquisitions_R1003935-1",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Business-Analyst---Capital-One-Travel_R1006960-1",
 "source": "workday",
 "locations": [
-"Chicago, IL",
 "McLean, VA",
 "New York, NY"
 ],
@@ -3359,88 +3399,32 @@
 "buckets": [
 "nyc"
 ],
-"role": "pm",
+"role": "strategy",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 121300,
-"max": 138400,
+"min": 179700,
+"max": 205100,
 "source": "parsed",
 "all": [
 [
-101100,
-115400
+164800,
+188100
 ],
 [
-111200,
-126900
-],
-[
-121300,
-138400
+179700,
+205100
 ]
 ]
 },
-"years_min": 1,
-"posted": "2026-11-30",
-"snippet": "Senior Associate, Product Manager - Upmarket Aquisitions Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scal",
+"years_min": 3,
+"posted": "2026-12-16",
+"snippet": "Manager, Business Analyst – Capital One Travel In this high-impact role, you will be uniquely positioned to deliver the data and insights necessary to propel the Capital One Travel business forward. Your core mission involves standing up and maintaining ongoing monitoring of critical business performance metrics, deep-diving into key drivers of travel supplier performance to unlock growth opportunities, developing da",
 "tags": [
 "fintech"
 ],
-"score": 75,
-"first_seen": "2026-11-30",
-"is_new": false
-},
-{
-"id": "06b0f5989308",
-"title": "Senior Associate, Product Manager - Upmarket Referrals",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Senior-Associate--Product-Management---Upmarket-Referrals_R1003713-1",
-"source": "workday",
-"locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 121300,
-"max": 138400,
-"source": "parsed",
-"all": [
-[
-101100,
-115400
-],
-[
-111200,
-126900
-],
-[
-121300,
-138400
-],
-[
-101100,
-115400
-]
-]
-},
-"years_min": 1,
-"posted": "2026-11-30",
-"snippet": "Senior Associate, Product Manager - Upmarket Referrals Product Management Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale,",
-"tags": [
-"fintech"
-],
-"score": 75,
-"first_seen": "2026-11-30",
+"score": 76,
+"first_seen": "2026-12-10",
 "is_new": false
 },
 {
@@ -3765,6 +3749,44 @@
 ],
 "score": 75,
 "first_seen": "2026-12-12",
+"is_new": false
+},
+{
+"id": "58d5ba7f2923",
+"title": "Associate, Business Operations and Strategy",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/129921006532731590-associate-business-operations-and-strategy",
+"source": "google",
+"locations": [
+"San Francisco, CA, USA",
+"San Jose, CA, USA"
+],
+"primary_location": "San Jose, CA, USA",
+"buckets": [
+"bay"
+],
+"role": "strategy",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 126000,
+"max": 180000,
+"source": "parsed",
+"all": [
+[
+126000,
+180000
+]
+]
+},
+"years_min": 3,
+"posted": null,
+"snippet": "g: San Jose, CA, USA; San Francisco, CA, USA; New York, NY, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 3 years of experience in management consulting or other equivalent business strategy experience. Preferred qualifications: 3 years of experience at a management consulting firm. Experience in strategy or in a business operations environment. Experience working on complex oper",
+"tags": [
+"bigtech"
+],
+"score": 74,
+"first_seen": "2026-11-26",
 "is_new": false
 },
 {
@@ -4872,8 +4894,8 @@
 "is_new": false
 },
 {
-"id": "334454c53459",
-"title": "Product Manager II, Open Telemetry",
+"id": "23f824c36286",
+"title": "Product Manager II, OpenTelemetry",
 "company": "Datadog",
 "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
 "source": "greenhouse",
@@ -4906,8 +4928,8 @@
 "saas"
 ],
 "score": 73,
-"first_seen": "2026-12-03",
-"is_new": false
+"first_seen": "2026-12-16",
+"is_new": true
 },
 {
 "id": "50661865a848",
@@ -6120,10 +6142,11 @@
 "id": "1c25c03445bc",
 "title": "Pricing & Monetization Associate",
 "company": "MongoDB",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8372135",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8372137",
 "source": "greenhouse",
 "locations": [
-"New York City"
+"New York City",
+"Toronto"
 ],
 "primary_location": "New York City",
 "buckets": [
@@ -6133,13 +6156,13 @@
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 84000,
-"max": 165000,
+"min": 101000,
+"max": 140000,
 "source": "parsed",
 "all": [
 [
-84000,
-165000
+101000,
+140000
 ]
 ]
 },
@@ -7024,7 +7047,7 @@
 },
 "years_min": null,
 "posted": "2026-12-14",
-"snippet": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses. DoorDash Labs is where we build the next generation of delivery, including autonomous delivery by drone and robot. To further thi",
+"snippet": "About the Team DoorDash’s mission is to grow and empower local economies. By building intelligent, last-mile delivery technology for local cities, DoorDash connects people with the local businesses they care about — helping grow businesses and the communities that support those businesses. To further this mission, we’re looking for a marketer who will sit at the intersection of growth, brand, product, and operations,",
 "tags": [
 "consumer",
 "s&o"
@@ -7225,44 +7248,6 @@
 "is_new": false
 },
 {
-"id": "d9ab39c1e2d3",
-"title": "Manager, Program Accreditation Strategy",
-"company": "Oscar Health",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8415837",
-"source": "greenhouse",
-"locations": [
-"New York, NY",
-"Tempe, Arizona, United States"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 100602,
-"max": 132040,
-"source": "parsed",
-"all": [
-[
-100602,
-132040
-]
-]
-},
-"years_min": 4,
-"posted": "2026-11-24",
-"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
-"tags": [
-"health"
-],
-"score": 65,
-"first_seen": "2026-11-25",
-"is_new": false
-},
-{
 "id": "63d258d8449e",
 "title": "Manager, Program Accreditation Strategy",
 "company": "Oscar Health",
@@ -7287,6 +7272,44 @@
 [
 111780,
 146711
+]
+]
+},
+"years_min": 4,
+"posted": "2026-11-24",
+"snippet": "Hi, we're Oscar. We're hiring a Manager, Program Accreditation Strategy to join our team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Manager, Program Accreditat",
+"tags": [
+"health"
+],
+"score": 65,
+"first_seen": "2026-11-25",
+"is_new": false
+},
+{
+"id": "d9ab39c1e2d3",
+"title": "Manager, Program Accreditation Strategy",
+"company": "Oscar Health",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8415837",
+"source": "greenhouse",
+"locations": [
+"New York, NY",
+"Tempe, Arizona, United States"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 100602,
+"max": 132040,
+"source": "parsed",
+"all": [
+[
+100602,
+132040
 ]
 ]
 },
@@ -7504,6 +7527,45 @@
 "is_new": false
 },
 {
+"id": "b59cbcd796fd",
+"title": "Strategic Finance, GTM & Revenue",
+"company": "Plaid",
+"url": "https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33",
+"source": "ashby",
+"locations": [
+"New York City Office",
+"New York, New York"
+],
+"primary_location": "New York City Office",
+"buckets": [
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 130000,
+"max": 145000,
+"source": "structured",
+"all": [
+[
+130000,
+145000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-16",
+"snippet": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortun",
+"tags": [
+"fintech"
+],
+"score": 64,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
 "id": "dddcf1fcafaf",
 "title": "Sr Associate, Corporate Strategy",
 "company": "Adobe",
@@ -7546,6 +7608,45 @@
 "is_new": false
 },
 {
+"id": "ecae9897806e",
+"title": "Product Marketing Manager, Tigris Agent Cloud",
+"company": "Dropbox",
+"url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"Remote - Canada: Select locations",
+"US"
+],
+"primary_location": "US",
+"buckets": [
+"remote"
+],
+"role": "pmm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 173400,
+"max": 234600,
+"source": "parsed",
+"all": [
+[
+173400,
+234600
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As Product Marketing Manager, DBX Platforms, you will help define our p",
+"tags": [
+"saas"
+],
+"score": 63,
+"first_seen": "2026-12-15",
+"is_new": true
+},
+{
 "id": "8450afa16003",
 "title": "Product Marketing Manager, Tigris Agent Cloud",
 "company": "Dropbox",
@@ -7575,45 +7676,6 @@
 [
 164600,
 222600
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-01",
-"snippet": "Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As Product Marketing Manager, DBX Platforms, you will help define our p",
-"tags": [
-"saas"
-],
-"score": 63,
-"first_seen": "2026-12-15",
-"is_new": true
-},
-{
-"id": "ecae9897806e",
-"title": "Product Marketing Manager, Tigris Agent Cloud",
-"company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493",
-"source": "greenhouse",
-"locations": [
-"Canada",
-"Remote - Canada: Select locations",
-"US"
-],
-"primary_location": "US",
-"buckets": [
-"remote"
-],
-"role": "pmm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 173400,
-"max": 234600,
-"source": "parsed",
-"all": [
-[
-173400,
-234600
 ]
 ]
 },
@@ -8510,6 +8572,45 @@
 "is_new": false
 },
 {
+"id": "fb3da5da9f70",
+"title": "Marketing Manager, Energy and Infrastructure",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/82373355260256966-marketing-manager-energy-and-infrastructure",
+"source": "google",
+"locations": [
+"New York, NY, USA",
+"San Francisco, CA, USA"
+],
+"primary_location": "New York, NY, USA",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 116000,
+"max": 166000,
+"source": "parsed",
+"all": [
+[
+116000,
+166000
+]
+]
+},
+"years_min": 4,
+"posted": null,
+"snippet": "an Francisco, CA, USA; New York, NY, USA; Washington D.C., DC, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in marketing working across one or more marketing fields (e.g., growth, product marketing, brand marketing, social). Experience managing cross-functional or cross-team projects. Experience developing marketing plans for audiences. Preferred qualificat",
+"tags": [
+"bigtech"
+],
+"score": 59,
+"first_seen": "2026-12-16",
+"is_new": true
+},
+{
 "id": "e6e72daa7d89",
 "title": "Strategic Partner Development Senior Associate, Performance Ads Measurement",
 "company": "Google",
@@ -9352,7 +9453,7 @@
 "id": "9ad753d617b2",
 "title": "Program Manager, Prohibited & Regulated Content",
 "company": "SpaceX",
-"url": "https://boards.greenhouse.io/spacex/jobs/8946377002?gh_jid=8946377002",
+"url": "https://boards.greenhouse.io/spacex/jobs/8955967002?gh_jid=8955967002",
 "source": "greenhouse",
 "locations": [
 "Austin, TX",
@@ -9851,10 +9952,10 @@
 "is_new": false
 },
 {
-"id": "f2aa014270a1",
+"id": "89677b56784c",
 "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
 "company": "Brex",
-"url": "https://www.brex.com/careers/8965545002?gh_jid=8965545002",
+"url": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
 "source": "greenhouse",
 "locations": [
 "New York, NY",
@@ -9864,7 +9965,7 @@
 "Seattle, WA",
 "Seattle, Washington, United States"
 ],
-"primary_location": "New York, New York, United States",
+"primary_location": "New York, NY",
 "buckets": [
 "bay",
 "nyc"
@@ -9890,8 +9991,54 @@
 "fintech"
 ],
 "score": 53,
-"first_seen": "2026-11-30",
+"first_seen": "2026-12-02",
 "is_new": false
+},
+{
+"id": "f0c553c72bd7",
+"title": "Business Manager, Product Pricing & Forecasting",
+"company": "Oura",
+"url": "https://job-boards.greenhouse.io/oura/jobs/4533384009",
+"source": "greenhouse",
+"locations": [
+"North America ",
+"Remote - United States"
+],
+"primary_location": "Remote - United States",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 151000,
+"max": 178000,
+"source": "parsed",
+"all": [
+[
+151000,
+178000
+],
+[
+139000,
+163000
+],
+[
+128000,
+150000
+]
+]
+},
+"years_min": 4,
+"posted": "2026-12-16",
+"snippet": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world st",
+"tags": [
+"consumer"
+],
+"score": 53,
+"first_seen": "2026-12-16",
+"is_new": true
 },
 {
 "id": "b70bdaba94fa",
@@ -9933,6 +10080,45 @@
 "is_new": false
 },
 {
+"id": "fc493048357d",
+"title": "Marketing Analytics Manager, Revenue Operations",
+"company": "Dropbox",
+"url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"Remote - Canada: Select locations",
+"US"
+],
+"primary_location": "US",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 130900,
+"max": 177100,
+"source": "parsed",
+"all": [
+[
+130900,
+177100
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-25",
+"snippet": "Role Description As the Marketing Operations Manager , you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff is",
+"tags": [
+"saas"
+],
+"score": 51,
+"first_seen": "2026-12-08",
+"is_new": false
+},
+{
 "id": "c2a6adb489c0",
 "title": "Marketing Analytics Manager, Revenue Operations",
 "company": "Dropbox",
@@ -9968,45 +10154,6 @@
 "years_min": null,
 "posted": "2026-11-25",
 "snippet": "Role Description As the Marketing Operations Manager, you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff iss",
-"tags": [
-"saas"
-],
-"score": 51,
-"first_seen": "2026-12-08",
-"is_new": false
-},
-{
-"id": "fc493048357d",
-"title": "Marketing Analytics Manager, Revenue Operations",
-"company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
-"source": "greenhouse",
-"locations": [
-"Canada",
-"Remote - Canada: Select locations",
-"US"
-],
-"primary_location": "US",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 130900,
-"max": 177100,
-"source": "parsed",
-"all": [
-[
-130900,
-177100
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-25",
-"snippet": "Role Description As the Marketing Operations Manager , you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff is",
 "tags": [
 "saas"
 ],
@@ -10348,7 +10495,7 @@
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8397251",
 "source": "greenhouse",
 "locations": [
-"Tysons",
+"Remote Florida",
 "United States"
 ],
 "primary_location": "United States",
@@ -10359,13 +10506,13 @@
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 94000,
-"max": 135000,
+"min": 84000,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-94000,
-135000
+84000,
+165000
 ]
 ]
 },
@@ -10965,43 +11112,6 @@
 "score": 37,
 "first_seen": "2026-12-15",
 "is_new": true
-},
-{
-"id": "089734fda7e8",
-"title": "Financial Analyst, P&T",
-"company": "MongoDB",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8462952",
-"source": "greenhouse",
-"locations": [
-"New York City"
-],
-"primary_location": "New York City",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 64000,
-"max": 127000,
-"source": "parsed",
-"all": [
-[
-64000,
-127000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-12-08",
-"snippet": "The worldwide data management software market is massive (According to IDC, the data management software market is forecast to be $94 billion in 2023 growing to approximately $153 billion in 2027, representing a 13% compound annual growth rate). At MongoDB, we are transforming industries and empowering developers to build amazing apps that people use every day. We are the leading developer data platform and the first",
-"tags": [
-"saas"
-],
-"score": 35,
-"first_seen": "2026-11-14",
-"is_new": false
 },
 {
 "id": "8e516740f508",
