@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2026-12-22T17:57:21Z",
+"generated_at": "2026-12-23T17:50:58Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,11 +8,11 @@
 },
 "new_days": 3,
 "counts": {
-"total": 260,
-"nyc": 177,
-"bay": 124,
-"remote": 60,
-"new": 13,
+"total": 258,
+"nyc": 176,
+"bay": 123,
+"remote": 58,
+"new": 17,
 "with_salary": 227
 },
 "sources": [
@@ -20,17 +20,17 @@
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 731,
+"raw": 725,
 "error": null,
-"secs": 2.4
+"secs": 1.8
 },
 {
 "company": "Airbnb",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 193,
+"raw": 198,
 "error": null,
-"secs": 1.2
+"secs": 1.0
 },
 {
 "company": "Figma",
@@ -44,17 +44,17 @@
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 730,
+"raw": 726,
 "error": null,
-"secs": 3.6
+"secs": 3.4
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 220,
+"raw": 218,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Robinhood",
@@ -62,13 +62,13 @@
 "status": "ok",
 "raw": 217,
 "error": null,
-"secs": 1.0
+"secs": 0.9
 },
 {
 "company": "Dropbox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 80,
+"raw": 82,
 "error": null,
 "secs": 0.6
 },
@@ -76,7 +76,7 @@
 "company": "Lyft",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 159,
+"raw": 155,
 "error": null,
 "secs": 0.4
 },
@@ -84,7 +84,7 @@
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 125,
+"raw": 130,
 "error": null,
 "secs": 0.4
 },
@@ -94,13 +94,13 @@
 "status": "ok",
 "raw": 392,
 "error": null,
-"secs": 2.5
+"secs": 2.6
 },
 {
 "company": "Instacart",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 70,
+"raw": 64,
 "error": null,
 "secs": 0.3
 },
@@ -108,17 +108,17 @@
 "company": "Discord",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 24,
+"raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Reddit",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 172,
+"raw": 170,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Duolingo",
@@ -126,15 +126,15 @@
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Brex",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 283,
+"raw": 279,
 "error": null,
-"secs": 1.3
+"secs": 0.9
 },
 {
 "company": "Plaid",
@@ -142,21 +142,21 @@
 "status": "ok",
 "raw": 127,
 "error": null,
-"secs": 0.9
+"secs": 0.6
 },
 {
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 211,
+"raw": 203,
 "error": null,
-"secs": 1.1
+"secs": 0.8
 },
 {
 "company": "Chime",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 78,
+"raw": 74,
 "error": null,
 "secs": 0.7
 },
@@ -164,41 +164,41 @@
 "company": "Carta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 63,
+"raw": 62,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Gusto",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 82,
+"raw": 83,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Scale AI",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 150,
+"raw": 151,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 729,
+"raw": 737,
 "error": null,
-"secs": 6.2
+"secs": 4.9
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 893,
+"raw": 888,
 "error": null,
-"secs": 6.5
+"secs": 5.6
 },
 {
 "company": "xAI",
@@ -206,63 +206,63 @@
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true after retries: https://boar",
-"secs": 9.3
+"secs": 9.4
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 393,
+"raw": 380,
 "error": null,
-"secs": 2.1
+"secs": 1.5
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 445,
+"raw": 448,
 "error": null,
-"secs": 3.0
+"secs": 1.7
 },
 {
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 558,
+"raw": 546,
 "error": null,
-"secs": 5.0
+"secs": 4.4
 },
 {
 "company": "Twilio",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 108,
+"raw": 110,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 332,
+"raw": 327,
 "error": null,
-"secs": 2.5
+"secs": 1.6
 },
 {
 "company": "Squarespace",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 27,
+"raw": 28,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 53,
+"raw": 55,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Oscar Health",
@@ -270,7 +270,7 @@
 "status": "ok",
 "raw": 161,
 "error": null,
-"secs": 1.4
+"secs": 0.5
 },
 {
 "company": "Flatiron Health",
@@ -278,31 +278,31 @@
 "status": "ok",
 "raw": 38,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Betterment",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 16,
+"raw": 15,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Zocdoc",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 61,
+"raw": 62,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 91,
+"raw": 92,
 "error": null,
-"secs": 1.4
+"secs": 1.3
 },
 {
 "company": "Ro",
@@ -310,13 +310,13 @@
 "status": "ok",
 "raw": 52,
 "error": null,
-"secs": 13.1
+"secs": 0.6
 },
 {
 "company": "NerdWallet",
 "ats": "ashby",
 "status": "ok",
-"raw": 18,
+"raw": 16,
 "error": null,
 "secs": 0.4
 },
@@ -332,9 +332,9 @@
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 110,
+"raw": 114,
 "error": null,
-"secs": 1.6
+"secs": 1.5
 },
 {
 "company": "HubSpot",
@@ -342,31 +342,31 @@
 "status": "ok",
 "raw": 33,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 318,
+"raw": 312,
 "error": null,
-"secs": 2.3
+"secs": 1.9
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 318,
+"raw": 308,
 "error": null,
-"secs": 2.8
+"secs": 2.2
 },
 {
 "company": "Nextdoor",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 29,
+"raw": 34,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Thumbtack",
@@ -380,7 +380,7 @@
 "company": "Faire",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 68,
+"raw": 67,
 "error": null,
 "secs": 0.6
 },
@@ -388,7 +388,7 @@
 "company": "Checkr",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 32,
+"raw": 33,
 "error": null,
 "secs": 0.4
 },
@@ -396,49 +396,49 @@
 "company": "Amplitude",
 "ats": "ashby",
 "status": "ok",
-"raw": 47,
+"raw": 50,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Mixpanel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 37,
+"raw": 43,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Asana",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 114,
+"raw": 113,
 "error": null,
-"secs": 0.4
+"secs": 0.8
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 132,
+"raw": 130,
 "error": null,
-"secs": 0.4
+"secs": 0.9
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 311,
+"raw": 310,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Notion",
 "ats": "ashby",
 "status": "ok",
-"raw": 176,
+"raw": 174,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Airtable",
@@ -452,7 +452,7 @@
 "company": "Webflow",
 "ats": "ashby",
 "status": "ok",
-"raw": 18,
+"raw": 16,
 "error": null,
 "secs": 0.1
 },
@@ -462,15 +462,15 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Mercury",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 58,
+"raw": 55,
 "error": null,
-"secs": 0.6
+"secs": 0.2
 },
 {
 "company": "Vercel",
@@ -478,23 +478,23 @@
 "status": "ok",
 "raw": 81,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 230,
+"raw": 235,
 "error": null,
-"secs": 3.0
+"secs": 2.2
 },
 {
 "company": "Lattice",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 10,
+"raw": 11,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Benchling",
@@ -502,21 +502,21 @@
 "status": "ok",
 "raw": 56,
 "error": null,
-"secs": 0.8
+"secs": 0.3
 },
 {
 "company": "Verkada",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 361,
+"raw": 364,
 "error": null,
-"secs": 3.1
+"secs": 2.9
 },
 {
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 227,
+"raw": 229,
 "error": null,
 "secs": 2.3
 },
@@ -524,9 +524,9 @@
 "company": "Sweetgreen",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 59,
+"raw": 61,
 "error": null,
-"secs": 0.7
+"secs": 0.3
 },
 {
 "company": "Glossier",
@@ -534,31 +534,31 @@
 "status": "ok",
 "raw": 9,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rent the Runway",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 25,
+"raw": 27,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Stitch Fix",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 11,
+"raw": 9,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "StockX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 13,
+"raw": 15,
 "error": null,
-"secs": 0.1
+"secs": 0.4
 },
 {
 "company": "Cockroach Labs",
@@ -566,23 +566,23 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Fivetran",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 168,
+"raw": 174,
 "error": null,
-"secs": 2.0
+"secs": 2.3
 },
 {
 "company": "Forter",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Clear Street",
@@ -590,7 +590,7 @@
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Hudson River Trading",
@@ -604,65 +604,65 @@
 "company": "Jane Street",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 214,
+"raw": 213,
 "error": null,
-"secs": 1.2
+"secs": 0.9
 },
 {
 "company": "Point72",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 197,
+"raw": 195,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3603,
+"raw": 3627,
 "error": null,
-"secs": 10.1
+"secs": 8.4
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2645,
+"raw": 2649,
 "error": null,
-"secs": 7.1
+"secs": 6.5
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 122,
+"raw": 120,
 "error": null,
-"secs": 0.8
+"secs": 1.0
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 257,
+"raw": 256,
 "error": null,
-"secs": 1.3
+"secs": 1.4
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 318,
+"raw": 317,
 "error": null,
-"secs": 2.2
+"secs": 1.9
 },
 {
 "company": "Snyk",
 "ats": "ashby",
 "status": "ok",
-"raw": 37,
+"raw": 38,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "1Password",
@@ -670,7 +670,7 @@
 "status": "ok",
 "raw": 60,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Doximity",
@@ -684,25 +684,25 @@
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 73,
+"raw": 72,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 99,
+"raw": 97,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Compass",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 61,
+"raw": 56,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "BetterUp",
@@ -726,21 +726,21 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Intercom",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 159,
+"raw": 164,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Sentry",
 "ats": "ashby",
 "status": "ok",
-"raw": 36,
+"raw": 32,
 "error": null,
 "secs": 0.2
 },
@@ -748,17 +748,17 @@
 "company": "PagerDuty",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 44,
+"raw": 46,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 400,
+"raw": 399,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Palantir",
@@ -766,7 +766,7 @@
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 1.9
+"secs": 1.0
 },
 {
 "company": "Flock Safety",
@@ -788,17 +788,17 @@
 "company": "Linear",
 "ats": "ashby",
 "status": "ok",
-"raw": 33,
+"raw": 32,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Vanta",
 "ats": "ashby",
 "status": "ok",
-"raw": 38,
+"raw": 39,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Cursor (Anysphere)",
@@ -806,7 +806,7 @@
 "status": "fail",
 "raw": 0,
 "error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.2
+"secs": 9.3
 },
 {
 "company": "Perplexity",
@@ -820,7 +820,7 @@
 "company": "ElevenLabs",
 "ats": "ashby",
 "status": "ok",
-"raw": 79,
+"raw": 74,
 "error": null,
 "secs": 0.2
 },
@@ -828,17 +828,17 @@
 "company": "Replit",
 "ats": "ashby",
 "status": "ok",
-"raw": 33,
+"raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Supabase",
 "ats": "ashby",
 "status": "ok",
-"raw": 84,
+"raw": 78,
 "error": null,
-"secs": 0.1
+"secs": 0.5
 },
 {
 "company": "PostHog",
@@ -852,17 +852,17 @@
 "company": "Modal",
 "ats": "ashby",
 "status": "ok",
-"raw": 71,
+"raw": 72,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Hex",
 "ats": "ashby",
 "status": "ok",
-"raw": 42,
+"raw": 40,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Sierra",
@@ -870,15 +870,15 @@
 "status": "ok",
 "raw": 194,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 316,
+"raw": 319,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Cohere",
@@ -886,15 +886,15 @@
 "status": "ok",
 "raw": 140,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Writer",
 "ats": "ashby",
 "status": "ok",
-"raw": 47,
+"raw": 44,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Hebbia",
@@ -902,7 +902,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Runway",
@@ -910,13 +910,13 @@
 "status": "ok",
 "raw": 3,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Glean",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 110,
+"raw": 113,
 "error": null,
 "secs": 0.6
 },
@@ -932,25 +932,25 @@
 "company": "Attentive",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 36,
+"raw": 35,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Zoox",
 "ats": "lever",
 "status": "ok",
-"raw": 281,
+"raw": 282,
 "error": null,
-"secs": 1.4
+"secs": 0.7
 },
 {
 "company": "Nuro",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 95,
+"raw": 99,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Wealthfront",
@@ -958,31 +958,31 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 0.7
+"secs": 0.1
 },
 {
 "company": "Gong",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 63,
+"raw": 65,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Strava",
 "ats": "ashby",
 "status": "ok",
-"raw": 29,
+"raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 172,
+"raw": 177,
 "error": null,
-"secs": 0.9
+"secs": 0.7
 },
 {
 "company": "Spotify",
@@ -990,7 +990,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 17.3
+"secs": 0.0
 },
 {
 "company": "Twitch",
@@ -998,7 +998,7 @@
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Via",
@@ -1006,7 +1006,7 @@
 "status": "ok",
 "raw": 183,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Angi",
@@ -1014,21 +1014,21 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.3
+"secs": 0.0
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 238,
+"raw": 235,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Wiz",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 82,
+"raw": 81,
 "error": null,
 "secs": 0.3
 },
@@ -1036,9 +1036,9 @@
 "company": "Alloy",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 29,
+"raw": 28,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Olo",
@@ -1046,7 +1046,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Yext",
@@ -1060,7 +1060,7 @@
 "company": "Taboola",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 25,
+"raw": 24,
 "error": null,
 "secs": 0.1
 },
@@ -1068,7 +1068,7 @@
 "company": "Maven Clinic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 33,
 "error": null,
 "secs": 0.2
 },
@@ -1078,15 +1078,15 @@
 "status": "ok",
 "raw": 74,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Alma",
 "ats": "ashby",
 "status": "ok",
-"raw": 28,
+"raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Capsule",
@@ -1094,13 +1094,13 @@
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Lemonade",
 "ats": "ashby",
 "status": "ok",
-"raw": 57,
+"raw": 58,
 "error": null,
 "secs": 0.1
 },
@@ -1108,7 +1108,7 @@
 "company": "Current",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3,
+"raw": 5,
 "error": null,
 "secs": 0.1
 },
@@ -1118,15 +1118,15 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Kalshi",
 "ats": "ashby",
 "status": "ok",
-"raw": 43,
+"raw": 41,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Polymarket",
@@ -1148,9 +1148,9 @@
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 230,
+"raw": 233,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Komodo Health",
@@ -1172,7 +1172,7 @@
 "company": "Payoneer",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 101,
+"raw": 100,
 "error": null,
 "secs": 0.4
 },
@@ -1188,7 +1188,7 @@
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 25,
+"raw": 26,
 "error": null,
 "secs": 0.2
 },
@@ -1204,9 +1204,9 @@
 "company": "Salesforce",
 "ats": "workday",
 "status": "ok",
-"raw": 7,
+"raw": 6,
 "error": null,
-"secs": 11.5
+"secs": 10.2
 },
 {
 "company": "Adobe",
@@ -1214,23 +1214,23 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 27.8
+"secs": 22.9
 },
 {
 "company": "NVIDIA",
 "ats": "workday",
 "status": "ok",
-"raw": 59,
+"raw": 60,
 "error": null,
-"secs": 80.1
+"secs": 57.6
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 51,
+"raw": 50,
 "error": null,
-"secs": 97.5
+"secs": 109.1
 },
 {
 "company": "Capital One",
@@ -1238,15 +1238,15 @@
 "status": "ok",
 "raw": 203,
 "error": null,
-"secs": 222.2
+"secs": 241.4
 },
 {
 "company": "Mastercard",
 "ats": "workday",
 "status": "ok",
-"raw": 2,
+"raw": 5,
 "error": null,
-"secs": 126.7
+"secs": 84.3
 },
 {
 "company": "Disney",
@@ -1254,7 +1254,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 26.0
+"secs": 86.4
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1262,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 21.0
+"secs": 68.7
 },
 {
 "company": "Autodesk",
@@ -1270,15 +1270,15 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 45.9
+"secs": 80.8
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 24,
+"raw": 21,
 "error": null,
-"secs": 112.2
+"secs": 38.5
 },
 {
 "company": "Zillow",
@@ -1286,7 +1286,7 @@
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 115.2
+"secs": 42.7
 },
 {
 "company": "BlackRock",
@@ -1294,7 +1294,7 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 35.5
+"secs": 56.1
 },
 {
 "company": "Netflix",
@@ -1302,7 +1302,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 6.1
+"secs": 2.9
 },
 {
 "company": "Amazon",
@@ -1310,15 +1310,15 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 19.9
+"secs": 20.3
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 132,
+"raw": 134,
 "error": null,
-"secs": 107.4
+"secs": 112.1
 }
 ],
 "companies_tracked": 163
@@ -2757,90 +2757,6 @@
 "is_new": false
 },
 {
-"id": "a85eafd426eb",
-"title": "Strategic Operations Analyst",
-"company": "Zoox",
-"url": "https://jobs.lever.co/zoox/8918884d-4ea5-45da-9634-84e57e4fa5b3",
-"source": "lever",
-"locations": [
-"Foster City, CA"
-],
-"primary_location": "Foster City, CA",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 161000,
-"max": 194000,
-"source": "structured",
-"all": [
-[
-161000,
-194000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-12-22",
-"snippet": "The Procurement & Strategic Partnerships (PSP) team at Zoox builds the sourcing, contracting, and supplier relationships that keep our autonomous vehicle mission moving forward. Procurement Operations (ProcOps) improves how PSP buys, with a focus on process, policy, procedures, and tools. This role has two primary responsibilities. The first is reporting and analytics: you will take over an established reporting func",
-"tags": [
-"av"
-],
-"score": 79,
-"first_seen": "2026-12-22",
-"is_new": true
-},
-{
-"id": "63baa0344a6d",
-"title": "Manager, Product Management - FinOps",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---FinOps_R1006907-2",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-12-15",
-"snippet": "Manager, Product Management - FinOps Manager, Product Management - FinOps This role sits at the center of how Capital One Travel turns raw booking activity into a trustworthy financial record. The FinOps team is a new function rebuilding Capital One Travel's transaction ledger from the ground up — moving it off current infrastructure into Capital One’s enterprise stack — while keeping our current systems running with",
-"tags": [
-"fintech"
-],
-"score": 78,
-"first_seen": "2026-12-16",
-"is_new": false
-},
-{
 "id": "39bd72b96eb7",
 "title": "Senior Associate, Sales Strategy & Operations",
 "company": "DoorDash",
@@ -3211,6 +3127,44 @@
 "is_new": true
 },
 {
+"id": "8326af0ff417",
+"title": "Associate, Product Manager II - SMA Solutions",
+"company": "BlackRock",
+"url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Product-Manager-II---SMA-Solutions_R267509",
+"source": "workday",
+"locations": [
+"San Francisco, CA",
+"Sausalito, CA"
+],
+"primary_location": "San Francisco, CA",
+"buckets": [
+"bay"
+],
+"role": "pm",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 132500,
+"max": 162500,
+"source": "parsed",
+"all": [
+[
+132500,
+162500
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-22",
+"snippet": "About this role SMA Product Manager, Associate – SMA Solutions Your Team BlackRock's Separately Managed Account (SMA) Solutions business helps clients customize investment portfolios to meet their unique tax, values-alignment, and investment objectives. Our solutions span direct indexing, fixed income, active equity, and multi-asset strategies, serving wealth advisors, family offices, endowments, and foundations. The",
+"tags": [
+"finance"
+],
+"score": 78,
+"first_seen": "2026-12-23",
+"is_new": true
+},
+{
 "id": "35aeb8075ad2",
 "title": "Product Manager I, Transportation and Logistics, Trip Intelligence",
 "company": "Google",
@@ -3442,63 +3396,6 @@
 "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Everything Claude does runs on compute: every research experiment, ",
 "tags": [
 "ai"
-],
-"score": 76,
-"first_seen": "2026-12-12",
-"is_new": false
-},
-{
-"id": "40f2478950f8",
-"title": "Business Strategy Manager - Network Policy & Rules Advisory",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Strategy-Manager---Network-Policy---Rules-Advisory_R1006730-1",
-"source": "workday",
-"locations": [
-"Chicago, IL",
-"McLean, VA",
-"New York, NY",
-"Richmond, VA",
-"Riverwoods, IL"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 165700,
-"max": 189200,
-"source": "parsed",
-"all": [
-[
-151900,
-173400
-],
-[
-138100,
-157700
-],
-[
-138100,
-157700
-],
-[
-165700,
-189200
-],
-[
-138100,
-157700
-]
-]
-},
-"years_min": 4,
-"posted": "2026-12-15",
-"snippet": "Business Strategy Manager - Network Policy & Rules Advisory The Business Strategy Manager will serve as a subject matter expert leading the architecture and advisory function for Global Payment Network rules, technical specifications, and network policies. In this role, you will provide deep payment network expertise, conduct industry and competitive analysis, and offer effective challenge to ensure network governanc",
-"tags": [
-"fintech"
 ],
 "score": 76,
 "first_seen": "2026-12-12",
@@ -5626,6 +5523,53 @@
 "is_new": false
 },
 {
+"id": "63baa0344a6d",
+"title": "Manager, Product Management - FinOps",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management---FinOps_R1006907-2",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-15",
+"snippet": "Manager, Product Management - FinOps Manager, Product Management - FinOps This role sits at the center of how Capital One Travel turns raw booking activity into a trustworthy financial record. The FinOps team is a new function rebuilding Capital One Travel's transaction ledger from the ground up — moving it off current infrastructure into Capital One’s enterprise stack — while keeping our current systems running with",
+"tags": [
+"fintech"
+],
+"score": 73,
+"first_seen": "2026-12-16",
+"is_new": false
+},
+{
 "id": "ffa4a7a6fe44",
 "title": "Strategy and Operations Senior Associate, gTech Strategy and Operations",
 "company": "Google",
@@ -6099,6 +6043,63 @@
 "is_new": false
 },
 {
+"id": "40f2478950f8",
+"title": "Business Strategy Manager - Network Policy & Rules Advisory",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Strategy-Manager---Network-Policy---Rules-Advisory_R1006730-1",
+"source": "workday",
+"locations": [
+"Chicago, IL",
+"McLean, VA",
+"New York, NY",
+"Richmond, VA",
+"Riverwoods, IL"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 165700,
+"max": 189200,
+"source": "parsed",
+"all": [
+[
+151900,
+173400
+],
+[
+138100,
+157700
+],
+[
+138100,
+157700
+],
+[
+165700,
+189200
+],
+[
+138100,
+157700
+]
+]
+},
+"years_min": 4,
+"posted": "2026-12-15",
+"snippet": "Business Strategy Manager - Network Policy & Rules Advisory The Business Strategy Manager will serve as a subject matter expert leading the architecture and advisory function for Global Payment Network rules, technical specifications, and network policies. In this role, you will provide deep payment network expertise, conduct industry and competitive analysis, and offer effective challenge to ensure network governanc",
+"tags": [
+"fintech"
+],
+"score": 71,
+"first_seen": "2026-12-12",
+"is_new": false
+},
+{
 "id": "8b3fb36c85dc",
 "title": "Product Manager",
 "company": "PayPal",
@@ -6217,55 +6218,6 @@
 "is_new": false
 },
 {
-"id": "4b6357ae9698",
-"title": "Strategy & Operations - Launch",
-"company": "Via",
-"url": "https://job-boards.greenhouse.io/via/jobs/8912266002",
-"source": "greenhouse",
-"locations": [
-"New York City",
-"New York City; San Francisco",
-"San Francisco"
-],
-"primary_location": "New York City; San Francisco",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 120000,
-"max": 165000,
-"source": "parsed",
-"all": [
-[
-65000,
-85000
-],
-[
-95000,
-115000
-],
-[
-120000,
-165000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-23",
-"snippet": "Via is using technology to transform transportation around the world. From changing a single person’s daily commute to reducing humanity’s collective environmental footprint — we’ve got huge goals. As part of Strategy & Operations - Launch , you will sit at the intersection of operational strategy and execution, launching a growing pipeline of new, complex services across markets. For each launch, you will serve as t",
-"tags": [
-"mobility",
-"s&o"
-],
-"score": 69,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "8c8d3d75ee37",
 "title": "Sales Strategy & Operations, Enterprise",
 "company": "Vercel",
@@ -6381,48 +6333,6 @@
 ],
 "score": 69,
 "first_seen": "2026-11-24",
-"is_new": false
-},
-{
-"id": "b927decf1e54",
-"title": "Renewals Strategy and Operations Manager",
-"company": "Okta",
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431566",
-"source": "greenhouse",
-"locations": [
-"Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
-"San Francisco"
-],
-"primary_location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 148000,
-"max": 204000,
-"source": "parsed",
-"all": [
-[
-148000,
-204000
-],
-[
-132000,
-182000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-01",
-"snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
-"tags": [
-"saas"
-],
-"score": 69,
-"first_seen": "2026-12-02",
 "is_new": false
 },
 {
@@ -7362,6 +7272,45 @@
 "is_new": false
 },
 {
+"id": "7eb9bbab54a4",
+"title": "Product Finance and Strategy Analyst",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/119042583442662086-product-finance-and-strategy-analyst",
+"source": "google",
+"locations": [
+"Mountain View, CA, USA",
+"New York, NY, USA"
+],
+"primary_location": "New York, NY, USA",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 116000,
+"max": 166000,
+"source": "parsed",
+"all": [
+[
+116000,
+166000
+]
+]
+},
+"years_min": 4,
+"posted": null,
+"snippet": "n from the following: Mountain View, CA, USA; New York, NY, USA . Minimum qualifications: Bachelor's degree in Business, Finance, Economics, Statistics, or another quantitative field, or equivalent practical experience. 4 years of experience in financial planning and analysis (FP&A), consulting, or a related function. Experience executing full-cycle FP&A functions including budgeting, forecasting, variance analysis, ",
+"tags": [
+"bigtech"
+],
+"score": 67,
+"first_seen": "2026-12-02",
+"is_new": false
+},
+{
 "id": "1c25c03445bc",
 "title": "Pricing & Monetization Associate",
 "company": "MongoDB",
@@ -7591,6 +7540,80 @@
 "is_new": true
 },
 {
+"id": "42c10704257c",
+"title": "Financial Analyst",
+"company": "Zoox",
+"url": "https://jobs.lever.co/zoox/d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
+"source": "lever",
+"locations": [
+"Foster City, CA"
+],
+"primary_location": "Foster City, CA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 133000,
+"max": 183000,
+"source": "structured",
+"all": [
+[
+133000,
+183000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-22",
+"snippet": "Zoox’s Finance team is looking for a dynamic, experienced analyst to join our fast-paced and evolving business. The Finance team is responsible for managing day-to-day operations and stewarding the company transition from R&D and product development to operating and scaling a commercial service. We maintain short and long-term financial models, formulate financial statements and managerial reports, implement tools an",
+"tags": [
+"av"
+],
+"score": 67,
+"first_seen": "2026-12-23",
+"is_new": true
+},
+{
+"id": "f83c47954bd9",
+"title": "Manager, Account Management - Digital Partnerships & Fintech",
+"company": "Mastercard",
+"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476",
+"source": "workday",
+"locations": [
+"Purchase, New York"
+],
+"primary_location": "Purchase, New York",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 145000,
+"max": 232000,
+"source": "parsed",
+"all": [
+[
+145000,
+232000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-23",
+"snippet": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence",
+"tags": [
+"fintech"
+],
+"score": 67,
+"first_seen": "2026-12-23",
+"is_new": true
+},
+{
 "id": "a56b2ca3affa",
 "title": "Strategy Manager",
 "company": "Stitch Fix",
@@ -7743,43 +7766,6 @@
 "is_new": false
 },
 {
-"id": "281e9838567b",
-"title": "Corporate Development",
-"company": "ElevenLabs",
-"url": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1",
-"source": "ashby",
-"locations": [
-"London",
-"New York",
-"San Francisco",
-"United States"
-],
-"primary_location": "New York",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-12-22",
-"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
-"tags": [
-"ai"
-],
-"score": 65,
-"first_seen": "2026-12-22",
-"is_new": true
-},
-{
 "id": "cb5caba9125f",
 "title": "Strategic Finance Analyst II - AI & Data Systems",
 "company": "Snowflake",
@@ -7898,48 +7884,6 @@
 "is_new": false
 },
 {
-"id": "dddcf1fcafaf",
-"title": "Sr Associate, Corporate Strategy",
-"company": "Adobe",
-"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Sr-Associate--Corporate-Strategy_R173025",
-"source": "workday",
-"locations": [
-"San Francisco",
-"San Jose"
-],
-"primary_location": "San Francisco",
-"buckets": [
-"bay"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 87800,
-"max": 167250,
-"source": "parsed",
-"all": [
-[
-87800,
-167250
-],
-[
-115500,
-167250
-]
-]
-},
-"years_min": 2,
-"posted": "2026-10-23",
-"snippet": "The Opportunity The Corporate Strategy team works closely with Adobe’s top executives and our three business units (the Creative Cloud, Document Cloud and Experience Cloud) to ensure that the company stays on its fast growth trajectory. We have played an active role in some of Adobe’s boldest and most strategic decisions, such as its well-publicized transition to cloud, and its expansion into a leadership position in",
-"tags": [
-"saas"
-],
-"score": 63,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "86f8f100e27a",
 "title": "Strategy & Operations Manager, Global Operations & Service",
 "company": "Navan",
@@ -8009,47 +7953,6 @@
 ],
 "score": 62,
 "first_seen": "2026-11-15",
-"is_new": false
-},
-{
-"id": "48a97dabd25d",
-"title": "Product Operations | General Builder (All Levels)",
-"company": "Ramp",
-"url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
-"source": "ashby",
-"locations": [
-"New York City, NY",
-"New York, NY (HQ)",
-"San Francisco, CA"
-],
-"primary_location": "New York, NY (HQ)",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 130000,
-"max": 200000,
-"source": "structured",
-"all": [
-[
-130000,
-200000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-10-23",
-"snippet": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look f",
-"tags": [
-"fintech"
-],
-"score": 62,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -8561,82 +8464,6 @@
 "is_new": false
 },
 {
-"id": "bfc5a0343685",
-"title": "Program Manager, Equity Programs",
-"company": "Anthropic",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509998008",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA",
-"San Francisco, CA; Seattle, WA",
-"Seattle, WA"
-],
-"primary_location": "San Francisco, CA; Seattle, WA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 190000,
-"max": 310000,
-"source": "parsed",
-"all": [
-[
-190000,
-310000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-15",
-"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic is seeking Program Managers to set direction for our most",
-"tags": [
-"ai"
-],
-"score": 62,
-"first_seen": "2026-12-16",
-"is_new": false
-},
-{
-"id": "ae5e0473b312",
-"title": "Scaled Enablement Program Manager",
-"company": "Anthropic",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA"
-],
-"primary_location": "San Francisco, CA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 270000,
-"max": 310000,
-"source": "parsed",
-"all": [
-[
-270000,
-310000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-15",
-"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's partners are often the first place an enterprise hears ",
-"tags": [
-"ai"
-],
-"score": 62,
-"first_seen": "2026-12-16",
-"is_new": false
-},
-{
 "id": "b649e8489c9b",
 "title": "Associate Business Development Manager",
 "company": "Warner Bros. Discovery",
@@ -8834,6 +8661,40 @@
 "score": 60,
 "first_seen": "2026-11-30",
 "is_new": false
+},
+{
+"id": "36249530fe4c",
+"title": "Corporate Development",
+"company": "ElevenLabs",
+"url": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1",
+"source": "ashby",
+"locations": [
+"San Francisco",
+"United States"
+],
+"primary_location": "San Francisco",
+"buckets": [
+"bay",
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": null,
+"posted": "2026-12-22",
+"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
+"tags": [
+"ai"
+],
+"score": 60,
+"first_seen": "2026-12-23",
+"is_new": true
 },
 {
 "id": "fb3da5da9f70",
@@ -9061,43 +8922,6 @@
 "is_new": true
 },
 {
-"id": "00c4febda419",
-"title": "RevOps Deal Desk Analyst",
-"company": "Cohere",
-"url": "https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf",
-"source": "ashby",
-"locations": [
-"Canada",
-"New York",
-"New York, New York",
-"Toronto",
-"United States"
-],
-"primary_location": "New York",
-"buckets": [
-"nyc",
-"remote"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": 3,
-"posted": "2026-12-15",
-"snippet": "CA$125K – CA$155K • Offers Equity • Multiple Ranges Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we a",
-"tags": [
-"ai"
-],
-"score": 58,
-"first_seen": "2026-12-16",
-"is_new": false
-},
-{
 "id": "ca32b4458fc8",
 "title": "Senior Associate, B2B Integrated Marketing, Marketplace",
 "company": "DoorDash",
@@ -9135,44 +8959,6 @@
 ],
 "score": 58,
 "first_seen": "2026-12-17",
-"is_new": false
-},
-{
-"id": "7d425fec880b",
-"title": "Trust and Safety Program Manager",
-"company": "Polymarket",
-"url": "https://jobs.ashbyhq.com/polymarket/218587df-4c7d-437f-bcbc-ab7755629207",
-"source": "ashby",
-"locations": [
-"New York",
-"New York, NY"
-],
-"primary_location": "New York",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 165000,
-"max": 190000,
-"source": "structured",
-"all": [
-[
-165000,
-190000
-]
-]
-},
-"years_min": null,
-"posted": "2026-10-23",
-"snippet": "About Polymarket Polymarket is the world's largest prediction market platform. We enable individuals to express views on real-world events by trading on outcomes across politics, economics, sports, culture, and current affairs. Built as a peer-to-peer marketplace with no centralized “house,” Polymarket aggregates diverse opinions into transparent, market-based probabilities that reflect collective expectations about ",
-"tags": [
-"fintech"
-],
-"score": 57,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -9439,36 +9225,79 @@
 "is_new": false
 },
 {
-"id": "223ca453bc6c",
-"title": "Product Marketing Manager, Data Platform",
-"company": "Workday",
-"url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Product-Marketing-Manager--Data-Platform_JR-0112083",
-"source": "workday",
+"id": "bfc5a0343685",
+"title": "Program Manager, Equity Programs",
+"company": "Anthropic",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509998008",
+"source": "greenhouse",
 "locations": [
-"Flex",
-"USA, CA, Pleasanton"
+"San Francisco, CA",
+"San Francisco, CA; Seattle, WA",
+"Seattle, WA"
 ],
-"primary_location": "USA, CA, Pleasanton",
+"primary_location": "San Francisco, CA; Seattle, WA",
 "buckets": [
 "bay"
 ],
-"role": "pmm",
+"role": "adjacent",
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
+"min": 190000,
+"max": 310000,
+"source": "parsed",
+"all": [
+[
+190000,
+310000
+]
+]
 },
-"years_min": 3,
-"posted": "2026-12-21",
-"snippet": "Your work days are brighter here. We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up",
+"years_min": null,
+"posted": "2026-12-15",
+"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic is seeking Program Managers to set direction for our most",
 "tags": [
-"saas"
+"ai"
 ],
 "score": 57,
-"first_seen": "2026-12-12",
+"first_seen": "2026-12-16",
+"is_new": false
+},
+{
+"id": "ae5e0473b312",
+"title": "Scaled Enablement Program Manager",
+"company": "Anthropic",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
+"source": "greenhouse",
+"locations": [
+"San Francisco, CA"
+],
+"primary_location": "San Francisco, CA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 270000,
+"max": 310000,
+"source": "parsed",
+"all": [
+[
+270000,
+310000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-15",
+"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role Anthropic's partners are often the first place an enterprise hears ",
+"tags": [
+"ai"
+],
+"score": 57,
+"first_seen": "2026-12-16",
 "is_new": false
 },
 {
@@ -10140,45 +9969,10 @@
 "is_new": false
 },
 {
-"id": "cfc5bdf6f549",
-"title": "Product Marketing - Agents",
-"company": "ElevenLabs",
-"url": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507",
-"source": "ashby",
-"locations": [
-"Poland",
-"United Kingdom",
-"United States",
-"Warsaw"
-],
-"primary_location": "United States",
-"buckets": [
-"remote"
-],
-"role": "pmm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-12-18",
-"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
-"tags": [
-"ai"
-],
-"score": 54,
-"first_seen": "2026-11-26",
-"is_new": false
-},
-{
-"id": "89677b56784c",
+"id": "f2aa014270a1",
 "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
 "company": "Brex",
-"url": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
+"url": "https://www.brex.com/careers/8965545002?gh_jid=8965545002",
 "source": "greenhouse",
 "locations": [
 "New York, NY",
@@ -10188,7 +9982,7 @@
 "Seattle, WA",
 "Seattle, Washington, United States"
 ],
-"primary_location": "New York, NY",
+"primary_location": "New York, New York, United States",
 "buckets": [
 "bay",
 "nyc"
@@ -10214,7 +10008,7 @@
 "fintech"
 ],
 "score": 53,
-"first_seen": "2026-12-02",
+"first_seen": "2026-11-30",
 "is_new": false
 },
 {
@@ -10250,6 +10044,43 @@
 ],
 "score": 53,
 "first_seen": "2026-12-15",
+"is_new": false
+},
+{
+"id": "00c4febda419",
+"title": "RevOps Deal Desk Analyst",
+"company": "Cohere",
+"url": "https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf",
+"source": "ashby",
+"locations": [
+"Canada",
+"New York",
+"New York, New York",
+"Toronto",
+"United States"
+],
+"primary_location": "New York",
+"buckets": [
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": 3,
+"posted": "2026-12-15",
+"snippet": "CA$125K – CA$155K • Offers Equity • Multiple Ranges Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we a",
+"tags": [
+"ai"
+],
+"score": 53,
+"first_seen": "2026-12-16",
 "is_new": false
 },
 {
@@ -10836,6 +10667,44 @@
 "is_new": false
 },
 {
+"id": "440397a8db97",
+"title": "Strategic Partner Development Senior Associate, Android, Telco",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/74818026750255814-strategic-partner-development-senior-associate-android-telco",
+"source": "google",
+"locations": [
+"Austin, TX, USA",
+"Mountain View, CA, USA"
+],
+"primary_location": "Mountain View, CA, USA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 112000,
+"max": 161000,
+"source": "parsed",
+"all": [
+[
+112000,
+161000
+]
+]
+},
+"years_min": 4,
+"posted": null,
+"snippet": "CA, USA; Austin, TX, USA; Boulder, CO, USA; San Francisco, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in business development, partnerships, management consulting, or investment banking. Experience managing agreements or partnerships. Experience working with C-level executives and cross-functionally across all levels of management. Experience in the C",
+"tags": [
+"bigtech"
+],
+"score": 48,
+"first_seen": "2026-12-23",
+"is_new": true
+},
+{
 "id": "e2826795ad85",
 "title": "Investor Relations Associate",
 "company": "Clear Street",
@@ -11007,6 +10876,46 @@
 "score": 45,
 "first_seen": "2026-12-02",
 "is_new": false
+},
+{
+"id": "090aa26d483a",
+"title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311",
+"source": "greenhouse",
+"locations": [
+"Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+"San Francisco, CA"
+],
+"primary_location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 72000,
+"max": 105900,
+"source": "parsed",
+"all": [
+[
+72000,
+105900
+]
+]
+},
+"years_min": 4,
+"posted": "2026-12-23",
+"snippet": "About the Team Our DashMart Strategy & Operations team is re-inventing the way consumers think about grocery and convenience delivery through both our first-party and third-party operations businesses. DashMarts are our first-party offering designed to provide on-demand deliveries by selling household essentials, groceries, brand-name favorites, local favorites and so much more. The end to end DashMart experience is ",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 44,
+"first_seen": "2026-12-23",
+"is_new": true
 },
 {
 "id": "e7d5dcb09c09",
