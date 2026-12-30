@@ -1,6 +1,6 @@
 window.JOB_RADAR_DATA = {
 "meta": {
-"generated_at": "2026-12-30T07:29:57Z",
+"generated_at": "2026-12-30T18:24:15Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -22,7 +22,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 720,
 "error": null,
-"secs": 1.9
+"secs": 1.8
 },
 {
 "company": "Airbnb",
@@ -30,7 +30,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 197,
 "error": null,
-"secs": 1.1
+"secs": 0.9
 },
 {
 "company": "Figma",
@@ -38,13 +38,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 686,
+"raw": 683,
 "error": null,
 "secs": 3.2
 },
@@ -54,7 +54,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 211,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Robinhood",
@@ -62,7 +62,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 219,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Dropbox",
@@ -70,15 +70,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 87,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Lyft",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 155,
+"raw": 156,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Pinterest",
@@ -94,7 +94,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 395,
 "error": null,
-"secs": 2.5
+"secs": 2.3
 },
 {
 "company": "Instacart",
@@ -110,7 +110,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Reddit",
@@ -126,7 +126,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Brex",
@@ -148,9 +148,9 @@ window.JOB_RADAR_DATA = {
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 199,
+"raw": 197,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Carta",
@@ -172,9 +172,9 @@ window.JOB_RADAR_DATA = {
 "company": "Gusto",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 86,
+"raw": 85,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "Scale AI",
@@ -190,7 +190,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 735,
 "error": null,
-"secs": 5.6
+"secs": 4.8
 },
 {
 "company": "OpenAI",
@@ -198,23 +198,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 875,
 "error": null,
-"secs": 6.1
+"secs": 5.6
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 374,
+"raw": 373,
 "error": null,
-"secs": 1.9
+"secs": 2.0
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 431,
+"raw": 432,
 "error": null,
-"secs": 3.0
+"secs": 2.3
 },
 {
 "company": "Cloudflare",
@@ -222,7 +222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 534,
 "error": null,
-"secs": 4.6
+"secs": 5.2
 },
 {
 "company": "Twilio",
@@ -236,9 +236,9 @@ window.JOB_RADAR_DATA = {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 309,
+"raw": 307,
 "error": null,
-"secs": 2.8
+"secs": 1.9
 },
 {
 "company": "Squarespace",
@@ -252,17 +252,17 @@ window.JOB_RADAR_DATA = {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 56,
+"raw": 55,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Oscar Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 164,
+"raw": 163,
 "error": null,
-"secs": 1.0
+"secs": 0.9
 },
 {
 "company": "Flatiron Health",
@@ -270,7 +270,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Betterment",
@@ -278,7 +278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Zocdoc",
@@ -294,15 +294,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 87,
 "error": null,
-"secs": 1.0
+"secs": 0.5
 },
 {
 "company": "Ro",
 "ats": "lever",
 "status": "ok",
-"raw": 50,
+"raw": 49,
 "error": null,
-"secs": 0.7
+"secs": 2.3
 },
 {
 "company": "NerdWallet",
@@ -326,7 +326,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 109,
 "error": null,
-"secs": 1.8
+"secs": 1.6
 },
 {
 "company": "HubSpot",
@@ -334,23 +334,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 33,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 298,
+"raw": 291,
 "error": null,
-"secs": 2.3
+"secs": 1.9
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 315,
+"raw": 313,
 "error": null,
-"secs": 2.6
+"secs": 2.2
 },
 {
 "company": "Nextdoor",
@@ -358,7 +358,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Thumbtack",
@@ -366,15 +366,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Faire",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 69,
+"raw": 70,
 "error": null,
-"secs": 1.0
+"secs": 0.7
 },
 {
 "company": "Checkr",
@@ -382,7 +382,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Amplitude",
@@ -390,7 +390,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Mixpanel",
@@ -398,7 +398,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Asana",
@@ -412,17 +412,17 @@ window.JOB_RADAR_DATA = {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 132,
+"raw": 130,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 291,
+"raw": 290,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Notion",
@@ -430,7 +430,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 174,
 "error": null,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Airtable",
@@ -462,15 +462,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 82,
+"raw": 81,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "GitLab",
@@ -478,7 +478,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 244,
 "error": null,
-"secs": 2.8
+"secs": 2.1
 },
 {
 "company": "Lattice",
@@ -494,7 +494,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Verkada",
@@ -502,7 +502,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 366,
 "error": null,
-"secs": 3.1
+"secs": 2.8
 },
 {
 "company": "Flexport",
@@ -510,7 +510,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 234,
 "error": null,
-"secs": 2.0
+"secs": 1.1
 },
 {
 "company": "Sweetgreen",
@@ -534,7 +534,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Stitch Fix",
@@ -566,7 +566,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 170,
 "error": null,
-"secs": 3.0
+"secs": 2.6
 },
 {
 "company": "Forter",
@@ -574,7 +574,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.4
+"secs": 0.1
 },
 {
 "company": "Clear Street",
@@ -582,7 +582,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Hudson River Trading",
@@ -590,7 +590,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Jane Street",
@@ -598,23 +598,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 212,
 "error": null,
-"secs": 0.8
+"secs": 1.5
 },
 {
 "company": "Point72",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 201,
+"raw": 200,
 "error": null,
-"secs": 1.3
+"secs": 1.8
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3631,
+"raw": 3630,
 "error": null,
-"secs": 8.9
+"secs": 8.4
 },
 {
 "company": "Anduril",
@@ -622,7 +622,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 2640,
 "error": null,
-"secs": 9.4
+"secs": 8.7
 },
 {
 "company": "The New York Times",
@@ -630,15 +630,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 121,
 "error": null,
-"secs": 1.7
+"secs": 2.1
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 253,
+"raw": 252,
 "error": null,
-"secs": 2.7
+"secs": 2.3
 },
 {
 "company": "Elastic",
@@ -646,23 +646,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 296,
 "error": null,
-"secs": 3.5
+"secs": 2.7
 },
 {
 "company": "Snyk",
 "ats": "ashby",
 "status": "ok",
-"raw": 38,
+"raw": 31,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "1Password",
 "ats": "ashby",
 "status": "ok",
-"raw": 64,
+"raw": 65,
 "error": null,
-"secs": 1.7
+"secs": 1.4
 },
 {
 "company": "Doximity",
@@ -670,15 +670,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 69,
+"raw": 68,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Oura",
@@ -686,7 +686,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 96,
 "error": null,
-"secs": 1.4
+"secs": 1.3
 },
 {
 "company": "Compass",
@@ -702,7 +702,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 8,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Calm",
@@ -718,7 +718,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Intercom",
@@ -726,7 +726,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 187,
 "error": null,
-"secs": 1.3
+"secs": 1.1
 },
 {
 "company": "Sentry",
@@ -734,7 +734,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "PagerDuty",
@@ -742,15 +742,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.9
+"secs": 0.7
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 392,
+"raw": 390,
 "error": null,
-"secs": 1.4
+"secs": 1.1
 },
 {
 "company": "Palantir",
@@ -758,7 +758,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 7.3
+"secs": 1.7
 },
 {
 "company": "Flock Safety",
@@ -766,7 +766,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.4
+"secs": 0.1
 },
 {
 "company": "Ramp",
@@ -774,7 +774,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 176,
 "error": null,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Linear",
@@ -782,7 +782,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Vanta",
@@ -798,7 +798,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 153,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "ElevenLabs",
@@ -814,7 +814,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Supabase",
@@ -822,7 +822,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "PostHog",
@@ -830,7 +830,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Modal",
@@ -838,7 +838,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 73,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Hex",
@@ -846,31 +846,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 40,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Sierra",
 "ats": "ashby",
 "status": "ok",
-"raw": 195,
+"raw": 196,
 "error": null,
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 324,
+"raw": 325,
 "error": null,
-"secs": 1.0
+"secs": 0.9
 },
 {
 "company": "Cohere",
 "ats": "ashby",
 "status": "ok",
-"raw": 140,
+"raw": 139,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Writer",
@@ -886,7 +886,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Runway",
@@ -918,7 +918,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 35,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Zoox",
@@ -926,7 +926,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 284,
 "error": null,
-"secs": 8.2
+"secs": 1.2
 },
 {
 "company": "Nuro",
@@ -934,7 +934,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Wealthfront",
@@ -942,7 +942,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 1.3
+"secs": 2.3
 },
 {
 "company": "Gong",
@@ -950,7 +950,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Strava",
@@ -964,9 +964,9 @@ window.JOB_RADAR_DATA = {
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 170,
+"raw": 172,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Spotify",
@@ -974,7 +974,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 5.4
+"secs": 0.7
 },
 {
 "company": "Twitch",
@@ -982,7 +982,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Via",
@@ -998,15 +998,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 233,
+"raw": 234,
 "error": null,
-"secs": 0.6
+"secs": 0.8
 },
 {
 "company": "Wiz",
@@ -1014,7 +1014,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 78,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Alloy",
@@ -1022,7 +1022,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Olo",
@@ -1030,7 +1030,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.3
+"secs": 1.0
 },
 {
 "company": "Yext",
@@ -1038,7 +1038,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Taboola",
@@ -1046,7 +1046,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Maven Clinic",
@@ -1068,7 +1068,7 @@ window.JOB_RADAR_DATA = {
 "company": "Alma",
 "ats": "ashby",
 "status": "ok",
-"raw": 27,
+"raw": 29,
 "error": null,
 "secs": 0.2
 },
@@ -1078,15 +1078,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Lemonade",
 "ats": "ashby",
 "status": "ok",
-"raw": 58,
+"raw": 57,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Current",
@@ -1094,7 +1094,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Dataiku",
@@ -1102,7 +1102,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 33,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Kalshi",
@@ -1124,17 +1124,17 @@ window.JOB_RADAR_DATA = {
 "company": "Zip",
 "ats": "ashby",
 "status": "ok",
-"raw": 109,
+"raw": 110,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 232,
+"raw": 231,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Komodo Health",
@@ -1150,7 +1150,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Payoneer",
@@ -1158,7 +1158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 104,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Ridgeline",
@@ -1172,9 +1172,9 @@ window.JOB_RADAR_DATA = {
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 27,
+"raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Public",
@@ -1182,7 +1182,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Salesforce",
@@ -1190,7 +1190,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 10.4
+"secs": 36.9
 },
 {
 "company": "Adobe",
@@ -1198,23 +1198,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 23.9
+"secs": 24.3
 },
 {
 "company": "NVIDIA",
 "ats": "workday",
 "status": "ok",
-"raw": 60,
+"raw": 59,
 "error": null,
-"secs": 99.2
+"secs": 70.3
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 50,
+"raw": 49,
 "error": null,
-"secs": 46.1
+"secs": 56.4
 },
 {
 "company": "Capital One",
@@ -1222,7 +1222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 261.6
+"secs": 240.6
 },
 {
 "company": "Mastercard",
@@ -1230,7 +1230,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 57.1
+"secs": 100.9
 },
 {
 "company": "Disney",
@@ -1238,7 +1238,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 12.5
+"secs": 26.5
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1246,7 +1246,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 88.1
+"secs": 73.9
 },
 {
 "company": "Autodesk",
@@ -1254,7 +1254,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 11.5
+"secs": 59.1
 },
 {
 "company": "Workday",
@@ -1262,15 +1262,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 51.2
+"secs": 107.5
 },
 {
 "company": "Zillow",
 "ats": "workday",
 "status": "ok",
-"raw": 22,
+"raw": 21,
 "error": null,
-"secs": 75.7
+"secs": 127.3
 },
 {
 "company": "BlackRock",
@@ -1278,7 +1278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 38.4
+"secs": 86.0
 },
 {
 "company": "Netflix",
@@ -1286,7 +1286,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 2.6
+"secs": 2.9
 },
 {
 "company": "Amazon",
@@ -1294,7 +1294,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 23.6
+"secs": 22.6
 },
 {
 "company": "Google",
@@ -1302,7 +1302,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 127,
 "error": null,
-"secs": 104.1
+"secs": 103.0
 }
 ],
 "companies_tracked": 161
@@ -8631,6 +8631,48 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "b83d273f624d",
+"title": "Mortgage Pricing & Margin Management Manager",
+"company": "Zillow",
+"url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Mortgage-Pricing---Margin-Management-Manager_P752368-1",
+"source": "workday",
+"locations": [
+"Remote",
+"Remote-USA"
+],
+"primary_location": "Remote-USA",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 122000,
+"max": 195000,
+"source": "parsed",
+"all": [
+[
+122000,
+195000
+],
+[
+116000,
+185200
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-30",
+"snippet": "About the team Zillow Home Loans (ZHL) is seeking a data-driven mortgage pricing professional to manage daily pricing execution and advance margin optimization. This role translates pricing strategy into accurate consumer rate sheets, monitors pricing concessions, and develops competitive intelligence that informs timely, disciplined pricing decisions. The ideal candidate combines mortgage capital markets expertise w",
+"tags": [
+"proptech"
+],
+"score": 56,
+"first_seen": "2026-12-22",
+"is_new": false
+},
+{
 "id": "87586f7e3a84",
 "title": "Rotational Development Program",
 "company": "Flexport",
@@ -9441,48 +9483,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 51,
 "first_seen": "2026-12-08",
-"is_new": false
-},
-{
-"id": "b83d273f624d",
-"title": "Mortgage Pricing & Margin Management Manager",
-"company": "Zillow",
-"url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Mortgage-Pricing---Margin-Management-Manager_P752368-1",
-"source": "workday",
-"locations": [
-"Remote",
-"Remote-USA"
-],
-"primary_location": "Remote-USA",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 122000,
-"max": 195000,
-"source": "parsed",
-"all": [
-[
-122000,
-195000
-],
-[
-116000,
-185200
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-21",
-"snippet": "About the team Zillow Home Loans (ZHL) is seeking a data-driven mortgage pricing professional to manage daily pricing execution and advance margin optimization. This role translates pricing strategy into accurate consumer rate sheets, monitors pricing concessions, and develops competitive intelligence that informs timely, disciplined pricing decisions. The ideal candidate combines mortgage capital markets expertise w",
-"tags": [
-"proptech"
-],
-"score": 51,
-"first_seen": "2026-12-22",
 "is_new": false
 },
 {
