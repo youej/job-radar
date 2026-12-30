@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2026-12-29T18:42:41Z",
+"generated_at": "2026-12-30T07:29:57Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -9,10 +9,10 @@
 "new_days": 3,
 "counts": {
 "total": 240,
-"nyc": 160,
-"bay": 117,
+"nyc": 159,
+"bay": 118,
 "remote": 57,
-"new": 2,
+"new": 3,
 "with_salary": 208
 },
 "sources": [
@@ -22,130 +22,10 @@
 "status": "ok",
 "raw": 720,
 "error": null,
-"secs": 2.2
+"secs": 1.9
 },
 {
 "company": "Airbnb",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 198,
-"error": null,
-"secs": 1.2
-},
-{
-"company": "Figma",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 152,
-"error": null,
-"secs": 0.5
-},
-{
-"company": "Databricks",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 690,
-"error": null,
-"secs": 3.4
-},
-{
-"company": "Coinbase",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 211,
-"error": null,
-"secs": 0.9
-},
-{
-"company": "Robinhood",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 213,
-"error": null,
-"secs": 1.0
-},
-{
-"company": "Dropbox",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 86,
-"error": null,
-"secs": 0.6
-},
-{
-"company": "Lyft",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 149,
-"error": null,
-"secs": 1.0
-},
-{
-"company": "Pinterest",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 135,
-"error": null,
-"secs": 0.6
-},
-{
-"company": "DoorDash",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 395,
-"error": null,
-"secs": 2.8
-},
-{
-"company": "Instacart",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 69,
-"error": null,
-"secs": 0.3
-},
-{
-"company": "Discord",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 26,
-"error": null,
-"secs": 0.2
-},
-{
-"company": "Reddit",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 167,
-"error": null,
-"secs": 1.0
-},
-{
-"company": "Duolingo",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 61,
-"error": null,
-"secs": 0.3
-},
-{
-"company": "Brex",
-"ats": "greenhouse",
-"status": "ok",
-"raw": 283,
-"error": null,
-"secs": 1.4
-},
-{
-"company": "Plaid",
-"ats": "ashby",
-"status": "ok",
-"raw": 124,
-"error": null,
-"secs": 0.9
-},
-{
-"company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
 "raw": 197,
@@ -153,12 +33,132 @@
 "secs": 1.1
 },
 {
+"company": "Figma",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 152,
+"error": null,
+"secs": 0.3
+},
+{
+"company": "Databricks",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 686,
+"error": null,
+"secs": 3.2
+},
+{
+"company": "Coinbase",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 211,
+"error": null,
+"secs": 0.6
+},
+{
+"company": "Robinhood",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 219,
+"error": null,
+"secs": 0.9
+},
+{
+"company": "Dropbox",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 87,
+"error": null,
+"secs": 0.4
+},
+{
+"company": "Lyft",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 155,
+"error": null,
+"secs": 0.6
+},
+{
+"company": "Pinterest",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 135,
+"error": null,
+"secs": 0.5
+},
+{
+"company": "DoorDash",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 395,
+"error": null,
+"secs": 2.5
+},
+{
+"company": "Instacart",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 69,
+"error": null,
+"secs": 0.2
+},
+{
+"company": "Discord",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 26,
+"error": null,
+"secs": 0.1
+},
+{
+"company": "Reddit",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 167,
+"error": null,
+"secs": 0.8
+},
+{
+"company": "Duolingo",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 61,
+"error": null,
+"secs": 0.2
+},
+{
+"company": "Brex",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 283,
+"error": null,
+"secs": 1.1
+},
+{
+"company": "Plaid",
+"ats": "ashby",
+"status": "ok",
+"raw": 123,
+"error": null,
+"secs": 0.7
+},
+{
+"company": "Affirm",
+"ats": "greenhouse",
+"status": "ok",
+"raw": 199,
+"error": null,
+"secs": 0.9
+},
+{
 "company": "Chime",
 "ats": "greenhouse",
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.7
+"secs": 0.4
 },
 {
 "company": "Carta",
@@ -174,7 +174,7 @@
 "status": "ok",
 "raw": 86,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Scale AI",
@@ -182,47 +182,39 @@
 "status": "ok",
 "raw": 151,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 737,
+"raw": 735,
 "error": null,
-"secs": 6.1
+"secs": 5.6
 },
 {
 "company": "OpenAI",
 "ats": "ashby",
 "status": "ok",
-"raw": 874,
+"raw": 875,
 "error": null,
-"secs": 7.0
-},
-{
-"company": "xAI",
-"ats": "greenhouse",
-"status": "fail",
-"raw": 0,
-"error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true after retries: https://boar",
-"secs": 9.5
+"secs": 6.1
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 375,
+"raw": 374,
 "error": null,
-"secs": 2.4
+"secs": 1.9
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 433,
+"raw": 431,
 "error": null,
-"secs": 2.8
+"secs": 3.0
 },
 {
 "company": "Cloudflare",
@@ -230,7 +222,7 @@
 "status": "ok",
 "raw": 534,
 "error": null,
-"secs": 5.7
+"secs": 4.6
 },
 {
 "company": "Twilio",
@@ -238,7 +230,7 @@
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 1.1
+"secs": 0.4
 },
 {
 "company": "Okta",
@@ -246,7 +238,7 @@
 "status": "ok",
 "raw": 309,
 "error": null,
-"secs": 3.2
+"secs": 2.8
 },
 {
 "company": "Squarespace",
@@ -254,13 +246,13 @@
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 57,
+"raw": 56,
 "error": null,
 "secs": 0.7
 },
@@ -278,7 +270,7 @@
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Betterment",
@@ -286,7 +278,7 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Zocdoc",
@@ -294,15 +286,15 @@
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 1.1
+"secs": 0.5
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 88,
+"raw": 87,
 "error": null,
-"secs": 1.7
+"secs": 1.0
 },
 {
 "company": "Ro",
@@ -310,7 +302,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 1.2
+"secs": 0.7
 },
 {
 "company": "NerdWallet",
@@ -318,7 +310,7 @@
 "status": "ok",
 "raw": 16,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Gemini",
@@ -326,7 +318,7 @@
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Klaviyo",
@@ -334,31 +326,31 @@
 "status": "ok",
 "raw": 109,
 "error": null,
-"secs": 1.7
+"secs": 1.8
 },
 {
 "company": "HubSpot",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 31,
+"raw": 33,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 299,
+"raw": 298,
 "error": null,
-"secs": 2.0
+"secs": 2.3
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 316,
+"raw": 315,
 "error": null,
-"secs": 2.9
+"secs": 2.6
 },
 {
 "company": "Nextdoor",
@@ -382,23 +374,23 @@
 "status": "ok",
 "raw": 69,
 "error": null,
-"secs": 0.6
+"secs": 1.0
 },
 {
 "company": "Checkr",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 33,
+"raw": 32,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Amplitude",
 "ats": "ashby",
 "status": "ok",
-"raw": 49,
+"raw": 50,
 "error": null,
-"secs": 0.4
+"secs": 1.0
 },
 {
 "company": "Mixpanel",
@@ -406,7 +398,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.3
+"secs": 0.9
 },
 {
 "company": "Asana",
@@ -414,7 +406,7 @@
 "status": "ok",
 "raw": 117,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Box",
@@ -422,13 +414,13 @@
 "status": "ok",
 "raw": 132,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 293,
+"raw": 291,
 "error": null,
 "secs": 0.6
 },
@@ -470,15 +462,15 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 81,
+"raw": 82,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "GitLab",
@@ -486,7 +478,7 @@
 "status": "ok",
 "raw": 244,
 "error": null,
-"secs": 3.1
+"secs": 2.8
 },
 {
 "company": "Lattice",
@@ -494,7 +486,7 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Benchling",
@@ -502,23 +494,23 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Verkada",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 365,
+"raw": 366,
 "error": null,
-"secs": 3.2
+"secs": 3.1
 },
 {
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 235,
+"raw": 234,
 "error": null,
-"secs": 2.9
+"secs": 2.0
 },
 {
 "company": "Sweetgreen",
@@ -526,7 +518,7 @@
 "status": "ok",
 "raw": 56,
 "error": null,
-"secs": 0.9
+"secs": 0.3
 },
 {
 "company": "Glossier",
@@ -534,7 +526,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rent the Runway",
@@ -542,7 +534,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.9
+"secs": 0.2
 },
 {
 "company": "Stitch Fix",
@@ -550,7 +542,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "StockX",
@@ -558,7 +550,7 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Cockroach Labs",
@@ -566,7 +558,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Fivetran",
@@ -574,7 +566,7 @@
 "status": "ok",
 "raw": 170,
 "error": null,
-"secs": 2.6
+"secs": 3.0
 },
 {
 "company": "Forter",
@@ -582,7 +574,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Clear Street",
@@ -590,7 +582,7 @@
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Hudson River Trading",
@@ -606,31 +598,31 @@
 "status": "ok",
 "raw": 212,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Point72",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 202,
+"raw": 201,
 "error": null,
-"secs": 0.6
+"secs": 1.3
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3634,
+"raw": 3631,
 "error": null,
-"secs": 9.9
+"secs": 8.9
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2641,
+"raw": 2640,
 "error": null,
-"secs": 10.6
+"secs": 9.4
 },
 {
 "company": "The New York Times",
@@ -638,7 +630,7 @@
 "status": "ok",
 "raw": 121,
 "error": null,
-"secs": 0.9
+"secs": 1.7
 },
 {
 "company": "Roblox",
@@ -646,15 +638,15 @@
 "status": "ok",
 "raw": 253,
 "error": null,
-"secs": 1.8
+"secs": 2.7
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 298,
+"raw": 296,
 "error": null,
-"secs": 2.4
+"secs": 3.5
 },
 {
 "company": "Snyk",
@@ -662,15 +654,15 @@
 "status": "ok",
 "raw": 38,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "1Password",
 "ats": "ashby",
 "status": "ok",
-"raw": 62,
+"raw": 64,
 "error": null,
-"secs": 0.9
+"secs": 1.7
 },
 {
 "company": "Doximity",
@@ -678,23 +670,23 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 70,
+"raw": 69,
 "error": null,
-"secs": 0.7
+"secs": 0.9
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 95,
+"raw": 96,
 "error": null,
-"secs": 0.7
+"secs": 1.4
 },
 {
 "company": "Compass",
@@ -702,7 +694,7 @@
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.6
+"secs": 1.0
 },
 {
 "company": "BetterUp",
@@ -726,15 +718,15 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Intercom",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 176,
+"raw": 187,
 "error": null,
-"secs": 0.6
+"secs": 1.3
 },
 {
 "company": "Sentry",
@@ -742,7 +734,7 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "PagerDuty",
@@ -750,15 +742,15 @@
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.4
+"secs": 0.9
 },
 {
 "company": "Snowflake",
 "ats": "ashby",
 "status": "ok",
-"raw": 393,
+"raw": 392,
 "error": null,
-"secs": 1.1
+"secs": 1.4
 },
 {
 "company": "Palantir",
@@ -766,7 +758,7 @@
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 1.3
+"secs": 7.3
 },
 {
 "company": "Flock Safety",
@@ -774,15 +766,15 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.0
+"secs": 0.4
 },
 {
 "company": "Ramp",
 "ats": "ashby",
 "status": "ok",
-"raw": 178,
+"raw": 176,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Linear",
@@ -790,7 +782,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Vanta",
@@ -798,15 +790,7 @@
 "status": "ok",
 "raw": 37,
 "error": null,
-"secs": 0.2
-},
-{
-"company": "Cursor (Anysphere)",
-"ats": "ashby",
-"status": "fail",
-"raw": 0,
-"error": "RuntimeError: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true after retries:",
-"secs": 9.2
+"secs": 0.3
 },
 {
 "company": "Perplexity",
@@ -814,7 +798,7 @@
 "status": "ok",
 "raw": 153,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "ElevenLabs",
@@ -838,7 +822,7 @@
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "PostHog",
@@ -846,7 +830,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Modal",
@@ -854,7 +838,7 @@
 "status": "ok",
 "raw": 73,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Hex",
@@ -862,7 +846,7 @@
 "status": "ok",
 "raw": 40,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Sierra",
@@ -870,7 +854,7 @@
 "status": "ok",
 "raw": 195,
 "error": null,
-"secs": 0.6
+"secs": 0.9
 },
 {
 "company": "Harvey",
@@ -878,15 +862,15 @@
 "status": "ok",
 "raw": 324,
 "error": null,
-"secs": 0.8
+"secs": 1.0
 },
 {
 "company": "Cohere",
 "ats": "ashby",
 "status": "ok",
-"raw": 141,
+"raw": 140,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Writer",
@@ -902,7 +886,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.5
 },
 {
 "company": "Runway",
@@ -926,7 +910,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Attentive",
@@ -934,7 +918,7 @@
 "status": "ok",
 "raw": 35,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Zoox",
@@ -942,7 +926,7 @@
 "status": "ok",
 "raw": 284,
 "error": null,
-"secs": 1.9
+"secs": 8.2
 },
 {
 "company": "Nuro",
@@ -950,7 +934,7 @@
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Wealthfront",
@@ -958,7 +942,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 2.5
+"secs": 1.3
 },
 {
 "company": "Gong",
@@ -966,7 +950,7 @@
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Strava",
@@ -980,9 +964,9 @@
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 169,
+"raw": 170,
 "error": null,
-"secs": 1.7
+"secs": 0.6
 },
 {
 "company": "Spotify",
@@ -990,7 +974,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 12.4
+"secs": 5.4
 },
 {
 "company": "Twitch",
@@ -998,7 +982,7 @@
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Via",
@@ -1006,7 +990,7 @@
 "status": "ok",
 "raw": 192,
 "error": null,
-"secs": 1.2
+"secs": 0.3
 },
 {
 "company": "Angi",
@@ -1014,15 +998,15 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 232,
+"raw": 233,
 "error": null,
-"secs": 1.6
+"secs": 0.6
 },
 {
 "company": "Wiz",
@@ -1030,7 +1014,7 @@
 "status": "ok",
 "raw": 78,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Alloy",
@@ -1038,7 +1022,7 @@
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Olo",
@@ -1046,7 +1030,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Yext",
@@ -1054,7 +1038,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Taboola",
@@ -1062,7 +1046,7 @@
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Maven Clinic",
@@ -1070,7 +1054,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Headway",
@@ -1078,7 +1062,7 @@
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Alma",
@@ -1086,7 +1070,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Capsule",
@@ -1094,15 +1078,15 @@
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Lemonade",
 "ats": "ashby",
 "status": "ok",
-"raw": 57,
+"raw": 58,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Current",
@@ -1110,15 +1094,15 @@
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Dataiku",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 32,
+"raw": 33,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Kalshi",
@@ -1126,7 +1110,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Polymarket",
@@ -1134,7 +1118,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Zip",
@@ -1142,7 +1126,7 @@
 "status": "ok",
 "raw": 109,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Navan",
@@ -1150,7 +1134,7 @@
 "status": "ok",
 "raw": 232,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Komodo Health",
@@ -1158,7 +1142,7 @@
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rho",
@@ -1166,7 +1150,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Payoneer",
@@ -1174,7 +1158,7 @@
 "status": "ok",
 "raw": 104,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Ridgeline",
@@ -1188,9 +1172,9 @@
 "company": "Figure",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 26,
+"raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Public",
@@ -1206,7 +1190,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 11.0
+"secs": 10.4
 },
 {
 "company": "Adobe",
@@ -1214,23 +1198,23 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 25.2
+"secs": 23.9
 },
 {
 "company": "NVIDIA",
 "ats": "workday",
 "status": "ok",
-"raw": 59,
+"raw": 60,
 "error": null,
-"secs": 81.1
+"secs": 99.2
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 49,
+"raw": 50,
 "error": null,
-"secs": 131.3
+"secs": 46.1
 },
 {
 "company": "Capital One",
@@ -1238,15 +1222,15 @@
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 185.6
+"secs": 261.6
 },
 {
 "company": "Mastercard",
 "ats": "workday",
 "status": "ok",
-"raw": 5,
+"raw": 4,
 "error": null,
-"secs": 115.1
+"secs": 57.1
 },
 {
 "company": "Disney",
@@ -1254,7 +1238,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 13.1
+"secs": 12.5
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1262,7 +1246,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 24.8
+"secs": 88.1
 },
 {
 "company": "Autodesk",
@@ -1270,7 +1254,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 111.9
+"secs": 11.5
 },
 {
 "company": "Workday",
@@ -1278,7 +1262,7 @@
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 79.1
+"secs": 51.2
 },
 {
 "company": "Zillow",
@@ -1286,7 +1270,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 45.1
+"secs": 75.7
 },
 {
 "company": "BlackRock",
@@ -1294,7 +1278,7 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 108.7
+"secs": 38.4
 },
 {
 "company": "Netflix",
@@ -1302,7 +1286,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 3.6
+"secs": 2.6
 },
 {
 "company": "Amazon",
@@ -1310,18 +1294,18 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 26.5
+"secs": 23.6
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 125,
+"raw": 127,
 "error": null,
-"secs": 104.4
+"secs": 104.1
 }
 ],
-"companies_tracked": 163
+"companies_tracked": 161
 },
 "jobs": [
 {
@@ -1559,45 +1543,6 @@
 ],
 "score": 87,
 "first_seen": "2026-11-21",
-"is_new": false
-},
-{
-"id": "f1c543490059",
-"title": "Associate Manager, Growth Strategy & Operations – Restaurant Supply",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8508936",
-"source": "greenhouse",
-"locations": [
-"Chicago, IL; New York City, NY",
-"New York"
-],
-"primary_location": "Chicago, IL; New York City, NY",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 105400,
-"max": 155000,
-"source": "parsed",
-"all": [
-[
-105400,
-155000
-]
-]
-},
-"years_min": 4,
-"posted": "2026-12-22",
-"snippet": "About the Team Supply Club is one of DoorDash’s newest businesses: a restaurant supply marketplace where operators order what they need to run their kitchens, from warehouse clubs to local distributors, and get it delivered, often the same day. In 2026 we grew from 2 markets to more than 150, and in 2027 we’re building Supply Club into a standalone B2B business with its own supplier network, a business card for merch",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 84,
-"first_seen": "2026-12-22",
 "is_new": false
 },
 {
@@ -1986,53 +1931,6 @@
 "is_new": false
 },
 {
-"id": "d14afedacadc",
-"title": "Senior Associate, Product Manager-Small Business Bank Associate Servicing",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Product-Manager-Small-Business-Bank-Associate-Servicing_R1004284",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 121300,
-"max": 138400,
-"source": "parsed",
-"all": [
-[
-111200,
-126900
-],
-[
-121300,
-138400
-],
-[
-101100,
-115400
-]
-]
-},
-"years_min": 2,
-"posted": "2026-12-26",
-"snippet": "Senior Associate, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale,",
-"tags": [
-"fintech"
-],
-"score": 80,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "0dac71c31d87",
 "title": "Senior Associate, Product Manager, Customer Restrictions",
 "company": "Capital One",
@@ -2080,13 +1978,60 @@
 ]
 },
 "years_min": 2,
-"posted": "2026-12-26",
+"posted": "2026-12-29",
 "snippet": "Senior Associate, Product Manager, Customer Restrictions Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilit",
 "tags": [
 "fintech"
 ],
 "score": 80,
 "first_seen": "2026-12-02",
+"is_new": false
+},
+{
+"id": "d14afedacadc",
+"title": "Senior Associate, Product Manager-Small Business Bank Associate Servicing",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Product-Manager-Small-Business-Bank-Associate-Servicing_R1004284",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 121300,
+"max": 138400,
+"source": "parsed",
+"all": [
+[
+111200,
+126900
+],
+[
+121300,
+138400
+],
+[
+101100,
+115400
+]
+]
+},
+"years_min": 2,
+"posted": "2026-12-29",
+"snippet": "Senior Associate, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale,",
+"tags": [
+"fintech"
+],
+"score": 80,
+"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -2336,41 +2281,42 @@
 "is_new": false
 },
 {
-"id": "8326af0ff417",
-"title": "Associate, Product Manager II - SMA Solutions",
-"company": "BlackRock",
-"url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Product-Manager-II---SMA-Solutions_R267509",
-"source": "workday",
+"id": "f1c543490059",
+"title": "Associate Manager, Growth Strategy & Operations – Restaurant Supply",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8508936",
+"source": "greenhouse",
 "locations": [
-"San Francisco, CA",
-"Sausalito, CA"
+"Chicago, IL; New York City, NY",
+"New York"
 ],
-"primary_location": "San Francisco, CA",
+"primary_location": "Chicago, IL; New York City, NY",
 "buckets": [
-"bay"
+"nyc"
 ],
-"role": "pm",
+"role": "strategy",
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 132500,
-"max": 162500,
+"min": 105400,
+"max": 155000,
 "source": "parsed",
 "all": [
 [
-132500,
-162500
+105400,
+155000
 ]
 ]
 },
-"years_min": null,
+"years_min": 4,
 "posted": "2026-12-22",
-"snippet": "About this role SMA Product Manager, Associate – SMA Solutions Your Team BlackRock's Separately Managed Account (SMA) Solutions business helps clients customize investment portfolios to meet their unique tax, values-alignment, and investment objectives. Our solutions span direct indexing, fixed income, active equity, and multi-asset strategies, serving wealth advisors, family offices, endowments, and foundations. The",
+"snippet": "About the Team Supply Club is one of DoorDash’s newest businesses: a restaurant supply marketplace where operators order what they need to run their kitchens, from warehouse clubs to local distributors, and get it delivered, often the same day. In 2026 we grew from 2 markets to more than 150, and in 2027 we’re building Supply Club into a standalone B2B business with its own supplier network, a business card for merch",
 "tags": [
-"finance"
+"consumer",
+"s&o"
 ],
-"score": 78,
-"first_seen": "2026-12-23",
+"score": 79,
+"first_seen": "2026-12-22",
 "is_new": false
 },
 {
@@ -2502,6 +2448,90 @@
 ],
 "score": 78,
 "first_seen": "2026-12-29",
+"is_new": true
+},
+{
+"id": "5e65e36d5d49",
+"title": "Manager, Product Manager-Small Business Bank Associate Servicing",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Manager-Small-Business-Bank-Associate-Servicing_R1004658-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-29",
+"snippet": "Manager, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, c",
+"tags": [
+"fintech"
+],
+"score": 78,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "9b1bb4a1b9ba",
+"title": "Product Manager I, Infrastructure, Google Cloud",
+"company": "Google",
+"url": "https://www.google.com/about/careers/applications/jobs/results/135886569004245702-product-manager-i-infrastructure-google-cloud",
+"source": "google",
+"locations": [
+"Sunnyvale, CA, USA"
+],
+"primary_location": "Sunnyvale, CA, USA",
+"buckets": [
+"bay"
+],
+"role": "pm",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 138000,
+"max": 197000,
+"source": "parsed",
+"all": [
+[
+138000,
+197000
+]
+]
+},
+"years_min": 3,
+"posted": null,
+"snippet": "VfPpkd-kBDsod\" aria-hidden='true'>email Email a friend Minimum qualifications: Bachelor's degree or equivalent practical experience. 3 years of experience in product management or related technical role. 1 year of experience taking technical products from conception to launch (e.g., ideation to execution, end-to-end, 0 to 1, etc). 1 year of experience developing/launching products/technologies within one or more of t",
+"tags": [
+"bigtech"
+],
+"score": 76,
+"first_seen": "2026-12-30",
 "is_new": true
 },
 {
@@ -5050,50 +5080,41 @@
 "is_new": false
 },
 {
-"id": "5e65e36d5d49",
-"title": "Manager, Product Manager-Small Business Bank Associate Servicing",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Manager-Small-Business-Bank-Associate-Servicing_R1004658-1",
+"id": "8326af0ff417",
+"title": "Associate, Product Manager II - SMA Solutions",
+"company": "BlackRock",
+"url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Product-Manager-II---SMA-Solutions_R267509",
 "source": "workday",
 "locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
+"San Francisco, CA",
+"Sausalito, CA"
 ],
-"primary_location": "New York, NY",
+"primary_location": "San Francisco, CA",
 "buckets": [
-"nyc"
+"bay"
 ],
 "role": "pm",
-"seniority": "mid",
+"seniority": "entry",
 "program": false,
 "salary": {
-"min": 179700,
-"max": 205100,
+"min": 132500,
+"max": 162500,
 "source": "parsed",
 "all": [
 [
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
+132500,
+162500
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-12-18",
-"snippet": "Manager, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, c",
+"years_min": null,
+"posted": "2026-12-22",
+"snippet": "About this role SMA Product Manager, Associate – SMA Solutions Your Team BlackRock's Separately Managed Account (SMA) Solutions business helps clients customize investment portfolios to meet their unique tax, values-alignment, and investment objectives. Our solutions span direct indexing, fixed income, active equity, and multi-asset strategies, serving wealth advisors, family offices, endowments, and foundations. The",
 "tags": [
-"fintech"
+"finance"
 ],
 "score": 73,
-"first_seen": "2026-11-14",
+"first_seen": "2026-12-23",
 "is_new": false
 },
 {
@@ -5980,65 +6001,6 @@
 "is_new": false
 },
 {
-"id": "2744c5eb7501",
-"title": "Manager, Product Management Enterprise Data",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management-Enterprise-Data_R1004879-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-200700,
-229100
-],
-[
-179700,
-205100
-],
-[
-219000,
-249900
-],
-[
-149800,
-171000
-],
-[
-182500,
-208300
-]
-]
-},
-"years_min": 3,
-"posted": "2026-10-30",
-"snippet": "Manager, Product Management Enterprise Data Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, ",
-"tags": [
-"fintech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "108264a6888f",
 "title": "Manager, Product Management - Recoveries Third-Party Integrations (3PI)",
 "company": "Capital One",
@@ -6779,43 +6741,6 @@
 "is_new": false
 },
 {
-"id": "42c10704257c",
-"title": "Financial Analyst",
-"company": "Zoox",
-"url": "https://jobs.lever.co/zoox/d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
-"source": "lever",
-"locations": [
-"Foster City, CA"
-],
-"primary_location": "Foster City, CA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": 133000,
-"max": 183000,
-"source": "structured",
-"all": [
-[
-133000,
-183000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-12-22",
-"snippet": "Zoox’s Finance team is looking for a dynamic, experienced analyst to join our fast-paced and evolving business. The Finance team is responsible for managing day-to-day operations and stewarding the company transition from R&D and product development to operating and scaling a commercial service. We maintain short and long-term financial models, formulate financial statements and managerial reports, implement tools an",
-"tags": [
-"av"
-],
-"score": 67,
-"first_seen": "2026-12-23",
-"is_new": false
-},
-{
 "id": "f83c47954bd9",
 "title": "Manager, Account Management - Digital Partnerships & Fintech",
 "company": "Mastercard",
@@ -7227,48 +7152,6 @@
 "snippet": "MongoDB is seeking a Associate on the Pricing & Monetization team to help shape how we deliver products and drive sustainable revenue growth. In this role, you will sit at the intersection of product strategy, engineering, analytics, finance, and business operations, working closely with internal stakeholders to identify and translate ambiguous business problems into structured product recommendations. This position ",
 "tags": [
 "saas"
-],
-"score": 62,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "40b70ab634fa",
-"title": "Program Manager, Customer Education",
-"company": "Harvey",
-"url": "https://jobs.ashbyhq.com/harvey/8933bce6-f85b-4a74-9530-d5c8916af055",
-"source": "ashby",
-"locations": [
-"New York",
-"New York, New York",
-"San Francisco",
-"San Francisco, California"
-],
-"primary_location": "New York",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 120900,
-"max": 166200,
-"source": "structured",
-"all": [
-[
-120900,
-166200
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-14",
-"snippet": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling",
-"tags": [
-"ai"
 ],
 "score": 62,
 "first_seen": "2026-11-14",
@@ -7700,6 +7583,43 @@
 "is_new": false
 },
 {
+"id": "42c10704257c",
+"title": "Financial Analyst",
+"company": "Zoox",
+"url": "https://jobs.lever.co/zoox/d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
+"source": "lever",
+"locations": [
+"Foster City, CA"
+],
+"primary_location": "Foster City, CA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 133000,
+"max": 183000,
+"source": "structured",
+"all": [
+[
+133000,
+183000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-22",
+"snippet": "Zoox’s Finance team is looking for a dynamic, experienced analyst to join our fast-paced and evolving business. The Finance team is responsible for managing day-to-day operations and stewarding the company transition from R&D and product development to operating and scaling a commercial service. We maintain short and long-term financial models, formulate financial statements and managerial reports, implement tools an",
+"tags": [
+"av"
+],
+"score": 62,
+"first_seen": "2026-12-23",
+"is_new": false
+},
+{
 "id": "b649e8489c9b",
 "title": "Associate Business Development Manager",
 "company": "Warner Bros. Discovery",
@@ -7858,40 +7778,6 @@
 ],
 "score": 60,
 "first_seen": "2026-11-30",
-"is_new": false
-},
-{
-"id": "36249530fe4c",
-"title": "Corporate Development",
-"company": "ElevenLabs",
-"url": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1",
-"source": "ashby",
-"locations": [
-"San Francisco",
-"United States"
-],
-"primary_location": "San Francisco",
-"buckets": [
-"bay",
-"remote"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-12-22",
-"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
-"tags": [
-"ai"
-],
-"score": 60,
-"first_seen": "2026-12-23",
 "is_new": false
 },
 {
@@ -8277,6 +8163,48 @@
 "snippet": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. Yo",
 "tags": [
 "consumer"
+],
+"score": 57,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "40b70ab634fa",
+"title": "Program Manager, Customer Education",
+"company": "Harvey",
+"url": "https://jobs.ashbyhq.com/harvey/8933bce6-f85b-4a74-9530-d5c8916af055",
+"source": "ashby",
+"locations": [
+"New York",
+"New York, New York",
+"San Francisco",
+"San Francisco, California"
+],
+"primary_location": "New York",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 120900,
+"max": 166200,
+"source": "structured",
+"all": [
+[
+120900,
+166200
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-14",
+"snippet": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling",
+"tags": [
+"ai"
 ],
 "score": 57,
 "first_seen": "2026-11-14",
@@ -8785,6 +8713,40 @@
 ],
 "score": 55,
 "first_seen": "2026-11-23",
+"is_new": false
+},
+{
+"id": "36249530fe4c",
+"title": "Corporate Development",
+"company": "ElevenLabs",
+"url": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1",
+"source": "ashby",
+"locations": [
+"San Francisco",
+"United States"
+],
+"primary_location": "San Francisco",
+"buckets": [
+"bay",
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": null,
+"posted": "2026-12-22",
+"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
+"tags": [
+"ai"
+],
+"score": 55,
+"first_seen": "2026-12-23",
 "is_new": false
 },
 {
@@ -9400,6 +9362,45 @@
 "is_new": false
 },
 {
+"id": "fc493048357d",
+"title": "Marketing Analytics Manager, Revenue Operations",
+"company": "Dropbox",
+"url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
+"source": "greenhouse",
+"locations": [
+"Canada",
+"Remote - Canada: Select locations",
+"US"
+],
+"primary_location": "US",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 130900,
+"max": 177100,
+"source": "parsed",
+"all": [
+[
+130900,
+177100
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-25",
+"snippet": "Role Description As the Marketing Operations Manager , you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff is",
+"tags": [
+"saas"
+],
+"score": 51,
+"first_seen": "2026-12-08",
+"is_new": false
+},
+{
 "id": "c2a6adb489c0",
 "title": "Marketing Analytics Manager, Revenue Operations",
 "company": "Dropbox",
@@ -9435,45 +9436,6 @@
 "years_min": null,
 "posted": "2026-11-25",
 "snippet": "Role Description As the Marketing Operations Manager, you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff iss",
-"tags": [
-"saas"
-],
-"score": 51,
-"first_seen": "2026-12-08",
-"is_new": false
-},
-{
-"id": "fc493048357d",
-"title": "Marketing Analytics Manager, Revenue Operations",
-"company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
-"source": "greenhouse",
-"locations": [
-"Canada",
-"Remote - Canada: Select locations",
-"US"
-],
-"primary_location": "US",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 130900,
-"max": 177100,
-"source": "parsed",
-"all": [
-[
-130900,
-177100
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-25",
-"snippet": "Role Description As the Marketing Operations Manager , you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff is",
 "tags": [
 "saas"
 ],
