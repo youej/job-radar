@@ -1,6 +1,6 @@
 window.JOB_RADAR_DATA = {
 "meta": {
-"generated_at": "2026-12-30T18:24:15Z",
+"generated_at": "2026-12-31T18:36:52Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,11 +8,11 @@ window.JOB_RADAR_DATA = {
 },
 "new_days": 3,
 "counts": {
-"total": 240,
-"nyc": 159,
-"bay": 118,
+"total": 239,
+"nyc": 158,
+"bay": 117,
 "remote": 57,
-"new": 3,
+"new": 2,
 "with_salary": 208
 },
 "sources": [
@@ -20,7 +20,7 @@ window.JOB_RADAR_DATA = {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 720,
+"raw": 717,
 "error": null,
 "secs": 1.8
 },
@@ -30,7 +30,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 197,
 "error": null,
-"secs": 0.9
+"secs": 1.0
 },
 {
 "company": "Figma",
@@ -38,15 +38,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 683,
+"raw": 682,
 "error": null,
-"secs": 3.2
+"secs": 2.7
 },
 {
 "company": "Coinbase",
@@ -60,7 +60,7 @@ window.JOB_RADAR_DATA = {
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 219,
+"raw": 216,
 "error": null,
 "secs": 0.8
 },
@@ -70,13 +70,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 87,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Lyft",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 156,
+"raw": 155,
 "error": null,
 "secs": 0.5
 },
@@ -86,15 +86,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 135,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 395,
+"raw": 393,
 "error": null,
-"secs": 2.3
+"secs": 2.6
 },
 {
 "company": "Instacart",
@@ -118,7 +118,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 167,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Duolingo",
@@ -126,7 +126,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Brex",
@@ -142,13 +142,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 123,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Affirm",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 197,
+"raw": 194,
 "error": null,
 "secs": 0.8
 },
@@ -166,7 +166,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 60,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Gusto",
@@ -180,9 +180,9 @@ window.JOB_RADAR_DATA = {
 "company": "Scale AI",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 151,
+"raw": 152,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Anthropic",
@@ -198,7 +198,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 875,
 "error": null,
-"secs": 5.6
+"secs": 5.5
 },
 {
 "company": "Datadog",
@@ -206,23 +206,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 373,
 "error": null,
-"secs": 2.0
+"secs": 2.4
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 432,
+"raw": 431,
 "error": null,
-"secs": 2.3
+"secs": 2.6
 },
 {
 "company": "Cloudflare",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 534,
+"raw": 531,
 "error": null,
-"secs": 5.2
+"secs": 4.4
 },
 {
 "company": "Twilio",
@@ -238,13 +238,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 307,
 "error": null,
-"secs": 1.9
+"secs": 2.6
 },
 {
 "company": "Squarespace",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 28,
+"raw": 27,
 "error": null,
 "secs": 0.1
 },
@@ -254,15 +254,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 55,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "Oscar Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 163,
+"raw": 167,
 "error": null,
-"secs": 0.9
+"secs": 1.3
 },
 {
 "company": "Flatiron Health",
@@ -278,7 +278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Zocdoc",
@@ -286,31 +286,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 87,
+"raw": 88,
 "error": null,
-"secs": 0.5
+"secs": 1.7
 },
 {
 "company": "Ro",
 "ats": "lever",
 "status": "ok",
-"raw": 49,
+"raw": 48,
 "error": null,
-"secs": 2.3
+"secs": 1.0
 },
 {
 "company": "NerdWallet",
 "ats": "ashby",
 "status": "ok",
-"raw": 16,
+"raw": 17,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Gemini",
@@ -324,33 +324,33 @@ window.JOB_RADAR_DATA = {
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 109,
+"raw": 112,
 "error": null,
-"secs": 1.6
+"secs": 1.4
 },
 {
 "company": "HubSpot",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 33,
+"raw": 32,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 291,
+"raw": 288,
 "error": null,
-"secs": 1.9
+"secs": 1.6
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 313,
+"raw": 304,
 "error": null,
-"secs": 2.2
+"secs": 2.3
 },
 {
 "company": "Nextdoor",
@@ -358,7 +358,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Thumbtack",
@@ -366,7 +366,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Faire",
@@ -374,23 +374,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 70,
 "error": null,
-"secs": 0.7
+"secs": 0.5
 },
 {
 "company": "Checkr",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 32,
+"raw": 31,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Amplitude",
 "ats": "ashby",
 "status": "ok",
-"raw": 50,
+"raw": 49,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Mixpanel",
@@ -398,31 +398,31 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Asana",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 117,
+"raw": 116,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 130,
+"raw": 125,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 290,
+"raw": 292,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Notion",
@@ -430,7 +430,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 174,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Calendly",
@@ -462,7 +462,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Vercel",
@@ -470,15 +470,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 81,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 244,
+"raw": 242,
 "error": null,
-"secs": 2.1
+"secs": 2.0
 },
 {
 "company": "Lattice",
@@ -486,7 +486,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Benchling",
@@ -494,7 +494,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Verkada",
@@ -502,23 +502,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 366,
 "error": null,
-"secs": 2.8
+"secs": 3.1
 },
 {
 "company": "Flexport",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 234,
+"raw": 236,
 "error": null,
-"secs": 1.1
+"secs": 1.9
 },
 {
 "company": "Sweetgreen",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 56,
+"raw": 57,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Glossier",
@@ -526,7 +526,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rent the Runway",
@@ -534,7 +534,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Stitch Fix",
@@ -564,9 +564,9 @@ window.JOB_RADAR_DATA = {
 "company": "Fivetran",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 170,
+"raw": 169,
 "error": null,
-"secs": 2.6
+"secs": 2.9
 },
 {
 "company": "Forter",
@@ -574,7 +574,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.5
 },
 {
 "company": "Clear Street",
@@ -582,7 +582,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.1
+"secs": 0.6
 },
 {
 "company": "Hudson River Trading",
@@ -590,15 +590,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 1.1
+"secs": 1.2
 },
 {
 "company": "Jane Street",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 212,
+"raw": 213,
 "error": null,
-"secs": 1.5
+"secs": 1.2
 },
 {
 "company": "Point72",
@@ -606,47 +606,47 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 200,
 "error": null,
-"secs": 1.8
+"secs": 0.9
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3630,
+"raw": 3653,
 "error": null,
-"secs": 8.4
+"secs": 8.0
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2640,
+"raw": 2637,
 "error": null,
-"secs": 8.7
+"secs": 8.4
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 121,
+"raw": 122,
 "error": null,
-"secs": 2.1
+"secs": 1.1
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 252,
+"raw": 251,
 "error": null,
-"secs": 2.3
+"secs": 2.2
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 296,
+"raw": 294,
 "error": null,
-"secs": 2.7
+"secs": 2.8
 },
 {
 "company": "Snyk",
@@ -654,7 +654,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "1Password",
@@ -662,7 +662,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 1.4
+"secs": 1.6
 },
 {
 "company": "Doximity",
@@ -676,15 +676,15 @@ window.JOB_RADAR_DATA = {
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 68,
+"raw": 66,
 "error": null,
-"secs": 0.8
+"secs": 0.6
 },
 {
 "company": "Oura",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 96,
+"raw": 97,
 "error": null,
 "secs": 1.3
 },
@@ -694,7 +694,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "BetterUp",
@@ -702,7 +702,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 8,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Calm",
@@ -726,7 +726,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 187,
 "error": null,
-"secs": 1.1
+"secs": 1.4
 },
 {
 "company": "Sentry",
@@ -734,7 +734,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "PagerDuty",
@@ -742,7 +742,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 0.7
+"secs": 1.0
 },
 {
 "company": "Snowflake",
@@ -750,7 +750,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 390,
 "error": null,
-"secs": 1.1
+"secs": 1.3
 },
 {
 "company": "Palantir",
@@ -758,7 +758,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 1.7
+"secs": 1.9
 },
 {
 "company": "Flock Safety",
@@ -766,15 +766,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Ramp",
 "ats": "ashby",
 "status": "ok",
-"raw": 176,
+"raw": 175,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Linear",
@@ -782,7 +782,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Vanta",
@@ -796,7 +796,7 @@ window.JOB_RADAR_DATA = {
 "company": "Perplexity",
 "ats": "ashby",
 "status": "ok",
-"raw": 153,
+"raw": 155,
 "error": null,
 "secs": 0.3
 },
@@ -804,9 +804,9 @@ window.JOB_RADAR_DATA = {
 "company": "ElevenLabs",
 "ats": "ashby",
 "status": "ok",
-"raw": 67,
+"raw": 66,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Replit",
@@ -814,7 +814,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Supabase",
@@ -822,13 +822,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "PostHog",
 "ats": "ashby",
 "status": "ok",
-"raw": 6,
+"raw": 7,
 "error": null,
 "secs": 0.0
 },
@@ -860,9 +860,9 @@ window.JOB_RADAR_DATA = {
 "company": "Harvey",
 "ats": "ashby",
 "status": "ok",
-"raw": 325,
+"raw": 324,
 "error": null,
-"secs": 0.9
+"secs": 1.0
 },
 {
 "company": "Cohere",
@@ -870,7 +870,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 139,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Writer",
@@ -902,7 +902,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 112,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Quora",
@@ -918,7 +918,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 35,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Zoox",
@@ -926,7 +926,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 284,
 "error": null,
-"secs": 1.2
+"secs": 23.5
 },
 {
 "company": "Nuro",
@@ -942,7 +942,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 2.3
+"secs": 0.5
 },
 {
 "company": "Gong",
@@ -950,7 +950,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Strava",
@@ -964,9 +964,9 @@ window.JOB_RADAR_DATA = {
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 172,
+"raw": 173,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Spotify",
@@ -974,7 +974,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.7
+"secs": 0.3
 },
 {
 "company": "Twitch",
@@ -982,7 +982,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Via",
@@ -990,7 +990,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 192,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Angi",
@@ -998,13 +998,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Rubrik",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 234,
+"raw": 239,
 "error": null,
 "secs": 0.8
 },
@@ -1012,7 +1012,7 @@ window.JOB_RADAR_DATA = {
 "company": "Wiz",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 78,
+"raw": 80,
 "error": null,
 "secs": 0.3
 },
@@ -1022,7 +1022,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Olo",
@@ -1030,7 +1030,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 1.0
+"secs": 0.2
 },
 {
 "company": "Yext",
@@ -1062,7 +1062,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Alma",
@@ -1078,15 +1078,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Lemonade",
 "ats": "ashby",
 "status": "ok",
-"raw": 57,
+"raw": 58,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Current",
@@ -1094,15 +1094,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Dataiku",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 33,
+"raw": 32,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Kalshi",
@@ -1110,7 +1110,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Polymarket",
@@ -1124,7 +1124,7 @@ window.JOB_RADAR_DATA = {
 "company": "Zip",
 "ats": "ashby",
 "status": "ok",
-"raw": 110,
+"raw": 111,
 "error": null,
 "secs": 0.2
 },
@@ -1132,7 +1132,7 @@ window.JOB_RADAR_DATA = {
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 231,
+"raw": 230,
 "error": null,
 "secs": 0.4
 },
@@ -1142,7 +1142,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rho",
@@ -1156,7 +1156,7 @@ window.JOB_RADAR_DATA = {
 "company": "Payoneer",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 104,
+"raw": 103,
 "error": null,
 "secs": 0.3
 },
@@ -1174,7 +1174,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Public",
@@ -1182,15 +1182,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Salesforce",
 "ats": "workday",
 "status": "ok",
-"raw": 6,
+"raw": 5,
 "error": null,
-"secs": 36.9
+"secs": 10.0
 },
 {
 "company": "Adobe",
@@ -1198,7 +1198,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 24.3
+"secs": 61.3
 },
 {
 "company": "NVIDIA",
@@ -1206,15 +1206,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 59,
 "error": null,
-"secs": 70.3
+"secs": 65.0
 },
 {
 "company": "PayPal",
 "ats": "workday",
 "status": "ok",
-"raw": 49,
+"raw": 48,
 "error": null,
-"secs": 56.4
+"secs": 56.2
 },
 {
 "company": "Capital One",
@@ -1222,7 +1222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 240.6
+"secs": 310.8
 },
 {
 "company": "Mastercard",
@@ -1230,7 +1230,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 100.9
+"secs": 93.1
 },
 {
 "company": "Disney",
@@ -1238,7 +1238,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 26.5
+"secs": 91.5
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1246,7 +1246,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 73.9
+"secs": 85.8
 },
 {
 "company": "Autodesk",
@@ -1254,23 +1254,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 59.1
+"secs": 64.3
 },
 {
 "company": "Workday",
 "ats": "workday",
 "status": "ok",
-"raw": 21,
+"raw": 19,
 "error": null,
-"secs": 107.5
+"secs": 93.1
 },
 {
 "company": "Zillow",
 "ats": "workday",
 "status": "ok",
-"raw": 21,
+"raw": 20,
 "error": null,
-"secs": 127.3
+"secs": 75.1
 },
 {
 "company": "BlackRock",
@@ -1278,7 +1278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 86.0
+"secs": 92.6
 },
 {
 "company": "Netflix",
@@ -1286,7 +1286,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 2.9
+"secs": 3.2
 },
 {
 "company": "Amazon",
@@ -1294,15 +1294,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 22.6
+"secs": 22.7
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 127,
+"raw": 126,
 "error": null,
-"secs": 103.0
+"secs": 100.3
 }
 ],
 "companies_tracked": 161
@@ -2139,13 +2139,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 112200,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+112200,
+165000
 ]
 ]
 },
@@ -2179,13 +2179,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 112200,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+112200,
+165000
 ]
 ]
 },
@@ -2219,13 +2219,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 112200,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+112200,
+165000
 ]
 ]
 },
@@ -2259,13 +2259,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 112200,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+112200,
+165000
 ]
 ]
 },
@@ -2298,13 +2298,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 105400,
-"max": 155000,
+"min": 112200,
+"max": 165000,
 "source": "parsed",
 "all": [
 [
-105400,
-155000
+112200,
+165000
 ]
 ]
 },
@@ -2364,58 +2364,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 78,
 "first_seen": "2026-12-15",
-"is_new": false
-},
-{
-"id": "6f1642dfbbde",
-"title": "Manager, Product Manager, Retail Bank Data",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager--Retail-Bank-Data_R1003781-1",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA",
-"Wilmington, DE"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-12-26",
-"snippet": "Manager, Product Manager, Retail Bank Data At Capital One, we believe great products begin with a deep understanding of our customers. From our earliest days, we pioneered the use of predictive modeling to individually personalize credit card offers, turning the entire industry on its head. As we’ve grown bigger, we’ve found more and more ways to use technology and face-to-face conversations to understand the human p",
-"tags": [
-"fintech"
-],
-"score": 78,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -2490,6 +2438,58 @@ window.JOB_RADAR_DATA = {
 "years_min": 3,
 "posted": "2026-12-29",
 "snippet": "Manager, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, c",
+"tags": [
+"fintech"
+],
+"score": 78,
+"first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "6f1642dfbbde",
+"title": "Manager, Product Manager, Retail Bank Data",
+"company": "Capital One",
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Manager--Retail-Bank-Data_R1003781-1",
+"source": "workday",
+"locations": [
+"McLean, VA",
+"New York, NY",
+"Richmond, VA",
+"Wilmington, DE"
+],
+"primary_location": "New York, NY",
+"buckets": [
+"nyc"
+],
+"role": "pm",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 179700,
+"max": 205100,
+"source": "parsed",
+"all": [
+[
+164800,
+188100
+],
+[
+179700,
+205100
+],
+[
+149800,
+171000
+],
+[
+149800,
+171000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-12-31",
+"snippet": "Manager, Product Manager, Retail Bank Data At Capital One, we believe great products begin with a deep understanding of our customers. From our earliest days, we pioneered the use of predictive modeling to individually personalize credit card offers, turning the entire industry on its head. As we’ve grown bigger, we’ve found more and more ways to use technology and face-to-face conversations to understand the human p",
 "tags": [
 "fintech"
 ],
@@ -3638,13 +3638,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 142800,
-"max": 210000,
+"min": 146200,
+"max": 215000,
 "source": "parsed",
 "all": [
 [
-142800,
-210000
+146200,
+215000
 ]
 ]
 },
@@ -4797,13 +4797,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 88400,
-"max": 130000,
+"min": 90000,
+"max": 132300,
 "source": "parsed",
 "all": [
 [
-88400,
-130000
+90000,
+132300
 ]
 ]
 },
@@ -4884,13 +4884,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 88400,
-"max": 130000,
+"min": 90000,
+"max": 132300,
 "source": "parsed",
 "all": [
 [
-88400,
-130000
+90000,
+132300
 ]
 ]
 },
@@ -6741,43 +6741,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "f83c47954bd9",
-"title": "Manager, Account Management - Digital Partnerships & Fintech",
-"company": "Mastercard",
-"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476",
-"source": "workday",
-"locations": [
-"Purchase, New York"
-],
-"primary_location": "Purchase, New York",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 145000,
-"max": 232000,
-"source": "parsed",
-"all": [
-[
-145000,
-232000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-23",
-"snippet": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence",
-"tags": [
-"fintech"
-],
-"score": 67,
-"first_seen": "2026-12-23",
-"is_new": false
-},
-{
 "id": "340d06d5d3df",
 "title": "Product Manager, Developer Ecosystem",
 "company": "Reddit",
@@ -6965,51 +6928,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "23e1f673fed4",
-"title": "Rotational Development Program",
-"company": "Flexport",
-"url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
-"source": "greenhouse",
-"locations": [
-"Chicago",
-"New York City",
-"San Francisco, California, United States"
-],
-"primary_location": "New York City",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": true,
-"salary": {
-"min": 109200,
-"max": 109200,
-"source": "parsed",
-"all": [
-[
-78000,
-78000
-],
-[
-109200,
-109200
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-23",
-"snippet": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise acr",
-"tags": [
-"logistics",
-"s&o"
-],
-"score": 65,
-"first_seen": "2026-11-15",
-"is_new": false
-},
-{
 "id": "cb5caba9125f",
 "title": "Strategic Finance Analyst II - AI & Data Systems",
 "company": "Snowflake",
@@ -7083,6 +7001,46 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 63,
 "first_seen": "2026-12-02",
+"is_new": false
+},
+{
+"id": "adcb80b562d9",
+"title": "Senior Associate, GTM Growth - Strategy and Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497577",
+"source": "greenhouse",
+"locations": [
+"San Francisco, CA",
+"United States - Remote"
+],
+"primary_location": "San Francisco, CA",
+"buckets": [
+"bay",
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 91800,
+"max": 135000,
+"source": "parsed",
+"all": [
+[
+91800,
+135000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-17",
+"snippet": "About the Team DoorDash Drive is looking for you to join as a Senior Associate for our GTM Growth team supporting new verticals. DoorDash Drive is our company's hyper-growth platform team serving restaurants, grocers and retailers across the United States, Canada and Australia. The GTM team is focused on getting merchants launched quickly and efficiently, setting both parties up for long term success, and growing our",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 63,
+"first_seen": "2026-12-17",
 "is_new": false
 },
 {
@@ -7308,6 +7266,46 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "45aca7483d8e",
+"title": "Senior Associate, Finance & Strategy - New Verticals, Retail",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434486",
+"source": "greenhouse",
+"locations": [
+"New York",
+"San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY"
+],
+"primary_location": "San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 108800,
+"max": 160000,
+"source": "parsed",
+"all": [
+[
+108800,
+160000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-01",
+"snippet": "About the Team The New Verticals Finance & Strategy team supports DoorDash’s expansion into categories beyond restaurants, which is a critical growth driver for the overall company. We enable our businesses to grow faster while becoming more profitable. We do this by creating quarterly and annual plans, holding our stakeholders accountable to goals, and providing strategic insights on our business to understand past ",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 62,
+"first_seen": "2026-12-02",
+"is_new": false
+},
+{
 "id": "3f1d4dc25476",
 "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
 "company": "DoorDash",
@@ -7326,13 +7324,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 142800,
-"max": 210000,
+"min": 146200,
+"max": 215000,
 "source": "parsed",
 "all": [
 [
-142800,
-210000
+146200,
+215000
 ]
 ]
 },
@@ -7620,6 +7618,43 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "f83c47954bd9",
+"title": "Manager, Account Management - Digital Partnerships & Fintech",
+"company": "Mastercard",
+"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476",
+"source": "workday",
+"locations": [
+"Purchase, New York"
+],
+"primary_location": "Purchase, New York",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 145000,
+"max": 232000,
+"source": "parsed",
+"all": [
+[
+145000,
+232000
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-23",
+"snippet": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence",
+"tags": [
+"fintech"
+],
+"score": 62,
+"first_seen": "2026-12-23",
+"is_new": false
+},
+{
 "id": "b649e8489c9b",
 "title": "Associate Business Development Manager",
 "company": "Warner Bros. Discovery",
@@ -7678,13 +7713,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": true,
 "salary": {
-"min": 74800,
-"max": 110000,
+"min": 78200,
+"max": 115000,
 "source": "parsed",
 "all": [
 [
-74800,
-110000
+78200,
+115000
 ]
 ]
 },
@@ -7697,6 +7732,46 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 60,
 "first_seen": "2026-11-15",
+"is_new": false
+},
+{
+"id": "37ef7f56c8f9",
+"title": "Senior Associate, Marketplace - Restaurant Growth Strategy & Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8367968",
+"source": "greenhouse",
+"locations": [
+"New York",
+"New York, NY; San Francisco, CA"
+],
+"primary_location": "New York, NY; San Francisco, CA",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 91800,
+"max": 135000,
+"source": "parsed",
+"all": [
+[
+91800,
+135000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-11-09",
+"snippet": "About the Team Our US Marketplace Strategy & Operations team is responsible for building, scaling and improving the way in which we provide Restaurant delivery. We build our restaurant selection, test 0 → 1 products to give merchants more opportunity to delight their consumers, and optimize ways to improve our marketplace to increase the return on investment our partners gain from partnering with DoorDash. This team ",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 60,
+"first_seen": "2026-11-14",
 "is_new": false
 },
 {
@@ -7778,6 +7853,51 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 60,
 "first_seen": "2026-11-30",
+"is_new": false
+},
+{
+"id": "23e1f673fed4",
+"title": "Rotational Development Program",
+"company": "Flexport",
+"url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
+"source": "greenhouse",
+"locations": [
+"Chicago",
+"New York City",
+"San Francisco, California, United States"
+],
+"primary_location": "New York City",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "strategy",
+"seniority": "entry",
+"program": true,
+"salary": {
+"min": 109200,
+"max": 109200,
+"source": "parsed",
+"all": [
+[
+78000,
+78000
+],
+[
+109200,
+109200
+]
+]
+},
+"years_min": null,
+"posted": "2026-12-23",
+"snippet": "About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise acr",
+"tags": [
+"logistics",
+"s&o"
+],
+"score": 60,
+"first_seen": "2026-11-15",
 "is_new": false
 },
 {
@@ -8483,7 +8603,7 @@ window.JOB_RADAR_DATA = {
 "id": "9ad753d617b2",
 "title": "Program Manager, Prohibited & Regulated Content",
 "company": "SpaceX",
-"url": "https://boards.greenhouse.io/spacex/jobs/8955967002?gh_jid=8955967002",
+"url": "https://boards.greenhouse.io/spacex/jobs/8946377002?gh_jid=8946377002",
 "source": "greenhouse",
 "locations": [
 "Austin, TX",
@@ -8514,46 +8634,6 @@ window.JOB_RADAR_DATA = {
 "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack:",
 "tags": [
 "aerospace"
-],
-"score": 56,
-"first_seen": "2026-12-02",
-"is_new": false
-},
-{
-"id": "45aca7483d8e",
-"title": "Senior Associate, Finance & Strategy - New Verticals, Retail",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434486",
-"source": "greenhouse",
-"locations": [
-"New York",
-"San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY"
-],
-"primary_location": "San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago, IL; New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 104700,
-"max": 154000,
-"source": "parsed",
-"all": [
-[
-104700,
-154000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-01",
-"snippet": "About the Team The New Verticals Finance & Strategy team supports DoorDash’s expansion into categories beyond restaurants, which is a critical growth driver for the overall company. We enable our businesses to grow faster while becoming more profitable. We do this by creating quarterly and annual plans, holding our stakeholders accountable to goals, and providing strategic insights on our business to understand past ",
-"tags": [
-"consumer",
-"s&o"
 ],
 "score": 56,
 "first_seen": "2026-12-02",
@@ -9949,114 +10029,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "76fb3d8520a1",
-"title": "Strategic Partnerships Manager",
-"company": "Cloudflare",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252",
-"source": "greenhouse",
-"locations": [
-"Austin, TX",
-"Hybrid",
-"New York, NY",
-"San Francisco, CA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": 3,
-"posted": "2026-12-21",
-"snippet": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code",
-"tags": [
-"saas"
-],
-"score": 45,
-"first_seen": "2026-12-21",
-"is_new": false
-},
-{
-"id": "13fa71719829",
-"title": "Strategic Finance Senior Associate",
-"company": "Faire",
-"url": "https://boards.greenhouse.io/faire/jobs/8999409002?gh_jid=8999409002",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA"
-],
-"primary_location": "San Francisco, CA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": 4,
-"posted": "2026-12-23",
-"snippet": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite ",
-"tags": [
-"marketplace"
-],
-"score": 45,
-"first_seen": "2026-12-24",
-"is_new": false
-},
-{
-"id": "090aa26d483a",
-"title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311",
-"source": "greenhouse",
-"locations": [
-"Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
-"San Francisco, CA"
-],
-"primary_location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 72000,
-"max": 105900,
-"source": "parsed",
-"all": [
-[
-72000,
-105900
-]
-]
-},
-"years_min": 4,
-"posted": "2026-12-23",
-"snippet": "About the Team Our DashMart Strategy & Operations team is re-inventing the way consumers think about grocery and convenience delivery through both our first-party and third-party operations businesses. DashMarts are our first-party offering designed to provide on-demand deliveries by selling household essentials, groceries, brand-name favorites, local favorites and so much more. The end to end DashMart experience is ",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 44,
-"first_seen": "2026-12-23",
-"is_new": false
-},
-{
 "id": "ac6ffe84aac1",
 "title": "Strategic Finance Manager",
 "company": "Maven Clinic",
@@ -10290,13 +10262,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "entry",
 "program": false,
 "salary": {
-"min": 71400,
-"max": 105000,
+"min": 74800,
+"max": 110000,
 "source": "parsed",
 "all": [
 [
-71400,
-105000
+74800,
+110000
 ]
 ]
 },
@@ -10442,7 +10414,79 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 42,
 "first_seen": "2026-12-28",
-"is_new": true
+"is_new": false
+},
+{
+"id": "13fa71719829",
+"title": "Strategic Finance Senior Associate",
+"company": "Faire",
+"url": "https://boards.greenhouse.io/faire/jobs/8999409002?gh_jid=8999409002",
+"source": "greenhouse",
+"locations": [
+"San Francisco, CA"
+],
+"primary_location": "San Francisco, CA",
+"buckets": [
+"bay"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": 4,
+"posted": "2026-12-23",
+"snippet": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite ",
+"tags": [
+"marketplace"
+],
+"score": 40,
+"first_seen": "2026-12-24",
+"is_new": false
+},
+{
+"id": "090aa26d483a",
+"title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
+"company": "DoorDash",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311",
+"source": "greenhouse",
+"locations": [
+"Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+"San Francisco, CA"
+],
+"primary_location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 74800,
+"max": 110000,
+"source": "parsed",
+"all": [
+[
+74800,
+110000
+]
+]
+},
+"years_min": 4,
+"posted": "2026-12-23",
+"snippet": "About the Team Our DashMart Strategy & Operations team is re-inventing the way consumers think about grocery and convenience delivery through both our first-party and third-party operations businesses. DashMarts are our first-party offering designed to provide on-demand deliveries by selling household essentials, groceries, brand-name favorites, local favorites and so much more. The end to end DashMart experience is ",
+"tags": [
+"consumer",
+"s&o"
+],
+"score": 39,
+"first_seen": "2026-12-23",
+"is_new": false
 },
 {
 "id": "a5ce2ad9332c",
@@ -10593,86 +10637,6 @@ window.JOB_RADAR_DATA = {
 "hardware"
 ],
 "score": 37,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "adcb80b562d9",
-"title": "Senior Associate, GTM Growth - Strategy and Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497577",
-"source": "greenhouse",
-"locations": [
-"San Francisco, CA",
-"United States - Remote"
-],
-"primary_location": "San Francisco, CA",
-"buckets": [
-"bay",
-"remote"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 87000,
-"max": 128000,
-"source": "parsed",
-"all": [
-[
-87000,
-128000
-]
-]
-},
-"years_min": null,
-"posted": "2026-12-17",
-"snippet": "About the Team DoorDash Drive is looking for you to join as a Senior Associate for our GTM Growth team supporting new verticals. DoorDash Drive is our company's hyper-growth platform team serving restaurants, grocers and retailers across the United States, Canada and Australia. The GTM team is focused on getting merchants launched quickly and efficiently, setting both parties up for long term success, and growing our",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 37,
-"first_seen": "2026-12-17",
-"is_new": false
-},
-{
-"id": "37ef7f56c8f9",
-"title": "Senior Associate, Marketplace - Restaurant Growth Strategy & Operations",
-"company": "DoorDash",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8367968",
-"source": "greenhouse",
-"locations": [
-"New York",
-"New York, NY; San Francisco, CA"
-],
-"primary_location": "New York, NY; San Francisco, CA",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 87000,
-"max": 128000,
-"source": "parsed",
-"all": [
-[
-87000,
-128000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-09",
-"snippet": "About the Team Our US Marketplace Strategy & Operations team is responsible for building, scaling and improving the way in which we provide Restaurant delivery. We build our restaurant selection, test 0 → 1 products to give merchants more opportunity to delight their consumers, and optimize ways to improve our marketplace to increase the return on investment our partners gain from partnering with DoorDash. This team ",
-"tags": [
-"consumer",
-"s&o"
-],
-"score": 34,
 "first_seen": "2026-11-14",
 "is_new": false
 },
