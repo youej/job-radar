@@ -1,6 +1,6 @@
 window.JOB_RADAR_DATA = {
 "meta": {
-"generated_at": "2026-12-31T18:36:52Z",
+"generated_at": "2027-01-01T18:51:08Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,12 +8,12 @@ window.JOB_RADAR_DATA = {
 },
 "new_days": 3,
 "counts": {
-"total": 239,
+"total": 238,
 "nyc": 158,
-"bay": 117,
-"remote": 57,
+"bay": 116,
+"remote": 58,
 "new": 2,
-"with_salary": 208
+"with_salary": 207
 },
 "sources": [
 {
@@ -22,7 +22,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 717,
 "error": null,
-"secs": 1.8
+"secs": 2.1
 },
 {
 "company": "Airbnb",
@@ -30,7 +30,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 197,
 "error": null,
-"secs": 1.0
+"secs": 1.1
 },
 {
 "company": "Figma",
@@ -38,15 +38,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Databricks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 682,
+"raw": 683,
 "error": null,
-"secs": 2.7
+"secs": 4.0
 },
 {
 "company": "Coinbase",
@@ -54,23 +54,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 211,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 216,
+"raw": 200,
 "error": null,
-"secs": 0.8
+"secs": 0.9
 },
 {
 "company": "Dropbox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 87,
+"raw": 88,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Lyft",
@@ -84,17 +84,17 @@ window.JOB_RADAR_DATA = {
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 135,
+"raw": 136,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "DoorDash",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 393,
+"raw": 394,
 "error": null,
-"secs": 2.6
+"secs": 2.8
 },
 {
 "company": "Instacart",
@@ -110,7 +110,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Reddit",
@@ -118,7 +118,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 167,
 "error": null,
-"secs": 0.9
+"secs": 1.1
 },
 {
 "company": "Duolingo",
@@ -126,7 +126,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Brex",
@@ -134,7 +134,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 283,
 "error": null,
-"secs": 1.1
+"secs": 1.4
 },
 {
 "company": "Plaid",
@@ -142,7 +142,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 123,
 "error": null,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Affirm",
@@ -150,7 +150,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 194,
 "error": null,
-"secs": 0.8
+"secs": 1.0
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Carta",
@@ -166,7 +166,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 60,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Gusto",
@@ -182,15 +182,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.7
+"secs": 0.8
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 735,
+"raw": 736,
 "error": null,
-"secs": 4.8
+"secs": 6.8
 },
 {
 "company": "OpenAI",
@@ -198,7 +198,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 875,
 "error": null,
-"secs": 5.5
+"secs": 6.8
 },
 {
 "company": "Datadog",
@@ -206,15 +206,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 373,
 "error": null,
-"secs": 2.4
+"secs": 2.0
 },
 {
 "company": "MongoDB",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 431,
+"raw": 426,
 "error": null,
-"secs": 2.6
+"secs": 2.8
 },
 {
 "company": "Cloudflare",
@@ -222,7 +222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 531,
 "error": null,
-"secs": 4.4
+"secs": 5.0
 },
 {
 "company": "Twilio",
@@ -230,15 +230,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Okta",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 307,
+"raw": 306,
 "error": null,
-"secs": 2.6
+"secs": 2.2
 },
 {
 "company": "Squarespace",
@@ -246,13 +246,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Peloton",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 55,
+"raw": 56,
 "error": null,
 "secs": 0.5
 },
@@ -260,7 +260,7 @@ window.JOB_RADAR_DATA = {
 "company": "Oscar Health",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 167,
+"raw": 166,
 "error": null,
 "secs": 1.3
 },
@@ -270,7 +270,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Betterment",
@@ -286,15 +286,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Justworks",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 88,
+"raw": 89,
 "error": null,
-"secs": 1.7
+"secs": 1.5
 },
 {
 "company": "Ro",
@@ -302,13 +302,13 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "NerdWallet",
 "ats": "ashby",
 "status": "ok",
-"raw": 17,
+"raw": 19,
 "error": null,
 "secs": 0.3
 },
@@ -324,9 +324,9 @@ window.JOB_RADAR_DATA = {
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 112,
+"raw": 111,
 "error": null,
-"secs": 1.4
+"secs": 1.8
 },
 {
 "company": "HubSpot",
@@ -334,23 +334,23 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.5
+"secs": 1.0
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 288,
+"raw": 283,
 "error": null,
-"secs": 1.6
+"secs": 2.5
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 304,
+"raw": 306,
 "error": null,
-"secs": 2.3
+"secs": 3.3
 },
 {
 "company": "Nextdoor",
@@ -358,7 +358,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Thumbtack",
@@ -374,7 +374,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 70,
 "error": null,
-"secs": 0.5
+"secs": 0.9
 },
 {
 "company": "Checkr",
@@ -382,15 +382,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "Amplitude",
 "ats": "ashby",
 "status": "ok",
-"raw": 49,
+"raw": 50,
 "error": null,
-"secs": 0.3
+"secs": 0.9
 },
 {
 "company": "Mixpanel",
@@ -398,7 +398,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "Asana",
@@ -406,15 +406,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 116,
 "error": null,
-"secs": 0.4
+"secs": 0.9
 },
 {
 "company": "Box",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 125,
+"raw": 126,
 "error": null,
-"secs": 0.5
+"secs": 1.0
 },
 {
 "company": "Waymo",
@@ -422,7 +422,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 292,
 "error": null,
-"secs": 0.6
+"secs": 1.1
 },
 {
 "company": "Notion",
@@ -430,7 +430,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 174,
 "error": null,
-"secs": 0.6
+"secs": 1.0
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Calendly",
@@ -454,7 +454,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Mercury",
@@ -462,15 +462,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Vercel",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 81,
+"raw": 80,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "GitLab",
@@ -478,7 +478,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 242,
 "error": null,
-"secs": 2.0
+"secs": 2.1
 },
 {
 "company": "Lattice",
@@ -486,7 +486,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Benchling",
@@ -494,7 +494,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Verkada",
@@ -502,7 +502,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 366,
 "error": null,
-"secs": 3.1
+"secs": 3.7
 },
 {
 "company": "Flexport",
@@ -510,7 +510,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 236,
 "error": null,
-"secs": 1.9
+"secs": 2.2
 },
 {
 "company": "Sweetgreen",
@@ -518,15 +518,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 57,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "Glossier",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 11,
+"raw": 10,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Rent the Runway",
@@ -534,7 +534,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Stitch Fix",
@@ -574,7 +574,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.5
+"secs": 0.1
 },
 {
 "company": "Clear Street",
@@ -582,7 +582,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 28,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Hudson River Trading",
@@ -590,7 +590,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "Jane Street",
@@ -598,7 +598,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 213,
 "error": null,
-"secs": 1.2
+"secs": 0.8
 },
 {
 "company": "Point72",
@@ -612,47 +612,47 @@ window.JOB_RADAR_DATA = {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3653,
+"raw": 3652,
 "error": null,
-"secs": 8.0
+"secs": 10.4
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2637,
+"raw": 2638,
 "error": null,
-"secs": 8.4
+"secs": 10.6
 },
 {
 "company": "The New York Times",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 122,
+"raw": 121,
 "error": null,
-"secs": 1.1
+"secs": 1.9
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 251,
+"raw": 250,
 "error": null,
-"secs": 2.2
+"secs": 3.0
 },
 {
 "company": "Elastic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 294,
+"raw": 293,
 "error": null,
-"secs": 2.8
+"secs": 4.1
 },
 {
 "company": "Snyk",
 "ats": "ashby",
 "status": "ok",
-"raw": 31,
+"raw": 32,
 "error": null,
 "secs": 0.5
 },
@@ -662,7 +662,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 1.6
+"secs": 1.8
 },
 {
 "company": "Doximity",
@@ -670,7 +670,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "WHOOP",
@@ -678,7 +678,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 66,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Oura",
@@ -686,7 +686,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 97,
 "error": null,
-"secs": 1.3
+"secs": 1.5
 },
 {
 "company": "Compass",
@@ -694,7 +694,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.8
+"secs": 1.2
 },
 {
 "company": "BetterUp",
@@ -726,7 +726,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 187,
 "error": null,
-"secs": 1.4
+"secs": 1.9
 },
 {
 "company": "Sentry",
@@ -734,7 +734,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.3
+"secs": 0.8
 },
 {
 "company": "PagerDuty",
@@ -742,7 +742,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 1.0
+"secs": 1.1
 },
 {
 "company": "Snowflake",
@@ -750,7 +750,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 390,
 "error": null,
-"secs": 1.3
+"secs": 1.7
 },
 {
 "company": "Palantir",
@@ -758,7 +758,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 1.9
+"secs": 2.3
 },
 {
 "company": "Flock Safety",
@@ -766,7 +766,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Ramp",
@@ -774,7 +774,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 175,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Linear",
@@ -782,7 +782,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Vanta",
@@ -790,7 +790,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 37,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Perplexity",
@@ -798,15 +798,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 155,
 "error": null,
-"secs": 0.3
+"secs": 0.7
 },
 {
 "company": "ElevenLabs",
 "ats": "ashby",
 "status": "ok",
-"raw": 66,
+"raw": 63,
 "error": null,
-"secs": 0.4
+"secs": 0.6
 },
 {
 "company": "Replit",
@@ -814,7 +814,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Supabase",
@@ -822,7 +822,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "PostHog",
@@ -830,7 +830,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Modal",
@@ -846,7 +846,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 40,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Sierra",
@@ -854,7 +854,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Harvey",
@@ -862,7 +862,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 324,
 "error": null,
-"secs": 1.0
+"secs": 1.1
 },
 {
 "company": "Cohere",
@@ -870,7 +870,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 139,
 "error": null,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Writer",
@@ -878,7 +878,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Hebbia",
@@ -900,9 +900,9 @@ window.JOB_RADAR_DATA = {
 "company": "Glean",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 112,
+"raw": 111,
 "error": null,
-"secs": 0.6
+"secs": 1.1
 },
 {
 "company": "Quora",
@@ -910,7 +910,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Attentive",
@@ -926,7 +926,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 284,
 "error": null,
-"secs": 23.5
+"secs": 1.3
 },
 {
 "company": "Nuro",
@@ -934,7 +934,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.4
+"secs": 0.5
 },
 {
 "company": "Wealthfront",
@@ -942,7 +942,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Gong",
@@ -950,7 +950,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.2
+"secs": 0.5
 },
 {
 "company": "Strava",
@@ -958,15 +958,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 30,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 173,
+"raw": 172,
 "error": null,
-"secs": 0.8
+"secs": 1.2
 },
 {
 "company": "Spotify",
@@ -974,7 +974,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.3
+"secs": 0.6
 },
 {
 "company": "Twitch",
@@ -982,7 +982,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Via",
@@ -990,7 +990,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 192,
 "error": null,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Angi",
@@ -998,7 +998,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Rubrik",
@@ -1006,7 +1006,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 239,
 "error": null,
-"secs": 0.8
+"secs": 1.2
 },
 {
 "company": "Wiz",
@@ -1014,7 +1014,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 80,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Alloy",
@@ -1030,7 +1030,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.2
+"secs": 0.6
 },
 {
 "company": "Yext",
@@ -1038,7 +1038,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Taboola",
@@ -1046,7 +1046,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Maven Clinic",
@@ -1054,7 +1054,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Headway",
@@ -1062,7 +1062,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Alma",
@@ -1078,7 +1078,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.3
+"secs": 0.0
 },
 {
 "company": "Lemonade",
@@ -1086,7 +1086,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 58,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Current",
@@ -1102,7 +1102,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Kalshi",
@@ -1110,7 +1110,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Polymarket",
@@ -1132,9 +1132,9 @@ window.JOB_RADAR_DATA = {
 "company": "Navan",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 230,
+"raw": 227,
 "error": null,
-"secs": 0.4
+"secs": 0.7
 },
 {
 "company": "Komodo Health",
@@ -1142,7 +1142,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Rho",
@@ -1150,7 +1150,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Payoneer",
@@ -1158,7 +1158,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 103,
 "error": null,
-"secs": 0.3
+"secs": 0.5
 },
 {
 "company": "Ridgeline",
@@ -1190,7 +1190,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 10.0
+"secs": 9.6
 },
 {
 "company": "Adobe",
@@ -1198,7 +1198,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 61.3
+"secs": 22.5
 },
 {
 "company": "NVIDIA",
@@ -1206,7 +1206,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 59,
 "error": null,
-"secs": 65.0
+"secs": 55.2
 },
 {
 "company": "PayPal",
@@ -1214,7 +1214,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 56.2
+"secs": 109.0
 },
 {
 "company": "Capital One",
@@ -1222,7 +1222,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 310.8
+"secs": 248.9
 },
 {
 "company": "Mastercard",
@@ -1230,7 +1230,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 93.1
+"secs": 92.7
 },
 {
 "company": "Disney",
@@ -1238,7 +1238,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 91.5
+"secs": 11.6
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1246,7 +1246,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 85.8
+"secs": 90.5
 },
 {
 "company": "Autodesk",
@@ -1254,7 +1254,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 64.3
+"secs": 95.6
 },
 {
 "company": "Workday",
@@ -1262,7 +1262,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 93.1
+"secs": 56.9
 },
 {
 "company": "Zillow",
@@ -1270,7 +1270,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 75.1
+"secs": 75.2
 },
 {
 "company": "BlackRock",
@@ -1278,7 +1278,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 92.6
+"secs": 23.7
 },
 {
 "company": "Netflix",
@@ -1286,7 +1286,7 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 3.2
+"secs": 2.2
 },
 {
 "company": "Amazon",
@@ -1294,15 +1294,15 @@ window.JOB_RADAR_DATA = {
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 22.7
+"secs": 22.0
 },
 {
 "company": "Google",
 "ats": "google",
 "status": "ok",
-"raw": 126,
+"raw": 123,
 "error": null,
-"secs": 100.3
+"secs": 103.0
 }
 ],
 "companies_tracked": 161
@@ -2396,7 +2396,7 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 78,
 "first_seen": "2026-12-29",
-"is_new": true
+"is_new": false
 },
 {
 "id": "5e65e36d5d49",
@@ -3428,46 +3428,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 74,
 "first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "04b2915561db",
-"title": "GTM Strategy & Operations - Strategic Planning",
-"company": "Anthropic",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5481842008",
-"source": "greenhouse",
-"locations": [
-"New York City, NY",
-"New York City, NY; San Francisco, CA | New York City, NY",
-"San Francisco, CA"
-],
-"primary_location": "New York City, NY; San Francisco, CA | New York City, NY",
-"buckets": [
-"bay",
-"nyc"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 190000,
-"max": 270000,
-"source": "parsed",
-"all": [
-[
-190000,
-270000
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-16",
-"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's go-to-market organization is growing quickly, and every",
-"tags": [
-"ai"
-],
-"score": 74,
-"first_seen": "2026-11-16",
 "is_new": false
 },
 {
@@ -5772,6 +5732,46 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
+"id": "04b2915561db",
+"title": "GTM Strategy & Operations - Strategic Planning",
+"company": "Anthropic",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5481842008",
+"source": "greenhouse",
+"locations": [
+"New York City, NY",
+"New York City, NY; San Francisco, CA | New York City, NY",
+"San Francisco, CA"
+],
+"primary_location": "New York City, NY; San Francisco, CA | New York City, NY",
+"buckets": [
+"bay",
+"nyc"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 190000,
+"max": 270000,
+"source": "parsed",
+"all": [
+[
+190000,
+270000
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-16",
+"snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's go-to-market organization is growing quickly, and every",
+"tags": [
+"ai"
+],
+"score": 69,
+"first_seen": "2026-11-16",
+"is_new": false
+},
+{
 "id": "e9a21d822acf",
 "title": "Senior Associate, Corporate Development",
 "company": "DoorDash",
@@ -7116,44 +7116,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "9550ec9998f4",
-"title": "Revenue Operations",
-"company": "Modal",
-"url": "https://jobs.ashbyhq.com/modal/0656b9d5-fea1-4838-a291-8e5316058319",
-"source": "ashby",
-"locations": [
-"New York",
-"new york, new york"
-],
-"primary_location": "New York",
-"buckets": [
-"nyc"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 180000,
-"max": 200000,
-"source": "structured",
-"all": [
-[
-180000,
-200000
-]
-]
-},
-"years_min": null,
-"posted": "2026-11-16",
-"snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now. ",
-"tags": [
-"ai"
-],
-"score": 62,
-"first_seen": "2026-11-16",
-"is_new": false
-},
-{
 "id": "f277f66608a2",
 "title": "Program Manager, Cloud Partners",
 "company": "Anthropic",
@@ -7655,44 +7617,53 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "b649e8489c9b",
-"title": "Associate Business Development Manager",
-"company": "Warner Bros. Discovery",
-"url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Associate-Business-Development-Manager_R000107776-1",
-"source": "workday",
+"id": "76601dc39e29",
+"title": "Revenue Operations Manager",
+"company": "Databricks",
+"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002",
+"source": "greenhouse",
 "locations": [
-"DC Washington 820 1st Street NE",
-"GA Atlanta 1050 Techwood Drive NW",
-"Hybrid",
-"NY New York 30 Hudson Yards"
+"Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
+"Remote - California",
+"San Francisco, California",
+"West Coast - United States"
 ],
-"primary_location": "NY New York 30 Hudson Yards",
+"primary_location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
 "buckets": [
-"nyc"
+"bay",
+"remote"
 ],
 "role": "adjacent",
-"seniority": "entry",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 77000,
-"max": 143000,
+"min": 144700,
+"max": 199000,
 "source": "parsed",
 "all": [
 [
-77000,
-143000
+144700,
+199000
+],
+[
+130200,
+179100
+],
+[
+123000,
+169200
 ]
 ]
 },
-"years_min": 3,
-"posted": "2026-11-16",
-"snippet": "Storytelling is, and will always be, the heart of what we do at Skydance. Our vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled. Here, yo",
+"years_min": null,
+"posted": "2026-12-31",
+"snippet": "GAQ128R99 Databricks sells through every major cloud provider, including Microsoft Azure, AWS and Google Cloud, and these cloud and marketplace channels drive a large and growing share of our consumption revenue. Our single cloud approach has shifted to a cloud agnostic framework as customers are signing Universal Commitment contracts, which let them use one commitment across all clouds. We're hiring a Revenue Operat",
 "tags": [
-"media"
+"data"
 ],
-"score": 61,
-"first_seen": "2026-11-16",
-"is_new": false
+"score": 62,
+"first_seen": "2027-01-01",
+"is_new": true
 },
 {
 "id": "4e73092023ca",
@@ -8171,52 +8142,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "4305a6572352",
-"title": "Revenue Operations Manager",
-"company": "Databricks",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922724002",
-"source": "greenhouse",
-"locations": [
-"San Francisco, California",
-"West Coast - United States"
-],
-"primary_location": "San Francisco, California",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 144700,
-"max": 199000,
-"source": "parsed",
-"all": [
-[
-144700,
-199000
-],
-[
-130200,
-179100
-],
-[
-123000,
-169200
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-11",
-"snippet": "About the role Databricks bills customers on usage. Every month, millions of usage records turn into commit drawdowns, invoices and revenue. The Revenue Operations team within Order to Cash organization makes sure that happens accurately and on time. We’re hiring a Revenue Operations Manager to oversee usage operations and improve how contracts move from booking to invoicing. A key focus is Universal Commitment, our ",
-"tags": [
-"data"
-],
-"score": 57,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "a4e4d9a2cdc3",
 "title": "Product Manager, Consumer Bank Network",
 "company": "Stripe",
@@ -8328,6 +8253,44 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 57,
 "first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "9550ec9998f4",
+"title": "Revenue Operations",
+"company": "Modal",
+"url": "https://jobs.ashbyhq.com/modal/0656b9d5-fea1-4838-a291-8e5316058319",
+"source": "ashby",
+"locations": [
+"New York",
+"new york, new york"
+],
+"primary_location": "New York",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 180000,
+"max": 200000,
+"source": "structured",
+"all": [
+[
+180000,
+200000
+]
+]
+},
+"years_min": null,
+"posted": "2026-11-16",
+"snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now. ",
+"tags": [
+"ai"
+],
+"score": 57,
+"first_seen": "2026-11-16",
 "is_new": false
 },
 {
@@ -8597,6 +8560,46 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 57,
 "first_seen": "2026-12-16",
+"is_new": false
+},
+{
+"id": "b649e8489c9b",
+"title": "Associate Business Development Manager",
+"company": "Warner Bros. Discovery",
+"url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Associate-Business-Development-Manager_R000107776-1",
+"source": "workday",
+"locations": [
+"DC Washington 820 1st Street NE",
+"GA Atlanta 1050 Techwood Drive NW",
+"Hybrid",
+"NY New York 30 Hudson Yards"
+],
+"primary_location": "NY New York 30 Hudson Yards",
+"buckets": [
+"nyc"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 77000,
+"max": 143000,
+"source": "parsed",
+"all": [
+[
+77000,
+143000
+]
+]
+},
+"years_min": 3,
+"posted": "2026-11-16",
+"snippet": "Storytelling is, and will always be, the heart of what we do at Skydance. Our vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled. Here, yo",
+"tags": [
+"media"
+],
+"score": 56,
+"first_seen": "2026-11-16",
 "is_new": false
 },
 {
@@ -9502,13 +9505,13 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 130900,
-"max": 177100,
+"min": 134700,
+"max": 182300,
 "source": "parsed",
 "all": [
 [
-130900,
-177100
+134700,
+182300
 ]
 ]
 },
@@ -9541,17 +9544,17 @@ window.JOB_RADAR_DATA = {
 "seniority": "mid",
 "program": false,
 "salary": {
-"min": 152200,
-"max": 206000,
+"min": 156500,
+"max": 211700,
 "source": "parsed",
 "all": [
 [
-152200,
-206000
+156500,
+211700
 ],
 [
-135300,
-183100
+139100,
+188100
 ]
 ]
 },
@@ -9718,44 +9721,6 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "009996348f85",
-"title": "Marketing Manager, Global Scaled Agency, Third-Party Marketing",
-"company": "Google",
-"url": "https://www.google.com/about/careers/applications/jobs/results/133273884563514054-marketing-manager-global-scaled-agency-thirdparty-marketing",
-"source": "google",
-"locations": [
-"Mountain View, CA, USA",
-"San Francisco, CA, USA"
-],
-"primary_location": "San Francisco, CA, USA",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 116000,
-"max": 166000,
-"source": "parsed",
-"all": [
-[
-116000,
-166000
-]
-]
-},
-"years_min": 4,
-"posted": null,
-"snippet": "m the following: San Francisco, CA, USA; Mountain View, CA, USA . Minimum qualifications: Bachelor's degree or equivalent practical experience. 4 years of experience in partner marketing, B2B marketing, digital media, or advertising technology. Experience executing marketing programs, multi-channel campaigns, or go-to-market initiatives. Experience managing cross-functional projects and work streams with internal and",
-"tags": [
-"bigtech"
-],
-"score": 48,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "440397a8db97",
 "title": "Strategic Partner Development Senior Associate, Android, Telco",
 "company": "Google",
@@ -9824,44 +9789,6 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 48,
 "first_seen": "2026-11-14",
-"is_new": false
-},
-{
-"id": "37bb2391e0cc",
-"title": "Revenue Marketing Manager",
-"company": "MongoDB",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8367109",
-"source": "greenhouse",
-"locations": [
-"San Francisco",
-"San Francisco "
-],
-"primary_location": "San Francisco",
-"buckets": [
-"bay"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 104000,
-"max": 181500,
-"source": "parsed",
-"all": [
-[
-104000,
-181500
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-16",
-"snippet": "Regional Revenue Marketing Manager The Regional Revenue Marketing Manager will help drive account expansion and deal acceleration through integrated regional marketing programs, with Sales as a primary stakeholder. As a key marketing partner for assigned AMER markets, you’ll collaborate with sales and marketing to build and execute programs that engage decision makers, advance buying committees, accelerate the sales ",
-"tags": [
-"saas"
-],
-"score": 48,
-"first_seen": "2026-11-16",
 "is_new": false
 },
 {
@@ -10205,39 +10132,38 @@ window.JOB_RADAR_DATA = {
 "is_new": false
 },
 {
-"id": "9ecfa863cbf8",
-"title": "Strategic Finance Associate",
-"company": "Maven Clinic",
-"url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8945207002",
+"id": "37bb2391e0cc",
+"title": "Revenue Marketing Manager",
+"company": "MongoDB",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8367109",
 "source": "greenhouse",
 "locations": [
-"New York, New York, United States",
-"Remote"
+"San Francisco",
+"San Francisco "
 ],
-"primary_location": "New York, New York, United States",
+"primary_location": "San Francisco",
 "buckets": [
-"nyc",
-"remote"
+"bay"
 ],
 "role": "adjacent",
-"seniority": "entry",
+"seniority": "mid",
 "program": false,
 "salary": {
-"min": 94000,
-"max": 110000,
+"min": 104000,
+"max": 181500,
 "source": "parsed",
 "all": [
 [
-94000,
-110000
+104000,
+181500
 ]
 ]
 },
-"years_min": 2,
+"years_min": 3,
 "posted": "2026-11-16",
-"snippet": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical o",
+"snippet": "Regional Revenue Marketing Manager The Regional Revenue Marketing Manager will help drive account expansion and deal acceleration through integrated regional marketing programs, with Sales as a primary stakeholder. As a key marketing partner for assigned AMER markets, you’ll collaborate with sales and marketing to build and execute programs that engage decision makers, advance buying committees, accelerate the sales ",
 "tags": [
-"health"
+"saas"
 ],
 "score": 43,
 "first_seen": "2026-11-16",
@@ -10486,6 +10412,45 @@ window.JOB_RADAR_DATA = {
 ],
 "score": 39,
 "first_seen": "2026-12-23",
+"is_new": false
+},
+{
+"id": "9ecfa863cbf8",
+"title": "Strategic Finance Associate",
+"company": "Maven Clinic",
+"url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8945207002",
+"source": "greenhouse",
+"locations": [
+"New York, New York, United States",
+"Remote"
+],
+"primary_location": "New York, New York, United States",
+"buckets": [
+"nyc",
+"remote"
+],
+"role": "adjacent",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": 94000,
+"max": 110000,
+"source": "parsed",
+"all": [
+[
+94000,
+110000
+]
+]
+},
+"years_min": 2,
+"posted": "2026-11-16",
+"snippet": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical o",
+"tags": [
+"health"
+],
+"score": 38,
+"first_seen": "2026-11-16",
 "is_new": false
 },
 {
