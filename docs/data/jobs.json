@@ -1,6 +1,6 @@
 {
 "meta": {
-"generated_at": "2027-01-01T18:51:08Z",
+"generated_at": "2027-01-02T17:22:37Z",
 "salary_floor": {
 "nyc": 130000,
 "bay": 150000,
@@ -8,21 +8,21 @@
 },
 "new_days": 3,
 "counts": {
-"total": 238,
-"nyc": 158,
+"total": 236,
+"nyc": 157,
 "bay": 116,
-"remote": 58,
-"new": 2,
-"with_salary": 207
+"remote": 57,
+"new": 1,
+"with_salary": 206
 },
 "sources": [
 {
 "company": "Stripe",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 717,
+"raw": 716,
 "error": null,
-"secs": 2.1
+"secs": 1.6
 },
 {
 "company": "Airbnb",
@@ -30,7 +30,7 @@
 "status": "ok",
 "raw": 197,
 "error": null,
-"secs": 1.1
+"secs": 0.9
 },
 {
 "company": "Figma",
@@ -38,7 +38,7 @@
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.5
+"secs": 0.8
 },
 {
 "company": "Databricks",
@@ -46,13 +46,13 @@
 "status": "ok",
 "raw": 683,
 "error": null,
-"secs": 4.0
+"secs": 2.5
 },
 {
 "company": "Coinbase",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 211,
+"raw": 210,
 "error": null,
 "secs": 0.8
 },
@@ -60,17 +60,17 @@
 "company": "Robinhood",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 200,
+"raw": 201,
 "error": null,
-"secs": 0.9
+"secs": 0.6
 },
 {
 "company": "Dropbox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 88,
+"raw": 87,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Lyft",
@@ -84,9 +84,9 @@
 "company": "Pinterest",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 136,
+"raw": 135,
 "error": null,
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "DoorDash",
@@ -94,7 +94,7 @@
 "status": "ok",
 "raw": 394,
 "error": null,
-"secs": 2.8
+"secs": 2.1
 },
 {
 "company": "Instacart",
@@ -102,7 +102,7 @@
 "status": "ok",
 "raw": 69,
 "error": null,
-"secs": 0.2
+"secs": 0.4
 },
 {
 "company": "Discord",
@@ -110,7 +110,7 @@
 "status": "ok",
 "raw": 26,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Reddit",
@@ -118,7 +118,7 @@
 "status": "ok",
 "raw": 167,
 "error": null,
-"secs": 1.1
+"secs": 0.6
 },
 {
 "company": "Duolingo",
@@ -126,7 +126,7 @@
 "status": "ok",
 "raw": 61,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Brex",
@@ -134,7 +134,7 @@
 "status": "ok",
 "raw": 283,
 "error": null,
-"secs": 1.4
+"secs": 0.8
 },
 {
 "company": "Plaid",
@@ -142,7 +142,7 @@
 "status": "ok",
 "raw": 123,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Affirm",
@@ -150,7 +150,7 @@
 "status": "ok",
 "raw": 194,
 "error": null,
-"secs": 1.0
+"secs": 0.8
 },
 {
 "company": "Chime",
@@ -158,7 +158,7 @@
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 0.7
+"secs": 0.5
 },
 {
 "company": "Carta",
@@ -166,7 +166,7 @@
 "status": "ok",
 "raw": 60,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Gusto",
@@ -174,7 +174,7 @@
 "status": "ok",
 "raw": 85,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Scale AI",
@@ -182,15 +182,15 @@
 "status": "ok",
 "raw": 152,
 "error": null,
-"secs": 0.8
+"secs": 0.5
 },
 {
 "company": "Anthropic",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 736,
+"raw": 737,
 "error": null,
-"secs": 6.8
+"secs": 4.6
 },
 {
 "company": "OpenAI",
@@ -198,15 +198,15 @@
 "status": "ok",
 "raw": 875,
 "error": null,
-"secs": 6.8
+"secs": 4.5
 },
 {
 "company": "Datadog",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 373,
+"raw": 378,
 "error": null,
-"secs": 2.0
+"secs": 1.9
 },
 {
 "company": "MongoDB",
@@ -214,7 +214,7 @@
 "status": "ok",
 "raw": 426,
 "error": null,
-"secs": 2.8
+"secs": 2.0
 },
 {
 "company": "Cloudflare",
@@ -222,7 +222,7 @@
 "status": "ok",
 "raw": 531,
 "error": null,
-"secs": 5.0
+"secs": 3.5
 },
 {
 "company": "Twilio",
@@ -230,7 +230,7 @@
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Okta",
@@ -238,7 +238,7 @@
 "status": "ok",
 "raw": 306,
 "error": null,
-"secs": 2.2
+"secs": 1.2
 },
 {
 "company": "Squarespace",
@@ -246,7 +246,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Peloton",
@@ -262,7 +262,7 @@
 "status": "ok",
 "raw": 166,
 "error": null,
-"secs": 1.3
+"secs": 0.7
 },
 {
 "company": "Flatiron Health",
@@ -270,7 +270,7 @@
 "status": "ok",
 "raw": 39,
 "error": null,
-"secs": 0.4
+"secs": 0.2
 },
 {
 "company": "Betterment",
@@ -286,7 +286,7 @@
 "status": "ok",
 "raw": 64,
 "error": null,
-"secs": 0.7
+"secs": 0.2
 },
 {
 "company": "Justworks",
@@ -302,7 +302,7 @@
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "NerdWallet",
@@ -324,9 +324,9 @@
 "company": "Klaviyo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 111,
+"raw": 112,
 "error": null,
-"secs": 1.8
+"secs": 1.4
 },
 {
 "company": "HubSpot",
@@ -334,23 +334,23 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 1.0
+"secs": 0.9
 },
 {
 "company": "Toast",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 283,
+"raw": 282,
 "error": null,
-"secs": 2.5
+"secs": 1.7
 },
 {
 "company": "Samsara",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 306,
+"raw": 309,
 "error": null,
-"secs": 3.3
+"secs": 2.0
 },
 {
 "company": "Nextdoor",
@@ -358,7 +358,7 @@
 "status": "ok",
 "raw": 34,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Thumbtack",
@@ -366,7 +366,7 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "Faire",
@@ -374,7 +374,7 @@
 "status": "ok",
 "raw": 70,
 "error": null,
-"secs": 0.9
+"secs": 0.5
 },
 {
 "company": "Checkr",
@@ -382,7 +382,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Amplitude",
@@ -390,7 +390,7 @@
 "status": "ok",
 "raw": 50,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Mixpanel",
@@ -398,7 +398,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Asana",
@@ -406,7 +406,7 @@
 "status": "ok",
 "raw": 116,
 "error": null,
-"secs": 0.9
+"secs": 0.4
 },
 {
 "company": "Box",
@@ -414,15 +414,15 @@
 "status": "ok",
 "raw": 126,
 "error": null,
-"secs": 1.0
+"secs": 0.4
 },
 {
 "company": "Waymo",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 292,
+"raw": 288,
 "error": null,
-"secs": 1.1
+"secs": 0.7
 },
 {
 "company": "Notion",
@@ -430,7 +430,7 @@
 "status": "ok",
 "raw": 174,
 "error": null,
-"secs": 1.0
+"secs": 0.6
 },
 {
 "company": "Airtable",
@@ -446,7 +446,7 @@
 "status": "ok",
 "raw": 17,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Calendly",
@@ -454,7 +454,7 @@
 "status": "ok",
 "raw": 2,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Mercury",
@@ -462,7 +462,7 @@
 "status": "ok",
 "raw": 54,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Vercel",
@@ -476,9 +476,9 @@
 "company": "GitLab",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 242,
+"raw": 240,
 "error": null,
-"secs": 2.1
+"secs": 1.8
 },
 {
 "company": "Lattice",
@@ -502,7 +502,7 @@
 "status": "ok",
 "raw": 366,
 "error": null,
-"secs": 3.7
+"secs": 2.6
 },
 {
 "company": "Flexport",
@@ -510,7 +510,7 @@
 "status": "ok",
 "raw": 236,
 "error": null,
-"secs": 2.2
+"secs": 2.9
 },
 {
 "company": "Sweetgreen",
@@ -518,7 +518,7 @@
 "status": "ok",
 "raw": 57,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Glossier",
@@ -526,7 +526,7 @@
 "status": "ok",
 "raw": 10,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Rent the Runway",
@@ -534,7 +534,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Stitch Fix",
@@ -542,7 +542,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "StockX",
@@ -550,7 +550,7 @@
 "status": "ok",
 "raw": 12,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Cockroach Labs",
@@ -558,7 +558,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Fivetran",
@@ -566,7 +566,7 @@
 "status": "ok",
 "raw": 169,
 "error": null,
-"secs": 2.9
+"secs": 2.5
 },
 {
 "company": "Forter",
@@ -574,7 +574,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.4
 },
 {
 "company": "Clear Street",
@@ -590,7 +590,7 @@
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.8
+"secs": 0.3
 },
 {
 "company": "Jane Street",
@@ -598,7 +598,7 @@
 "status": "ok",
 "raw": 213,
 "error": null,
-"secs": 0.8
+"secs": 0.4
 },
 {
 "company": "Point72",
@@ -606,23 +606,23 @@
 "status": "ok",
 "raw": 200,
 "error": null,
-"secs": 0.9
+"secs": 1.1
 },
 {
 "company": "SpaceX",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 3652,
+"raw": 3647,
 "error": null,
-"secs": 10.4
+"secs": 7.0
 },
 {
 "company": "Anduril",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 2638,
+"raw": 2639,
 "error": null,
-"secs": 10.6
+"secs": 7.4
 },
 {
 "company": "The New York Times",
@@ -630,15 +630,15 @@
 "status": "ok",
 "raw": 121,
 "error": null,
-"secs": 1.9
+"secs": 1.8
 },
 {
 "company": "Roblox",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 250,
+"raw": 247,
 "error": null,
-"secs": 3.0
+"secs": 2.2
 },
 {
 "company": "Elastic",
@@ -646,7 +646,7 @@
 "status": "ok",
 "raw": 293,
 "error": null,
-"secs": 4.1
+"secs": 2.7
 },
 {
 "company": "Snyk",
@@ -654,7 +654,7 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.5
+"secs": 0.4
 },
 {
 "company": "1Password",
@@ -662,7 +662,7 @@
 "status": "ok",
 "raw": 65,
 "error": null,
-"secs": 1.8
+"secs": 1.0
 },
 {
 "company": "Doximity",
@@ -670,15 +670,15 @@
 "status": "ok",
 "raw": 14,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "WHOOP",
 "ats": "ashby",
 "status": "ok",
-"raw": 66,
+"raw": 65,
 "error": null,
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "Oura",
@@ -686,7 +686,7 @@
 "status": "ok",
 "raw": 97,
 "error": null,
-"secs": 1.5
+"secs": 1.0
 },
 {
 "company": "Compass",
@@ -694,7 +694,7 @@
 "status": "ok",
 "raw": 75,
 "error": null,
-"secs": 1.2
+"secs": 0.6
 },
 {
 "company": "BetterUp",
@@ -726,7 +726,7 @@
 "status": "ok",
 "raw": 187,
 "error": null,
-"secs": 1.9
+"secs": 0.7
 },
 {
 "company": "Sentry",
@@ -734,7 +734,7 @@
 "status": "ok",
 "raw": 32,
 "error": null,
-"secs": 0.8
+"secs": 0.2
 },
 {
 "company": "PagerDuty",
@@ -742,7 +742,7 @@
 "status": "ok",
 "raw": 47,
 "error": null,
-"secs": 1.1
+"secs": 0.5
 },
 {
 "company": "Snowflake",
@@ -750,7 +750,7 @@
 "status": "ok",
 "raw": 390,
 "error": null,
-"secs": 1.7
+"secs": 0.9
 },
 {
 "company": "Palantir",
@@ -758,7 +758,7 @@
 "status": "ok",
 "raw": 315,
 "error": null,
-"secs": 2.3
+"secs": 1.5
 },
 {
 "company": "Flock Safety",
@@ -766,7 +766,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Ramp",
@@ -774,7 +774,7 @@
 "status": "ok",
 "raw": 175,
 "error": null,
-"secs": 1.1
+"secs": 0.5
 },
 {
 "company": "Linear",
@@ -790,7 +790,7 @@
 "status": "ok",
 "raw": 37,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Perplexity",
@@ -798,7 +798,7 @@
 "status": "ok",
 "raw": 155,
 "error": null,
-"secs": 0.7
+"secs": 0.3
 },
 {
 "company": "ElevenLabs",
@@ -806,7 +806,7 @@
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Replit",
@@ -814,7 +814,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Supabase",
@@ -822,7 +822,7 @@
 "status": "ok",
 "raw": 76,
 "error": null,
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "PostHog",
@@ -830,7 +830,7 @@
 "status": "ok",
 "raw": 7,
 "error": null,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Modal",
@@ -846,7 +846,7 @@
 "status": "ok",
 "raw": 40,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Sierra",
@@ -854,7 +854,7 @@
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 1.1
+"secs": 0.8
 },
 {
 "company": "Harvey",
@@ -862,7 +862,7 @@
 "status": "ok",
 "raw": 324,
 "error": null,
-"secs": 1.1
+"secs": 0.6
 },
 {
 "company": "Cohere",
@@ -870,7 +870,7 @@
 "status": "ok",
 "raw": 139,
 "error": null,
-"secs": 0.7
+"secs": 0.5
 },
 {
 "company": "Writer",
@@ -878,7 +878,7 @@
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Hebbia",
@@ -886,7 +886,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Runway",
@@ -902,7 +902,7 @@
 "status": "ok",
 "raw": 111,
 "error": null,
-"secs": 1.1
+"secs": 0.4
 },
 {
 "company": "Quora",
@@ -910,7 +910,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Attentive",
@@ -918,7 +918,7 @@
 "status": "ok",
 "raw": 35,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Zoox",
@@ -926,7 +926,7 @@
 "status": "ok",
 "raw": 284,
 "error": null,
-"secs": 1.3
+"secs": 2.2
 },
 {
 "company": "Nuro",
@@ -934,7 +934,7 @@
 "status": "ok",
 "raw": 99,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Wealthfront",
@@ -942,7 +942,7 @@
 "status": "ok",
 "raw": 13,
 "error": null,
-"secs": 0.4
+"secs": 2.9
 },
 {
 "company": "Gong",
@@ -950,7 +950,7 @@
 "status": "ok",
 "raw": 63,
 "error": null,
-"secs": 0.5
+"secs": 0.2
 },
 {
 "company": "Strava",
@@ -964,9 +964,9 @@
 "company": "Block",
 "ats": "greenhouse",
 "status": "ok",
-"raw": 172,
+"raw": 173,
 "error": null,
-"secs": 1.2
+"secs": 0.6
 },
 {
 "company": "Spotify",
@@ -974,7 +974,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "Twitch",
@@ -982,7 +982,7 @@
 "status": "ok",
 "raw": 46,
 "error": null,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Via",
@@ -990,7 +990,7 @@
 "status": "ok",
 "raw": 192,
 "error": null,
-"secs": 0.6
+"secs": 0.4
 },
 {
 "company": "Angi",
@@ -998,7 +998,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rubrik",
@@ -1006,7 +1006,7 @@
 "status": "ok",
 "raw": 239,
 "error": null,
-"secs": 1.2
+"secs": 0.7
 },
 {
 "company": "Wiz",
@@ -1014,7 +1014,7 @@
 "status": "ok",
 "raw": 80,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Alloy",
@@ -1038,7 +1038,7 @@
 "status": "ok",
 "raw": 27,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Taboola",
@@ -1046,7 +1046,7 @@
 "status": "ok",
 "raw": 29,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Maven Clinic",
@@ -1054,7 +1054,7 @@
 "status": "ok",
 "raw": 31,
 "error": null,
-"secs": 0.3
+"secs": 0.1
 },
 {
 "company": "Headway",
@@ -1078,7 +1078,7 @@
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Lemonade",
@@ -1134,7 +1134,7 @@
 "status": "ok",
 "raw": 227,
 "error": null,
-"secs": 0.7
+"secs": 0.4
 },
 {
 "company": "Komodo Health",
@@ -1142,7 +1142,7 @@
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rho",
@@ -1150,7 +1150,7 @@
 "status": "ok",
 "raw": 42,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Payoneer",
@@ -1158,7 +1158,7 @@
 "status": "ok",
 "raw": 103,
 "error": null,
-"secs": 0.5
+"secs": 0.3
 },
 {
 "company": "Ridgeline",
@@ -1166,7 +1166,7 @@
 "status": "ok",
 "raw": 21,
 "error": null,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Figure",
@@ -1174,7 +1174,7 @@
 "status": "ok",
 "raw": 25,
 "error": null,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Public",
@@ -1190,7 +1190,7 @@
 "status": "ok",
 "raw": 5,
 "error": null,
-"secs": 9.6
+"secs": 57.5
 },
 {
 "company": "Adobe",
@@ -1198,7 +1198,7 @@
 "status": "ok",
 "raw": 22,
 "error": null,
-"secs": 22.5
+"secs": 26.3
 },
 {
 "company": "NVIDIA",
@@ -1206,7 +1206,7 @@
 "status": "ok",
 "raw": 59,
 "error": null,
-"secs": 55.2
+"secs": 57.8
 },
 {
 "company": "PayPal",
@@ -1214,7 +1214,7 @@
 "status": "ok",
 "raw": 48,
 "error": null,
-"secs": 109.0
+"secs": 48.9
 },
 {
 "company": "Capital One",
@@ -1222,7 +1222,7 @@
 "status": "ok",
 "raw": 196,
 "error": null,
-"secs": 248.9
+"secs": 286.6
 },
 {
 "company": "Mastercard",
@@ -1230,7 +1230,7 @@
 "status": "ok",
 "raw": 4,
 "error": null,
-"secs": 92.7
+"secs": 36.6
 },
 {
 "company": "Disney",
@@ -1238,7 +1238,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 11.6
+"secs": 83.0
 },
 {
 "company": "Warner Bros. Discovery",
@@ -1246,7 +1246,7 @@
 "status": "ok",
 "raw": 6,
 "error": null,
-"secs": 90.5
+"secs": 95.3
 },
 {
 "company": "Autodesk",
@@ -1254,7 +1254,7 @@
 "status": "ok",
 "raw": 0,
 "error": null,
-"secs": 95.6
+"secs": 59.8
 },
 {
 "company": "Workday",
@@ -1262,7 +1262,7 @@
 "status": "ok",
 "raw": 19,
 "error": null,
-"secs": 56.9
+"secs": 62.9
 },
 {
 "company": "Zillow",
@@ -1270,15 +1270,15 @@
 "status": "ok",
 "raw": 20,
 "error": null,
-"secs": 75.2
+"secs": 80.4
 },
 {
 "company": "BlackRock",
 "ats": "workday",
 "status": "ok",
-"raw": 12,
+"raw": 11,
 "error": null,
-"secs": 23.7
+"secs": 77.0
 },
 {
 "company": "Netflix",
@@ -1286,7 +1286,7 @@
 "status": "ok",
 "raw": 11,
 "error": null,
-"secs": 2.2
+"secs": 3.2
 },
 {
 "company": "Amazon",
@@ -1294,7 +1294,7 @@
 "status": "ok",
 "raw": 3600,
 "error": null,
-"secs": 22.0
+"secs": 20.3
 },
 {
 "company": "Google",
@@ -1302,7 +1302,7 @@
 "status": "ok",
 "raw": 123,
 "error": null,
-"secs": 103.0
+"secs": 94.7
 }
 ],
 "companies_tracked": 161
@@ -2532,7 +2532,7 @@
 ],
 "score": 76,
 "first_seen": "2026-12-30",
-"is_new": true
+"is_new": false
 },
 {
 "id": "35aeb8075ad2",
@@ -3617,41 +3617,6 @@
 ],
 "score": 74,
 "first_seen": "2026-12-21",
-"is_new": false
-},
-{
-"id": "17410d7f289a",
-"title": "Commercial Strategy Associate",
-"company": "Via",
-"url": "https://job-boards.greenhouse.io/via/jobs/8949350002",
-"source": "greenhouse",
-"locations": [
-"London",
-"London, England",
-"New York City"
-],
-"primary_location": "New York City",
-"buckets": [
-"nyc"
-],
-"role": "strategy",
-"seniority": "entry",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": 2,
-"posted": "2026-11-17",
-"snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognised as the leading transporta",
-"tags": [
-"mobility",
-"s&o"
-],
-"score": 73,
-"first_seen": "2026-11-18",
 "is_new": false
 },
 {
@@ -6001,53 +5966,6 @@
 "is_new": false
 },
 {
-"id": "108264a6888f",
-"title": "Manager, Product Management - Recoveries Third-Party Integrations (3PI)",
-"company": "Capital One",
-"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Management---Recoveries-Third-Party-Integrations--3PI-_R1004968",
-"source": "workday",
-"locations": [
-"McLean, VA",
-"New York, NY",
-"Richmond, VA"
-],
-"primary_location": "New York, NY",
-"buckets": [
-"nyc"
-],
-"role": "pm",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 179700,
-"max": 205100,
-"source": "parsed",
-"all": [
-[
-164800,
-188100
-],
-[
-179700,
-205100
-],
-[
-149800,
-171000
-]
-]
-},
-"years_min": 3,
-"posted": "2026-11-02",
-"snippet": "Manager, Product Management - Recoveries Third-Party Integrations (3PI) Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, b",
-"tags": [
-"fintech"
-],
-"score": 68,
-"first_seen": "2026-11-14",
-"is_new": false
-},
-{
 "id": "0fe84f26b752",
 "title": "Manager, Product Management- Payments Team",
 "company": "Capital One",
@@ -6624,6 +6542,41 @@
 ],
 "score": 68,
 "first_seen": "2026-11-14",
+"is_new": false
+},
+{
+"id": "17410d7f289a",
+"title": "Commercial Strategy Associate",
+"company": "Via",
+"url": "https://job-boards.greenhouse.io/via/jobs/8949350002",
+"source": "greenhouse",
+"locations": [
+"London",
+"London, England",
+"New York City"
+],
+"primary_location": "New York City",
+"buckets": [
+"nyc"
+],
+"role": "strategy",
+"seniority": "entry",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": 2,
+"posted": "2026-11-17",
+"snippet": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognised as the leading transporta",
+"tags": [
+"mobility",
+"s&o"
+],
+"score": 68,
+"first_seen": "2026-11-18",
 "is_new": false
 },
 {
@@ -7746,42 +7699,6 @@
 "is_new": false
 },
 {
-"id": "ec85de54718f",
-"title": "Deal Operations Strategist",
-"company": "ElevenLabs",
-"url": "https://jobs.ashbyhq.com/ElevenLabs/7d01b1ec-511d-40bf-a6ed-88b212932edb",
-"source": "ashby",
-"locations": [
-"New York",
-"San Francisco",
-"United States"
-],
-"primary_location": "New York",
-"buckets": [
-"bay",
-"nyc",
-"remote"
-],
-"role": "strategy",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-11-17",
-"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
-"tags": [
-"ai"
-],
-"score": 60,
-"first_seen": "2026-11-17",
-"is_new": false
-},
-{
 "id": "c6819e000253",
 "title": "Brand Strategist",
 "company": "Webflow",
@@ -8800,6 +8717,42 @@
 "is_new": false
 },
 {
+"id": "ec85de54718f",
+"title": "Deal Operations Strategist",
+"company": "ElevenLabs",
+"url": "https://jobs.ashbyhq.com/ElevenLabs/7d01b1ec-511d-40bf-a6ed-88b212932edb",
+"source": "ashby",
+"locations": [
+"New York",
+"San Francisco",
+"United States"
+],
+"primary_location": "New York",
+"buckets": [
+"bay",
+"nyc",
+"remote"
+],
+"role": "strategy",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": null,
+"max": null,
+"source": "none",
+"all": []
+},
+"years_min": null,
+"posted": "2026-11-17",
+"snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Gr",
+"tags": [
+"ai"
+],
+"score": 55,
+"first_seen": "2026-11-17",
+"is_new": false
+},
+{
 "id": "104605b87d12",
 "title": "2027 University Graduate - Sales Strategy & Operations Manager",
 "company": "Adobe",
@@ -9608,43 +9561,6 @@
 "is_new": false
 },
 {
-"id": "0f5ab5c62a6e",
-"title": "Senior Associate, Payer Partnerships",
-"company": "Headway",
-"url": "https://jobs.ashbyhq.com/headway/371c9e3f-8565-43e3-a421-54f68f258dac",
-"source": "ashby",
-"locations": [
-"Remote"
-],
-"primary_location": "Remote",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": 113000,
-"max": 133000,
-"source": "structured",
-"all": [
-[
-113000,
-133000
-]
-]
-},
-"years_min": 2,
-"posted": "2026-11-17",
-"snippet": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that. But",
-"tags": [
-"health"
-],
-"score": 50,
-"first_seen": "2026-11-17",
-"is_new": false
-},
-{
 "id": "411976671346",
 "title": "Strategic Finance Manager, BU Partnership",
 "company": "Scale AI",
@@ -9918,6 +9834,43 @@
 ],
 "score": 48,
 "first_seen": "2026-12-21",
+"is_new": false
+},
+{
+"id": "0f5ab5c62a6e",
+"title": "Senior Associate, Payer Partnerships",
+"company": "Headway",
+"url": "https://jobs.ashbyhq.com/headway/371c9e3f-8565-43e3-a421-54f68f258dac",
+"source": "ashby",
+"locations": [
+"Remote"
+],
+"primary_location": "Remote",
+"buckets": [
+"remote"
+],
+"role": "adjacent",
+"seniority": "mid",
+"program": false,
+"salary": {
+"min": 113000,
+"max": 133000,
+"source": "structured",
+"all": [
+[
+113000,
+133000
+]
+]
+},
+"years_min": 2,
+"posted": "2026-11-17",
+"snippet": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that. But",
+"tags": [
+"health"
+],
+"score": 45,
+"first_seen": "2026-11-17",
 "is_new": false
 },
 {
@@ -10669,43 +10622,6 @@
 ],
 "score": 34,
 "first_seen": "2026-12-18",
-"is_new": false
-},
-{
-"id": "216eca7e7035",
-"title": "Sales and Partnerships",
-"company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/45a0886d-a60d-4d5a-9afa-785a75042044",
-"source": "ashby",
-"locations": [
-"Abu Dhabi, UAE",
-"Amsterdam, Netherlands",
-"Berlin, Germany",
-"Brussels - Remote",
-"Dublin, Ireland",
-"Germany - Remote"
-],
-"primary_location": "Brussels - Remote",
-"buckets": [
-"remote"
-],
-"role": "adjacent",
-"seniority": "mid",
-"program": false,
-"salary": {
-"min": null,
-"max": null,
-"source": "none",
-"all": []
-},
-"years_min": null,
-"posted": "2026-11-02",
-"snippet": "About the Role Help organizations turn AI into meaningful business results. OpenAI’s Sales teams work directly with customers to identify valuable uses of our technology. Our Partnerships teams work with technology and services partners to develop joint business plans, bring solutions to market, and help more customers adopt AI. This is a talent pool for GTM Sales and Partnerships professionals across customer segmen",
-"tags": [
-"ai"
-],
-"score": 32,
-"first_seen": "2026-11-14",
 "is_new": false
 },
 {
